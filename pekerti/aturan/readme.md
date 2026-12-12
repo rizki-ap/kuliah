@@ -1,5 +1,4 @@
-Laws and regulations (mostly from JDIH BPK, peraturan.bpk.go.id):
-
+**Laws and regulations (mostly from JDIH BPK, peraturan.bpk.go.id):**
 1. UU 14 Tahun 2005 – Guru dan Dosen
 2. UU 12 Tahun 2012 – Pendidikan Tinggi
 3. PP 37 Tahun 2009 – Dosen
