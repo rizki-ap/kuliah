@@ -1,0 +1,5 @@
+rules for AI created Multiple-Choise Quizz :
+1. create minimum 5 choise
+2. the right answer must not longer than other choise
+3. create 1/2 choice which like : A and/or B is right/wrong
+4. always randomize choice position
