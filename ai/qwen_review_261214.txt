@@ -1,0 +1,64 @@
+Re-fetched the whole `ai/` tree, including the two folders I hadn't inspected before (`books/`, `old_slides/`). Reviewing it **standalone** — no other courses considered. The new inventory changes the picture significantly: the design documents are strong, but the **teaching materials are not ready**, and the book collection doesn't match the revised plan.
+
+## Verdict
+
+`Kurikulum_AI_TE.md` is a well-constructed OBE document. The problem is no longer the curriculum design — it's that **the repo's assets still belong to the old course**. The plan pivoted to data-centric AI; the books and slides did not.
+
+## Headline finding: materials gap
+
+**`old_slides/` (23 files) covers only 3 of the 14 teaching meetings:**
+
+| Topic | Decks present | Meetings covered |
+| --- | --- | --- |
+| Genetic Algorithms | **12** | Wk 4 (now a single compressed week) |
+| SVM | 4 | **none — SVM was dropped from the revision** |
+| Search | 3 | Wk 2 |
+| PSO | 2 | Wk 4 |
+| Agents | 2 | Wk 1 (partial) |
+| Fuzzy, Bayes, ML workflow, JST/backprop, classical ML, time-series/anomaly, CNN, Edge AI, RL, LLM, responsible AI | **0** | Wk 3, 5–14 |
+
+**11 of 14 meetings have no slide material**, including the entire data-centric spine that the revision makes the course's core. The repo is overstocked for the topic being compressed (GA) and empty for the topics being emphasized. There are also **no lab handouts, starter Colab notebooks, or datasets** anywhere in `ai/` — for a course with 9 practicum reports, that's the biggest delivery blocker.
+
+## Books: collection ≠ reference list
+
+Section 13 lists 7 references; only 2 are actually in `books/`. Three present books aren't listed at all.
+
+| File in `books/` | Status | Action |
+| --- | --- | --- |
+| Russell & Norvig, AIMA (2020) | Listed Utama #1 ✓ | **Keep** — classical core |
+| Sutton & Barto, RL (2nd ed) | Listed Pendukung #7 ✓ | Keep, but mark *optional* (one C2–C3 overview week doesn't need a full RL textbook) |
+| **Goodfellow, Deep Learning** | Not listed | **Archive / move to "pilihan"** — graduate-level theory, far beyond a 3-SKS intro where JST is the *base* model and CNN is one transfer-learning week |
+| **McNeill & Thro, Fuzzy (1994)** | Not listed | **Archive** — dated popular intro; Ross (below) is the EE-appropriate text |
+| **Aggarwal, Neural Networks & DL: A Textbook (2nd ed)** | Not listed | Keep as *theory supplement* if desired, but it doesn't replace a practical ML text |
+| **Géron, Hands-On ML** | Listed **Utama #4** — **MISSING** | **Add urgently** — the single most important reference for the data-centric pivot; labs 4–9 depend on it |
+| **Ross, Fuzzy Logic with Engineering Applications** | Listed Utama #3 — MISSING | Add (or demote from Utama) |
+| **Engelbrecht, Computational Intelligence** | Listed Utama #2 — MISSING | Add (or demote; GA/PSO is now one week) |
+| Bishop, PRML / Warden, TinyML | Listed Pendukung — MISSING | Optional; TinyML useful for Wk 12 if kept |
+
+Net: the collection supports neither the old plan (missing Engelbrecht/Ross) nor the new one (missing Géron), while carrying two books (Goodfellow, McNeill) that don't fit an S1 intro.
+
+## Internal design issues (still valid, standalone)
+
+1. **Sub-CLO weights contradict matrix 10.3.** Quiz Sub-CLOs (1,5,12,14) = 15 ✓, but lab Sub-CLOs sum to **58** vs labs **30**, project Sub-CLO-15 = **27** vs project **35**, and UTS (20) has no Sub-CLO allocation. The column reaches 100 only by absorbing the UTS into labs. *Fix:* derive weights from 10.3 or drop the column.
+2. **R1 maps cognitive work to CLO-3 (teamwork).** 14 of 20 CLO-3 points are Formulasi/Evaluasi/Etika; only 6 are genuine teamwork. PLO-10 reporting would mostly measure individual cognition. *Fix:* remap Formulasi + Evaluasi to CLO-1 — which also fixes #3.
+3. **CLO-1 post-UTS gap.** Sub-CLO 8, 9, 10 (the C4 data-centric core) have no quiz/UTS coverage after Wk 8; quizzes 3–4 only hit RL and responsible AI. *Fix:* via #2, or repurpose quiz 3 to cover meetings 9–11.
+4. **R1 has no data/model dimension.** The summary's own rubric had "Data representation 15%" and "Implementation 25%"; R1 dropped data and cut implementation to 5/35. For an AI course, add a "Data dan model" criterion and raise implementation.
+5. **Edge AI toolchain undefined.** Sub-CLO-11 / pertemuan 11 require acquire→train→quantize→deploy on ESP32, but no inference library is named (TFLite Micro? Edge Impulse?) and a bare DevKit has no mic/accelerometer for the vibration/audio examples. ~405 students can't run this lab without a defined, bench-tested pipeline + datasets/sensor kits.
+6. **Two conflicting documents.** The summary still advocates 43% classical, dedicated expert-system/ACO/CSP weeks, and uses **C1–C6 for competencies**; the adopted doc uses 29% classical, folds expert systems into fuzzy, drops ACO/CSP, and uses **C1–C6 for Bloom levels** (K1–K6 for competencies). That code collision is a trap for the 5 co-teachers. *Fix:* mark the summary superseded/historical and add a convention note.
+7. **Workload & scale unallocated.** 135 h stated but not broken down; 9 labs × 405 students ≈ 3,600 reports + ~100 project teams needing hardware. No auto-check strategy, no board-ownership policy. *Fix:* per-week time budget, auto-grade implementation (notebook outputs/unit tests) and grade analysis manually, define kit provisioning.
+
+Minor: quiz 1 lands in week 1 (low value — make it an ungraded diagnostic); R4's peer multiplier isn't shown propagating to per-CLO project points; Sub-CLO-3's indicator omits the expert-system reasoning the revision claims to fold in; `readme.md` is still a placeholder.
+
+## What's genuinely good (unchanged)
+
+Real PLO→CLO→Sub-CLO→indicator→rubric chain; the optimization→gradient-descent→backprop spine with JST *before* UTS; classical AI compressed-but-retained; the GenAI integrity policy; honest catching of RPS v0 errors; clean quarantine of beyond-curriculum proposals in Bagian 15; and the sharp note that Literasi Data comes *after* this course, so the data workflow must be taught here.
+
+## Priority before the semester
+
+1. **Build the missing materials** — slides + Colab lab notebooks + fixed datasets for meetings 3, 5–14 (this dwarfs every other issue).
+2. **Fix the book collection** — add Géron (urgent), Ross/Engelbrecht or demote them; archive Goodfellow/McNeill.
+3. **Define and bench-test the Edge AI pipeline** (tool + data + hardware).
+4. Reconcile Sub-CLO weights ↔ 10.3, remap R1's cognitive dimensions to CLO-1, add a data/model criterion.
+5. Mark the summary superseded; allocate the 135 h; set the grading/provisioning model.
+
+Want me to produce a full revised `Kurikulum_AI_TE.md` (marked `[qwen-edit]`) with the internal fixes, plus a `books/readme.md` and a materials-production checklist for the 11 uncovered meetings?
