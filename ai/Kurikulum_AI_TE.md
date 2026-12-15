@@ -11,6 +11,8 @@ Dokumen ini menjabarkan parameter kurikulum mata kuliah *Kecerdasan Artifisial D
 > 3. **Topik baru:** deret waktu dan deteksi anomali (perawatan prediktif), dasar RL untuk kendali, LLM sebagai alat rekayasa, serta AI yang andal dan bertanggung jawab.
 > 4. **Dasar kebutuhan:** masukan pemangku kepentingan dalam Buku Kurikulum 2024 (otomasi berbasis AI, analitik data, pemanfaatan LLM, energi terbarukan yang dikelola AI). Perlu divalidasi ulang dengan mitra industri (PT Logicom Integrasi Teknologi) dan alumni.
 >
+> 5. **Tujuh benang merah** dijalankan sepanjang semester (Bagian 5.9): mengapa AI, belajar AI untuk mencerdaskan diri, cara menilai AI, istilah kunci, perkembangan AI satu dekade terakhir, metrik dan contoh sistem TE di setiap topik, serta fokus pada implementasi saat ini dengan AI masa depan sebagai pengayaan.
+>
 > Usulan yang melampaui Kurikulum 2024, seperti penambahan PLO dan kenaikan level kognitif, dipisahkan di Bagian 15.
 
 ---
@@ -233,9 +235,9 @@ Format mengikuti laman prodi: paragraf Bahasa Indonesia, paragraf Bahasa Inggris
 
 > **ABK3FAB3 Kecerdasan Buatan / ABK3FAB3 Artificial Intelligence**
 >
-> Mata kuliah ini merupakan mata kuliah wajib dengan beban 3 SKS yang membekali mahasiswa untuk menerapkan kecerdasan buatan pada sistem elektronika, sistem kendali, dan sistem tertanam sebagaimana dipakai di industri saat ini. Mata kuliah diawali dengan peta AI di teknik elektro dan teknik AI klasik yang tetap relevan, yaitu pencarian untuk perencanaan, logika fuzzy dan penalaran berbasis aturan untuk pengendali, optimasi cerdas (PSO dan algoritma genetika) untuk penyetelan parameter, serta penalaran probabilistik untuk diagnosis. Bagian utama mata kuliah membahas AI berbasis data: alur kerja pembelajaran mesin pada data sensor, jaringan saraf tiruan sebagai model dasar (neuron, perceptron, *multilayer perceptron*, dan *backpropagation*), pembelajaran mesin untuk sinyal dan deret waktu, deteksi anomali untuk perawatan prediktif, *convolutional neural network* dengan *transfer learning*, dan dasar *reinforcement learning* untuk kendali. Mahasiswa menerapkan model pada mikrokontroler (*edge AI*), memanfaatkan *large language model* sebagai alat bantu rekayasa dengan verifikasi yang memadai, dan menilai keandalan, keselamatan, serta etika sistem AI. Pembelajaran dilaksanakan melalui kuliah, praktikum pemrograman dan perangkat keras, serta tugas besar gabungan bersama mata kuliah semester 5 lainnya yang mencakup identifikasi peluang bisnis.
+> Mata kuliah ini merupakan mata kuliah wajib dengan beban 3 SKS yang membekali mahasiswa untuk menerapkan kecerdasan buatan pada sistem elektronika, sistem kendali, dan sistem tertanam sebagaimana dipakai di industri saat ini. Mata kuliah diawali dengan peta AI di teknik elektro dan teknik AI klasik yang tetap relevan, yaitu pencarian untuk perencanaan, logika fuzzy dan penalaran berbasis aturan untuk pengendali, optimasi cerdas (PSO dan algoritma genetika) untuk penyetelan parameter, serta penalaran probabilistik untuk diagnosis. Bagian utama mata kuliah membahas AI berbasis data: alur kerja pembelajaran mesin pada data sensor, jaringan saraf tiruan sebagai model dasar (neuron, perceptron, *multilayer perceptron*, dan *backpropagation*), pembelajaran mesin untuk sinyal dan deret waktu, deteksi anomali untuk perawatan prediktif, *convolutional neural network* dengan *transfer learning*, dan dasar *reinforcement learning* untuk kendali. Mahasiswa menerapkan model pada mikrokontroler (*edge AI*), memanfaatkan *large language model* sebagai alat bantu rekayasa dengan verifikasi yang memadai, dan menilai keandalan, keselamatan, serta etika sistem AI. Sepanjang mata kuliah, mahasiswa mempelajari mengapa AI penting bagi masyarakat, Indonesia, dan teknik elektro; cara menilai kualitas sistem AI secara umum dan untuk masalah spesifik; istilah kunci AI; serta perkembangan AI satu dekade terakhir dan kaitannya dengan produk teknik elektro. Pembelajaran dilaksanakan melalui kuliah, praktikum pemrograman dan perangkat keras, serta tugas besar gabungan bersama mata kuliah semester 5 lainnya yang mencakup identifikasi peluang bisnis.
 >
-> This is a compulsory 3-credit course that prepares students to apply artificial intelligence to electronic, control, and embedded systems as it is used in industry today. The course opens with a map of AI in electrical engineering and the classical techniques that remain relevant: search for planning, fuzzy logic and rule-based reasoning for controllers, intelligent optimization (particle swarm optimization and genetic algorithms) for parameter tuning, and probabilistic reasoning for diagnosis. The core of the course is data-driven AI: the machine learning workflow on sensor data, neural networks as the basic learning model (neurons, perceptrons, multilayer perceptrons, and backpropagation), machine learning for signals and time series, anomaly detection for predictive maintenance, convolutional neural networks with transfer learning, and the basics of reinforcement learning for control. Students deploy models on microcontrollers (edge AI), use large language models as engineering tools with proper verification, and assess the reliability, safety, and ethics of AI systems. Learning is delivered through lectures, software and hardware labs, and a joint team project with other fifth-semester courses that includes identifying business opportunities.
+> This is a compulsory 3-credit course that prepares students to apply artificial intelligence to electronic, control, and embedded systems as it is used in industry today. The course opens with a map of AI in electrical engineering and the classical techniques that remain relevant: search for planning, fuzzy logic and rule-based reasoning for controllers, intelligent optimization (particle swarm optimization and genetic algorithms) for parameter tuning, and probabilistic reasoning for diagnosis. The core of the course is data-driven AI: the machine learning workflow on sensor data, neural networks as the basic learning model (neurons, perceptrons, multilayer perceptrons, and backpropagation), machine learning for signals and time series, anomaly detection for predictive maintenance, convolutional neural networks with transfer learning, and the basics of reinforcement learning for control. Students deploy models on microcontrollers (edge AI), use large language models as engineering tools with proper verification, and assess the reliability, safety, and ethics of AI systems. Throughout the course, students learn why AI matters to society, Indonesia, and electrical engineering; how to judge the quality of an AI system in general and for a specific problem; the key terminology of AI; and the developments of the past decade and their connection to electrical engineering products. Learning is delivered through lectures, software and hardware labs, and a joint team project with other fifth-semester courses that includes identifying business opportunities.
 >
 > **Daftar Pustaka – Bibliography**
 > - Russell, S., & Norvig, P. (2021). *Artificial Intelligence: A Modern Approach* (4th ed.). Pearson.
@@ -272,7 +274,7 @@ Mata kuliah ini mengajarkan **alur kerja ML secara langsung** pada data teknik e
 
 | Topik | Di mata kuliah ini | Di mata kuliah pilihan (pendalaman) |
 |---|---|---|
-| Alur kerja ML | Fitur, label, *loss*, *gradient descent*, pembagian data, *overfitting*, metrik; dipraktikkan pada data sensor | Validasi silang, regularisasi, *bias–variance trade-off* secara formal |
+| Alur kerja ML | Fitur, label, *loss*, *gradient descent*, pembagian data, kebocoran data; *underfitting*/*overfitting* sebagai bias–varians secara intuitif; metrik regresi (MAE, RMSE, R²) dan klasifikasi (*confusion matrix*, akurasi, presisi, *recall*, F1); dipraktikkan pada data sensor | Validasi silang, regularisasi, dekomposisi bias–varians secara matematis, kurva ROC/PR lanjut |
 | Jaringan saraf tiruan | Neuron, perceptron, MLP, *backpropagation*; diimplementasikan sebagai model dasar ML | Optimizer, inisialisasi, normalisasi, *dropout* |
 | Algoritma ML klasik | Regresi, regresi logistik, KNN, pohon keputusan, K-Means; dipakai dengan scikit-learn pada data sinyal | Teori dan penyetelan; SVM, *ensemble*, dan algoritma lain |
 | Deret waktu dan anomali | *Windowing*, fitur domain waktu/frekuensi, deteksi anomali | Model sekuensial dan metode lanjut |
@@ -285,7 +287,7 @@ Mata kuliah ini mengajarkan **alur kerja ML secara langsung** pada data teknik e
 
 Buku Kurikulum 2024 (Bagian 10.3, *Milestone Pembelajaran Kewirausahaan*) menetapkan **tugas besar gabungan** pada semester III/ganjil untuk empat mata kuliah: Praktikum Sinyal Diskrit, Otomatisasi, & IoT; Sistem IoT; **Kecerdasan Buatan**; dan Sistem Tertanam. Tugas besar ini menjadi milestone kewirausahaan semester 5, sehingga proyek mata kuliah ini **bukan proyek AI terpisah**, melainkan bagian dari proyek gabungan tersebut.
 
-**Bentuk.** Satu tim mengerjakan satu produk: sistem tertanam/IoT berbasis ESP32 yang memiliki komponen kecerdasan buatan. Contoh: klasifikasi getaran motor untuk perawatan prediktif, pengendali fuzzy pada aktuator, deteksi anomali data sensor, atau *keyword spotting* untuk perangkat rumah pintar.
+**Bentuk.** Satu tim mengerjakan satu produk: sistem tertanam/IoT berbasis ESP32 yang memiliki komponen kecerdasan buatan. Tim harus menunjukkan bahwa komponen AI memang diperlukan, yaitu lebih baik daripada solusi non-AI yang sederhana. Contoh: klasifikasi getaran motor untuk perawatan prediktif, pengendali fuzzy pada aktuator, deteksi anomali data sensor, atau *keyword spotting* untuk perangkat rumah pintar.
 
 **Pembagian penilaian antarmata kuliah (usulan, perlu disepakati dosen koordinator):**
 
@@ -299,6 +301,20 @@ Buku Kurikulum 2024 (Bagian 10.3, *Milestone Pembelajaran Kewirausahaan*) meneta
 **Jadwal bersama.** Proposal pada pertemuan 8 (minggu RPS 9), laporan kemajuan pada pertemuan 11 (minggu RPS 12), serta presentasi dan demonstrasi bersama pada minggu RPS 16.
 
 **Peluang bisnis.** Disarankan satu *Lean Canvas* atau *Business Model Canvas* bersama per tim, dinilai dengan satu rubrik yang disepakati oleh Kecerdasan Buatan dan Sistem Tertanam, agar mahasiswa tidak dinilai dua kali dengan kriteria yang berbeda.
+
+### 5.9 Benang merah lintas pertemuan
+
+Tujuh tema berikut tidak berdiri sebagai pertemuan sendiri, tetapi dijalankan di setiap pertemuan. Rinciannya per pertemuan ada di Bagian 9.1, istilah di Lampiran A, dan perkembangan AI di Lampiran B.
+
+| No. | Benang merah | Wujud dalam mata kuliah |
+|---|---|---|
+| T1 | **Apa dan mengapa AI** | Pertemuan 1: definisi AI; alasan AI dibutuhkan; manfaat bagi kemanusiaan, Indonesia (Strategi Nasional Kecerdasan Artifisial 2020–2045, SE Menkominfo No. 9/2023 tentang Etika Kecerdasan Artifisial, Peta Jalan AI Nasional yang sedang diproses menjadi Perpres), rekayasa, dan teknik elektro, **disandingkan dengan biaya dan risikonya** (konsumsi energi, dampak pada pekerjaan, penyalahgunaan, ketergantungan pada teknologi impor); peran AI di peminatan **kendali, sistem tertanam, dan elektronika**. Contoh per peminatan diulang di setiap topik (Bagian 9.1). |
+| T2 | **Metakognisi: belajar AI untuk memahami cara kita belajar** | Setiap topik ditutup dengan refleksi singkat yang **tidak dinilai**. Konsep AI dipakai sebagai metafora untuk memikirkan cara belajar: menghafal soal latihan vs memahami (*overfitting* vs generalisasi), heuristik, eksplorasi vs eksploitasi dalam memilih bahan belajar, umpan balik sebagai *loss*, dan bias dalam penilaian. Dosen menegaskan bahwa ini **metafora**: JST dan algoritma lain tidak bekerja seperti otak manusia. Pertemuan 13 membahas LLM sebagai mitra belajar, bukan pengganti berpikir. |
+| T3 | **Cara menilai AI** | AI yang baik adalah AI yang **sesuai tujuan**: memenuhi kebutuhan sistem dan mengungguli *baseline* sederhana, bukan sekadar skor tinggi. Pertemuan 1 memperkenalkan **kartu penilaian AI** yang diawali pertanyaan **"apakah perlu AI?"**: solusi non-AI (PID, tabel *lookup*, aturan ambang) sering lebih murah, aman, dan mudah disertifikasi. Butir kartu: kebutuhan sistem, perbandingan dengan solusi non-AI atau *baseline*, kinerja, generalisasi, ketangguhan, efisiensi sumber daya (latensi, memori, energi), kebutuhan data dan biaya, *explainability*, keselamatan, dan keadilan. Setiap topik menambahkan metrik spesifik bidangnya (Bagian 9.1), dan kartu ini **wajib dipakai dalam laporan tugas besar** (R1). |
+| T4 | **Istilah kunci dan kapan dipakai** | Setiap pertemuan memperkenalkan istilahnya dan konteks pemakaiannya; dikumpulkan dalam Lampiran A. Istilah yang bermakna ganda, seperti *bias*, dibahas eksplisit. |
+| T5 | **Perkembangan AI satu dekade terakhir** | Tonggak perkembangan disisipkan pada topik yang relevan dan dirangkum pada pertemuan 14, beserta kaitannya dengan proyek dan produk TE (Lampiran B). |
+| T6 | **Metrik dan contoh sistem TE di setiap topik** | Setiap pertemuan memuat cara menilai hasil AI dan contoh sistem TE dari peminatan kendali, sistem tertanam, dan elektronika (Bagian 9.1). |
+| T7 | **Fokus pada implementasi saat ini; AI masa depan sebagai pengayaan** | Algoritma yang diajarkan dan dinilai adalah yang dipakai di industri dan proyek di Indonesia saat ini. Topik masa depan disisipkan sebagai pengayaan singkat yang tidak dinilai (Bagian 9.1). |
 
 ## 6. Kompetensi Mata Kuliah (K1–K6)
 
@@ -337,35 +353,35 @@ Diturunkan dari matriks bobot asesmen (Bagian 10.3).
 
 | PLO | CLO | Kontribusi |
 |---|---|:---:|
-| PLO-03 Engineering Knowledge | CLO-1 | **35%** |
-| PLO-07 Modern Tools Utilization | CLO-2 | **35%** |
-| PLO-10 Team work | CLO-3 | **20%** |
-| PLO-12 Entrepreneurship skill | CLO-4 | **10%** |
+| PLO-03 Engineering Knowledge | CLO-1 | **49%** |
+| PLO-07 Modern Tools Utilization | CLO-2 | **37%** |
+| PLO-10 Team work | CLO-3 | **6%** |
+| PLO-12 Entrepreneurship skill | CLO-4 | **8%** |
 | **Total** | | **100%** |
 
 Sebagai pembanding: RPS v0 memberi CLO-4 (PLO-12) bobot 0%, sehingga PLO-12 tidak pernah terukur. RPS Sistem Tertanam memberi CLO peluang bisnis 5%.
 
 ## 8. Sub-CLO (Sub-CPMK), Indikator, dan Bobot
 
-Setiap Sub-CLO dirumuskan dengan kata kerja operasional dan memenuhi kriteria SMART: spesifik, terukur, dapat dicapai, realistis, dan berbatas waktu. Kolom bobot mengikuti template RPS Telkom; bobot seluruh Sub-CLO berjumlah 100.
+Setiap Sub-CLO dirumuskan dengan kata kerja operasional dan memenuhi kriteria SMART: spesifik, terukur, dapat dicapai, realistis, dan berbatas waktu. Kolom bobot mengikuti template RPS Telkom: bobot setiap Sub-CLO adalah jumlah bobot asesmen yang menilainya (rinciannya di Bagian 10.3), dan seluruhnya berjumlah 100.
 
 | Kode | Rumusan Sub-CLO | Level | CLO | Indikator ketercapaian | Bobot (%) |
 |---|---|---|---|---|:---:|
-| Sub-CLO-1 | Mampu menjelaskan peran dan paradigma AI di teknik elektro saat ini (simbolik, kecerdasan komputasional, berbasis data, generatif), konsep agen cerdas, serta perbedaan AI di *cloud* dan di perangkat tepi | C2 | CLO-1 | Mengklasifikasikan ≥5 aplikasi AI di sistem elektronika, kendali, atau tertanam ke paradigma yang sesuai, beserta tempat komputasinya | 3 |
-| Sub-CLO-2 | Mampu memformulasikan masalah sebagai ruang keadaan dan menerapkan BFS, DFS, dan A\* untuk perencanaan jalur atau *routing* | C3 | CLO-1, CLO-2 | Formulasi keadaan, aksi, dan tujuan benar; A\* menemukan jalur optimal; dapat menjelaskan syarat heuristik *admissible* | 5 |
-| Sub-CLO-3 | Mampu menyusun aturan IF–THEN dan merancang pengendali fuzzy (fungsi keanggotaan, basis aturan, inferensi Mamdani, defuzzifikasi) | C3 | CLO-1, CLO-2 | Pengendali fuzzy menghasilkan respons stabil pada simulasi suhu atau motor; basis aturan konsisten | 6 |
+| Sub-CLO-1 | Mampu menjelaskan apa itu AI, mengapa AI dibutuhkan, serta manfaat beserta biaya dan risikonya bagi kemanusiaan, Indonesia, rekayasa, teknik elektro, dan peminatan kendali, sistem tertanam, dan elektronika; membedakan pencarian, optimasi, dan pembelajaran; menentukan kapan solusi non-AI lebih tepat; serta menggunakan kartu penilaian AI untuk menilai suatu sistem AI | C2 | CLO-1 | Memberi ≥1 contoh manfaat dan ≥1 risiko AI untuk tiap peminatan; mengklasifikasikan ≥5 aplikasi AI ke paradigma, jenis masalah, dan tempat komputasinya; menyebut ≥1 kasus ketika solusi non-AI lebih tepat; menilai satu produk AI dengan kartu penilaian | 5 |
+| Sub-CLO-2 | Mampu memformulasikan masalah sebagai ruang keadaan dan menerapkan BFS, DFS, dan A\* untuk perencanaan jalur atau *routing* | C3 | CLO-1, CLO-2 | Formulasi keadaan, aksi, dan tujuan benar; A\* menemukan jalur optimal; dapat menjelaskan syarat heuristik *admissible* | 6 |
+| Sub-CLO-3 | Mampu menyusun aturan IF–THEN dan merancang pengendali fuzzy (fungsi keanggotaan, basis aturan, inferensi Mamdani, defuzzifikasi) | C3 | CLO-1, CLO-2 | Pengendali fuzzy menghasilkan respons stabil pada simulasi suhu atau motor (dinilai dari *overshoot*, *settling time*, dan galat tunak); basis aturan IF–THEN konsisten dan dapat ditelusuri | 6 |
 | Sub-CLO-4 | Mampu memformulasikan masalah optimasi (fungsi objektif, kendala) dan menerapkan PSO dan GA untuk penyetelan parameter, serta menganalisis konvergensinya | C3–C4 | CLO-1, CLO-2 | PID atau parameter rangkaian tersetel; grafik konvergensi PSO dan GA dibandingkan dan ditafsirkan | 6 |
-| Sub-CLO-5 | Mampu menerapkan teorema Bayes dan jaringan Bayes sederhana untuk diagnosis gangguan dan fusi sensor | C3 | CLO-1 | Perhitungan probabilitas posterior benar; struktur jaringan Bayes sesuai hubungan sebab-akibat | 5 |
-| Sub-CLO-6 | Mampu menerapkan alur kerja pembelajaran mesin pada data sensor: fitur dan label, fungsi *loss*, *gradient descent*, pembagian data latih/validasi/uji, *overfitting*, dan metrik evaluasi | C3 | CLO-1, CLO-2 | Dataset dibagi tanpa kebocoran data; regresi sederhana dilatih dengan *gradient descent*; *overfitting* dikenali dari kurva latih dan validasi | 6 |
-| Sub-CLO-7 | Mampu menjelaskan JST sebagai model dasar pembelajaran mesin (neuron, fungsi aktivasi, perceptron, *multilayer perceptron*) dan mengimplementasikan *backpropagation* | C3 | CLO-1, CLO-2 | Perceptron diimplementasikan dari nol; MLP terlatih dengan kurva *loss* konvergen; peran fungsi aktivasi dan *backpropagation* dijelaskan | 7 |
-| Sub-CLO-8 | Mampu menerapkan algoritma ML klasik (regresi, regresi logistik, KNN, pohon keputusan) pada fitur sinyal dan membandingkannya dengan JST | C3–C4 | CLO-1, CLO-2 | Model klasifikasi gangguan atau estimasi beban dievaluasi dengan metrik yang tepat; perbandingan dengan JST disimpulkan | 6 |
-| Sub-CLO-9 | Mampu menerapkan pengolahan deret waktu (*windowing*, fitur domain waktu/frekuensi), *clustering*, dan deteksi anomali untuk perawatan prediktif | C4 | CLO-1, CLO-2 | Anomali pada data getaran atau arus motor terdeteksi dan ditafsirkan secara fisik; ambang deteksi dijustifikasi | 6 |
-| Sub-CLO-10 | Mampu menjelaskan konsep CNN (konvolusi, *pooling*) dan menerapkan *transfer learning* untuk klasifikasi sinyal atau citra, serta mengenali kegunaan RNN dan *transformer* | C3 | CLO-1, CLO-2 | Konvolusi sederhana dihitung secara manual; model terlatih disesuaikan untuk data spektrogram atau citra dan dievaluasi | 5 |
-| Sub-CLO-11 | Mampu menjalankan alur Edge AI pada ESP32: akuisisi data dari sensor, pelatihan, kuantisasi, *deploy*, serta mengukur memori, latensi, dan akurasi | C3–C4 | CLO-2 | Model berjalan di ESP32 DevKit; memori, latensi, dan akurasi dilaporkan dan dibandingkan dengan versi tidak terkuantisasi | 7 |
+| Sub-CLO-5 | Mampu menerapkan teorema Bayes dan jaringan Bayes sederhana untuk diagnosis gangguan dan fusi sensor | C3 | CLO-1 | Perhitungan probabilitas posterior benar; struktur jaringan Bayes sesuai hubungan sebab-akibat | 7 |
+| Sub-CLO-6 | Mampu menerapkan alur kerja pembelajaran mesin pada data sensor (fitur dan label, fungsi *loss*, *gradient descent*, pembagian data, kebocoran data), menjelaskan *underfitting* dan *overfitting* sebagai bias dan varians, serta menilai model regresi dengan MAE, RMSE, dan R² | C3 | CLO-1, CLO-2 | Dataset dibagi tanpa kebocoran data; bias dan varians dijelaskan dari kurva latih–validasi pada model dengan kompleksitas berbeda; MAE, RMSE, dan R² dihitung dan ditafsirkan | 6 |
+| Sub-CLO-7 | Mampu menjelaskan JST sebagai model dasar pembelajaran mesin (neuron, fungsi aktivasi, perceptron, *multilayer perceptron*), mengimplementasikan *backpropagation*, serta menilai klasifikasi dengan *confusion matrix*, akurasi, presisi, *recall*, dan F1 | C3 | CLO-1, CLO-2 | Perceptron diimplementasikan dari nol; MLP terlatih dengan kurva *loss* konvergen; *confusion matrix* dibaca dengan benar; presisi, *recall*, dan F1 dihitung dan ditafsirkan | 6 |
+| Sub-CLO-8 | Mampu menerapkan algoritma ML klasik (regresi, regresi logistik, KNN, pohon keputusan) pada fitur sinyal dan membandingkannya dengan JST serta *baseline* menggunakan F1 (termasuk macro-F1), dengan memperhatikan ketidakseimbangan kelas | C3–C4 | CLO-1, CLO-2 | Model klasifikasi gangguan dibandingkan dengan *baseline* dan JST memakai macro-F1; dampak ketidakseimbangan kelas terhadap akurasi dijelaskan | 3 |
+| Sub-CLO-9 | Mampu menerapkan pengolahan deret waktu (*windowing*, fitur domain waktu/frekuensi), *clustering*, dan deteksi anomali untuk perawatan prediktif, serta memilih ambang deteksi berdasarkan kompromi presisi–*recall* dan tingkat alarm palsu | C4 | CLO-1, CLO-2 | Anomali pada data getaran atau arus motor terdeteksi dan ditafsirkan secara fisik; ambang deteksi dipilih dengan menimbang biaya alarm palsu dan gangguan yang terlewat | 3 |
+| Sub-CLO-10 | Mampu menjelaskan konsep CNN (konvolusi, *pooling*) dan menerapkan *transfer learning* untuk klasifikasi sinyal atau citra, serta mengenali kegunaan RNN dan *transformer* | C3 | CLO-1, CLO-2 | Konvolusi sederhana dihitung secara manual; model terlatih disesuaikan untuk data spektrogram atau citra dan dievaluasi | 3 |
+| Sub-CLO-11 | Mampu menjalankan alur Edge AI pada ESP32: akuisisi data dari sensor, pelatihan, kuantisasi, *deploy*, serta mengukur memori, latensi, dan akurasi | C3–C4 | CLO-2 | Model berjalan di ESP32 DevKit; memori, latensi, dan akurasi dilaporkan dan dibandingkan dengan versi tidak terkuantisasi | 3 |
 | Sub-CLO-12 | Mampu menjelaskan dasar *reinforcement learning* (agen, lingkungan, *reward*, Q-learning) dan menerapkannya pada contoh kendali sederhana, serta menentukan kapan RL atau kendali klasik lebih tepat | C2–C3 | CLO-1 | Q-learning pada simulasi sederhana mencapai tujuan; perbandingan dengan pendekatan kendali klasik dijelaskan | 4 |
-| Sub-CLO-13 | Mampu memanfaatkan LLM sebagai alat rekayasa (penulisan kode/*firmware*, dokumentasi, agen dan *tool use*) serta memverifikasi dan menguji keluarannya | C3–C4, A2 | CLO-2 | Kesalahan pada kode hasil LLM ditemukan melalui pengujian dan diperbaiki; penggunaan LLM dinyatakan secara jujur | 4 |
-| Sub-CLO-14 | Mampu menganalisis keandalan dan tanggung jawab sistem AI di teknik elektro: keselamatan, ketangguhan, *explainability*, bias data, konsumsi energi, dan etika | C4, A2 | CLO-1 | Risiko dan mitigasi diidentifikasi secara spesifik untuk satu studi kasus sistem AI di bidang TE | 3 |
-| Sub-CLO-15 | Mampu bekerja sama dalam tim tugas besar gabungan untuk menerapkan dan menganalisis solusi AI pada sistem tertanam/IoT, serta mengidentifikasi peluang bisnisnya | C3–C4, A2, P3 | CLO-2, CLO-3, CLO-4 | Tugas besar memenuhi rubrik R1 dengan skor minimal "Baik" pada seluruh dimensi | 27 |
+| Sub-CLO-13 | Mampu memanfaatkan LLM sebagai alat rekayasa (penulisan kode/*firmware*, dokumentasi, agen dan *tool use*) serta memverifikasi dan menguji keluarannya | C3–C4, A2 | CLO-2 | Kesalahan pada kode hasil LLM ditemukan melalui pengujian dan diperbaiki; penggunaan LLM dinyatakan secara jujur | 3 |
+| Sub-CLO-14 | Mampu menganalisis perkembangan AI satu dekade terakhir dan kaitannya dengan produk teknik elektro, serta keandalan dan tanggung jawab sistem AI (keselamatan, ketangguhan, *explainability*, bias data, konsumsi energi, etika) | C4, A2 | CLO-1 | Menghubungkan ≥3 tonggak perkembangan AI dengan produk atau proyek TE; risiko dan mitigasi diidentifikasi untuk satu studi kasus sistem AI di bidang TE | 4 |
+| Sub-CLO-15 | Mampu bekerja sama dalam tim tugas besar gabungan untuk menerapkan dan menganalisis solusi AI pada sistem tertanam/IoT, serta mengidentifikasi peluang bisnisnya | C3–C4, A2, P3 | CLO-1, CLO-2, CLO-3, CLO-4 | Tugas besar memenuhi rubrik R1 dengan skor minimal "Baik" pada seluruh dimensi | 35 |
 | **Total** | | | | | **100** |
 
 ## 9. Rencana Pembelajaran Mingguan
@@ -376,22 +392,43 @@ Urutan pertemuan mengikuti alur: AI klasik yang tetap relevan (pertemuan 2–5),
 
 | Pertemuan | Minggu RPS | Sub-CLO | Bahan kajian | Bentuk dan metode | Pengalaman belajar mahasiswa | Penilaian |
 |---|:---:|---|---|---|---|---|
-| 1 | 1 | 1 | Peta AI di teknik elektro saat ini; paradigma AI; agen cerdas; AI di *cloud* vs perangkat tepi | K: kuliah interaktif, diskusi kelompok | Memetakan aplikasi AI di sistem elektronika, kendali, dan tertanam | Kuis 1 |
+| 1 | 1 | 1 | Apa itu AI dan mengapa AI; manfaat beserta biaya dan risikonya bagi kemanusiaan, Indonesia (Stranas KA, etika dan Peta Jalan AI Nasional), rekayasa, dan TE; AI di peminatan kendali, sistem tertanam, dan elektronika; paradigma AI; pencarian vs optimasi vs pembelajaran; kartu penilaian AI dan kapan tidak perlu AI; refleksi metakognitif | K: kuliah interaktif, diskusi kelompok | Memetakan aplikasi AI per peminatan dan menilai satu produk AI dengan kartu penilaian | Kuis 1 |
 | 2 | 2 | 2 | Formulasi ruang keadaan; BFS, DFS, A\*, heuristik | K + P: *live coding* | Menerapkan A\* untuk perencanaan jalur robot atau *routing* | Lap. praktikum 1 |
 | 3 | 3 | 3 | Penalaran berbasis aturan; himpunan fuzzy, fungsi keanggotaan, inferensi Mamdani, defuzzifikasi | K + P: simulasi | Merancang pengendali fuzzy suhu atau motor | Lap. praktikum 2 |
 | 4 | 4 | 4 | Fungsi objektif dan kendala; PSO dan GA; belajar sebagai optimasi | K + P | Menyetel PID dengan PSO dan GA, lalu membandingkan konvergensinya | Lap. praktikum 3 |
 | 5 | 5 | 5 | Probabilitas, teorema Bayes, jaringan Bayes, fusi sensor | K: *problem solving* terbimbing | Membangun jaringan Bayes untuk diagnosis gangguan peralatan | Kuis 2 |
-| 6 | 6 | 6 | Alur kerja ML: fitur, label, *loss*, *gradient descent*, pembagian data, *overfitting*, metrik | K + P (Google Colab) | Melatih regresi sederhana dengan *gradient descent* pada data sensor dan menelaah kurva latih-validasi | Lap. praktikum 4 |
-| 7 | 7 | 7 | JST sebagai model dasar ML: neuron, fungsi aktivasi, perceptron, MLP, *backpropagation* | K + P | Mengimplementasikan perceptron dari nol, lalu MLP dengan Keras/PyTorch | Lap. praktikum 5 |
+| 6 | 6 | 6 | Alur kerja ML: fitur, label, *loss*, *gradient descent*, pembagian data, kebocoran data; *underfitting*/*overfitting* sebagai bias–varians; metrik regresi MAE, RMSE, R² | K + P (Google Colab) | Melatih regresi sederhana dengan *gradient descent* pada data sensor dan menelaah kurva latih-validasi | Lap. praktikum 4 |
+| 7 | 7 | 7 | JST sebagai model dasar ML: neuron, fungsi aktivasi, perceptron, MLP, *backpropagation*; *confusion matrix*, akurasi, presisi, *recall*, F1 | K + P | Mengimplementasikan perceptron dari nol, lalu MLP dengan Keras/PyTorch | Lap. praktikum 5 |
 | — | 8 | — | **UTS** (cakupan pertemuan 1–7) | Tes tulis | — | UTS |
-| 8 | 9 | 8 | ML klasik untuk sinyal: regresi, regresi logistik, KNN, pohon keputusan; ekstraksi fitur sinyal | K + P (scikit-learn); PjBL dimulai | Klasifikasi gangguan atau estimasi beban, dibandingkan dengan JST; **menyusun proposal tugas besar gabungan** | Lap. praktikum 6; proposal tugas besar |
-| 9 | 10 | 9 | Deret waktu: *windowing*, fitur domain waktu/frekuensi; *clustering*; deteksi anomali; perawatan prediktif | K + P: CM motor industri | Mendeteksi anomali pada data getaran atau arus motor | Lap. praktikum 7 |
+| 8 | 9 | 8 | ML klasik untuk sinyal: regresi, regresi logistik, KNN, pohon keputusan; ekstraksi fitur sinyal; *baseline*, macro-F1, ketidakseimbangan kelas | K + P (scikit-learn); PjBL dimulai | Klasifikasi gangguan atau estimasi beban, dibandingkan dengan JST; **menyusun proposal tugas besar gabungan** | Lap. praktikum 6; proposal tugas besar |
+| 9 | 10 | 9 | Deret waktu: *windowing*, fitur domain waktu/frekuensi; *clustering*; deteksi anomali; ambang deteksi, kompromi presisi–*recall*, alarm palsu; perawatan prediktif | K + P: CM motor industri | Mendeteksi anomali pada data getaran atau arus motor | Lap. praktikum 7 |
 | 10 | 11 | 10 | CNN: konvolusi dan *pooling*; *transfer learning*; pengenalan RNN dan *transformer* | K + P | Menyesuaikan model terlatih untuk klasifikasi spektrogram suara/getaran atau citra | Lap. praktikum 8 |
 | 11 | 12 | 11 | Edge AI/TinyML: akuisisi data, pelatihan, kuantisasi, *deploy*, pengukuran memori dan latensi | P: praktikum perangkat keras; PjBL | Membawa model dari data sensor hingga berjalan di ESP32 DevKit; **laporan kemajuan tugas besar gabungan** | Lap. praktikum 9; kemajuan tugas besar |
 | 12 | 13 | 12 | *Reinforcement learning*: agen, lingkungan, *reward*, Q-learning; RL vs kendali klasik | K + demo simulasi | Menjalankan Q-learning pada contoh kendali sederhana | Kuis 3 |
 | 13 | 14 | 13 | LLM sebagai alat rekayasa: cara kerja konseptual, *prompting*, pembuatan kode/*firmware*, agen dan *tool use*, verifikasi dan pengujian, keamanan data | K + P: CM | Memakai LLM untuk tugas *firmware* atau analisis data, lalu menguji dan merefleksikan hasilnya | Refleksi tertulis |
-| 14 | 15 | 14 | AI andal dan bertanggung jawab di TE: keselamatan, ketangguhan, *explainability*, bias data, konsumsi energi, etika dan integritas | K: diskusi, CM | Menganalisis risiko satu studi kasus sistem AI dan menerapkannya pada tugas besar | Kuis 4 |
+| 14 | 15 | 14 | Perkembangan AI 2016–2026 dan kaitannya dengan produk TE; AI andal dan bertanggung jawab: keselamatan, ketangguhan, *explainability*, bias data, konsumsi energi, etika dan integritas | K: diskusi, CM | Menghubungkan tonggak perkembangan AI dengan produk TE dan menganalisis risiko satu studi kasus untuk tugas besar | Kuis 4 |
 | — | 16 | 15 | **Presentasi dan demonstrasi tugas besar gabungan** bersama Sistem Tertanam, Sistem IoT, dan Praktikum Sinyal Diskrit, Otomatisasi, & IoT | Presentasi, demo | Mempresentasikan solusi, termasuk *canvas* peluang bisnis | Tugas besar gabungan |
+
+### 9.1 Cara menilai AI, contoh sistem TE, dan pengayaan per pertemuan
+
+Kolom contoh mengutamakan implementasi yang dipakai di industri dan proyek di Indonesia saat ini (benang merah T6 dan T7). Kolom pengayaan berisi topik masa depan yang disisipkan singkat dan **tidak dinilai**. Kolom refleksi menjalankan benang merah T2; isinya metafora untuk memikirkan cara belajar dan tidak dinilai.
+
+| Pertemuan | Cara menilai AI (metrik) | Contoh sistem TE (kendali · tertanam · elektronika) | Pengayaan masa depan (tidak dinilai) | Refleksi metakognitif (tidak dinilai) |
+|---|---|---|---|---|
+| 1 | Kartu penilaian umum, diawali "apakah perlu AI?": kebutuhan sistem, perbandingan dengan solusi non-AI, kinerja, generalisasi, ketangguhan, latensi/memori/energi, kebutuhan data, *explainability*, keselamatan | Pengatur kecepatan motor · perangkat *wake-word* · inspeksi visual PCB | Arah AI menurut Peta Jalan AI Nasional | Apa bedanya menghafal dan memahami? |
+| 2 | Optimalitas, kelengkapan, jumlah simpul yang dieksplorasi, biaya jalur | Perencanaan jalur AGV/robot · *routing* jaringan sensor · *autorouting* PCB | Perencanaan multi-agen | Heuristik: jalan pintas berpikir yang berguna, kapan menyesatkan |
+| 3 | *Overshoot*, *settling time*, galat tunak, IAE | Pengendali fuzzy motor/pemanas · AC dan *rice cooker* fuzzy · kompensasi nonlinier sensor | Sistem neuro-fuzzy (ANFIS) | Berpikir dengan kategori bertingkat, bukan hitam-putih |
+| 4 | Nilai *fitness* terbaik, kecepatan konvergensi, konsistensi antar-run (rerata ± simpangan baku) | Penyetelan PID · MPPT panel surya · desain filter dan antena | Metaheuristik hibrida, optimasi berbantuan ML | Mencoba banyak kemungkinan vs memperbaiki satu jawaban |
+| 5 | Kebenaran posterior, kalibrasi, alarm palsu vs gangguan terlewat | Diagnosis gangguan transformator · fusi sensor IMU · diagnosis kesalahan rangkaian | Pemrograman probabilistik | Memperbarui keyakinan saat ada bukti baru |
+| 6 | MAE, RMSE, R²; galat latih vs validasi; bias–varians | Estimasi *state of charge* baterai · kalibrasi sensor · prakiraan beban | AutoML | Belajar dari umpan balik; bahaya menghafal soal latihan |
+| 7 | *Confusion matrix*, akurasi, presisi, *recall*, F1 | Klasifikasi kondisi motor · pengenalan gestur dari IMU · klasifikasi sinyal sensor | *Foundation model* | Membaca kesalahan sendiri secara sistematis |
+| 8 | Macro-F1 terhadap *baseline*, ketidakseimbangan kelas, waktu inferensi | Klasifikasi jenis gangguan · klasifikasi modulasi · deteksi komponen cacat | *Ensemble* dan *gradient boosting* modern | Membandingkan cara belajar secara adil |
+| 9 | Presisi–*recall* pada berbagai ambang, tingkat alarm palsu, waktu deteksi | Perawatan prediktif motor dan pompa · pemantauan kualitas daya · deteksi anomali pada *smart meter* | Model *transformer* untuk deret waktu | Menyadari pola yang tidak biasa |
+| 10 | F1, ukuran model (jumlah parameter), akurasi setelah *transfer learning* | Kontrol visual robot · *keyword spotting* · inspeksi visual PCB | *Vision transformer*, model multimodal | Memanfaatkan pengetahuan lama untuk masalah baru |
+| 11 | Penurunan akurasi setelah kuantisasi, latensi (ms), RAM/*flash*, energi per inferensi | Node sensor cerdas · perangkat suara pada ESP32 · sensor dengan inti ML terpadu | NPU dan akselerator AI, akselerasi FPGA, komputasi neuromorfik | Bekerja dengan sumber daya terbatas |
+| 12 | Imbalan kumulatif, jumlah episode hingga konvergen, kepatuhan batas keselamatan | Manajemen energi HVAC · pengisian baterai · kendali motor (simulasi) | *Deep RL*, *sim-to-real* | Eksplorasi vs eksploitasi dalam belajar |
+| 13 | Persentase kode lolos uji, kesalahan/halusinasi yang ditemukan, waktu yang dihemat | Draf *firmware* · tanya-jawab *datasheet* · pembuatan kasus uji | Agen AI otonom untuk rekayasa | LLM sebagai mitra belajar, bukan pengganti berpikir |
+| 14 | Ketangguhan, *explainability*, keadilan, jejak energi | ADAS · chip akselerator AI · *smart grid* | Arah AI satu dekade ke depan | Bias dalam penilaian kita sendiri |
 
 ## 10. Opsi Asesmen
 
@@ -400,7 +437,7 @@ Urutan pertemuan mengikuti alur: AI klasik yang tetap relevan (pertemuan 2–5),
 | Ranah | Teknik | Instrumen | Digunakan untuk |
 |---|---|---|---|
 | Pengetahuan | Tes tulis (pilihan ganda, uraian, hitungan), kuis LMS | Kunci jawaban, rubrik holistik (R5) | CLO-1 |
-| Keterampilan | Unjuk kerja: praktikum, implementasi kode, demo | Rubrik kunci (R2), rubrik analitik (R1) | CLO-2, CLO-3 |
+| Keterampilan | Unjuk kerja: praktikum, implementasi kode, demo | Rubrik kunci (R2), rubrik analitik (R1) | CLO-1, CLO-2 |
 | Keterampilan umum | Presentasi, laporan teknis | Rubrik skala persepsi (R3), dimensi peluang bisnis pada R1 | CLO-3, CLO-4 |
 | Sikap | Penilaian diri dan antarteman, observasi | Rubrik skala persepsi (R4) | CLO-3 |
 
@@ -433,13 +470,34 @@ Kategori mengikuti template RPS Telkom: Aktivitas Partisipatif, Kognitif/Pengeta
 
 | Kategori | Komponen | CLO-1 | CLO-2 | CLO-3 | CLO-4 | Total |
 |---|---|:---:|:---:|:---:|:---:|:---:|
-| Aktivitas Partisipatif | Praktikum (9 laporan) dan refleksi penggunaan LLM (pertemuan 13) | — | 30 | — | — | 30 |
-| Kognitif/Pengetahuan | Kuis (4 kali) | 15 | — | — | — | 15 |
+| Aktivitas Partisipatif | Praktikum (9 laporan) dan refleksi penggunaan LLM (pertemuan 13), masing-masing 3% | — | 30 | — | — | 30 |
+| Kognitif/Pengetahuan | Kuis 1 (3%), kuis 2–4 (masing-masing 4%) | 15 | — | — | — | 15 |
 | Kognitif/Pengetahuan | UTS | 20 | — | — | — | 20 |
-| Hasil Proyek | Tugas besar gabungan (rubrik R1) | — | 5 | 20 | 10 | 35 |
-| **Total per CLO** | | **35** | **35** | **20** | **10** | **100** |
+| Hasil Proyek | Tugas besar gabungan (rubrik R1) | 14 | 7 | 6 | 8 | 35 |
+| **Total per CLO** | | **49** | **37** | **6** | **8** | **100** |
 
 Nilai ketercapaian setiap CLO dihitung dari komponen yang memetakannya dan menjadi dasar pelaporan ketercapaian PLO. Ambang batas kelulusan mahasiswa 40,01 (indeks minimal D); mata kuliah dinyatakan berhasil bila minimal 85,5% mahasiswa berada di atas ambang batas.
+
+**Rincian bobot per Sub-CLO.** Bobot pada Bagian 8 diturunkan dari tabel berikut.
+
+| Sub-CLO | Kuis | Praktikum/tugas | UTS | Tugas besar | Total |
+|---|:---:|:---:|:---:|:---:|:---:|
+| 1 | 3 | — | 2 | — | 5 |
+| 2 | — | 3 | 3 | — | 6 |
+| 3 | — | 3 | 3 | — | 6 |
+| 4 | — | 3 | 3 | — | 6 |
+| 5 | 4 | — | 3 | — | 7 |
+| 6 | — | 3 | 3 | — | 6 |
+| 7 | — | 3 | 3 | — | 6 |
+| 8 | — | 3 | — | — | 3 |
+| 9 | — | 3 | — | — | 3 |
+| 10 | — | 3 | — | — | 3 |
+| 11 | — | 3 | — | — | 3 |
+| 12 | 4 | — | — | — | 4 |
+| 13 | — | 3 | — | — | 3 |
+| 14 | 4 | — | — | — | 4 |
+| 15 | — | — | — | 35 | 35 |
+| **Total** | **15** | **30** | **20** | **35** | **100** |
 
 ### 10.4 Prinsip penilaian
 
@@ -457,19 +515,19 @@ Seluruh asesmen dirancang memenuhi tujuh prinsip penilaian Permendiktisaintek 39
 
 ## 11. Rubrik Penilaian
 
-### R1. Rubrik analitik tugas besar gabungan (CLO-2, CLO-3, CLO-4)
+### R1. Rubrik analitik tugas besar gabungan (CLO-1, CLO-2, CLO-3, CLO-4)
 
-Skala: 4 = Sangat Baik, 3 = Baik, 2 = Cukup, 1 = Kurang. Rubrik ini hanya menilai bagian tugas besar yang menjadi tanggung jawab Kecerdasan Buatan (Bagian 5.8).
+Skala: 4 = Sangat Baik, 3 = Baik, 2 = Cukup, 1 = Kurang. Rubrik ini hanya menilai bagian tugas besar yang menjadi tanggung jawab Kecerdasan Buatan (Bagian 5.8). Dimensi teknis yang dikerjakan secara individu maupun tim dinilai sebagai penguasaan AI (CLO-1, CLO-2); CLO-3 hanya menilai kerja sama tim. Laporan wajib memuat **kartu penilaian AI** (Bagian 5.9, T3), termasuk perbandingan dengan solusi non-AI atau *baseline* sederhana.
 **Nilai tugas besar = Σ (poin maksimum dimensi × skor / 4)**, menghasilkan nilai 0–35 yang langsung masuk ke nilai akhir.
 
 | Dimensi | CLO | Poin maks | Sangat Baik (4) | Baik (3) | Cukup (2) | Kurang (1) |
 |---|:---:|:---:|---|---|---|---|
-| Formulasi masalah dan justifikasi metode AI | CLO-3 | 5 | Masalah dirumuskan jelas dan terukur; data atau representasi masalah tepat; metode AI dijustifikasi dengan membandingkan alternatif, termasuk alasan metode yang lebih sederhana tidak cukup | Masalah jelas; justifikasi logis tanpa perbandingan alternatif | Masalah kurang spesifik; justifikasi lemah | Masalah tidak jelas; metode dipilih tanpa alasan |
-| Implementasi dan integrasi pada ESP32/IoT | CLO-2 | 5 | Komponen AI berjalan penuh dan terintegrasi dengan sistem tertanam/IoT; kode terstruktur dan dapat direproduksi | Berjalan dan terintegrasi dengan kekurangan minor | Berjalan sebagian atau belum terintegrasi | Tidak berjalan |
-| Evaluasi hasil | CLO-3 | 5 | Metrik tepat, ada pembanding (*baseline*), hasil dianalisis secara kritis dan didukung grafik | Metrik tepat dan hasil dianalisis, tanpa pembanding | Metrik kurang tepat atau analisis dangkal | Tidak ada evaluasi yang bermakna |
-| Keterbatasan, risiko, dan etika | CLO-3 | 4 | Mode kegagalan, risiko keselamatan, dan isu etis diidentifikasi secara spesifik beserta mitigasinya; penggunaan AI generatif dinyatakan | Keterbatasan dan isu etis diidentifikasi tanpa mitigasi | Keterbatasan disebut secara umum | Tidak dibahas |
-| Kerja tim, presentasi, dan dokumentasi | CLO-3 | 6 | Pembagian peran jelas dan terdokumentasi; presentasi runtut dan menjawab pertanyaan dengan baik; laporan lengkap | Baik dengan kekurangan kecil | Peran kurang jelas, presentasi atau laporan kurang lengkap | Tidak memadai |
-| Peluang bisnis dan *value proposition* | CLO-4 | 10 | Peluang bisnis diturunkan dari kebutuhan pengguna nyata dan didukung data; segmen pelanggan, *value proposition*, dan pembeda dari solusi yang ada dirumuskan jelas dalam *canvas* | Peluang dan *value proposition* jelas, dukungan data terbatas | Peluang bisnis disebut secara umum tanpa *value proposition* yang jelas | Tidak ada |
+| Formulasi masalah dan justifikasi metode AI | CLO-1 | 4 | Masalah TE dirumuskan jelas dan terukur; kebutuhan akan AI dibuktikan: solusi non-AI atau *baseline* sederhana dicoba atau dianalisis dan terbukti tidak cukup | Masalah jelas; kebutuhan AI dijelaskan secara logis tanpa perbandingan dengan solusi non-AI | Masalah kurang spesifik; justifikasi lemah | Masalah tidak jelas; metode dipilih tanpa alasan |
+| Data dan model | CLO-1 | 5 | Data dikumpulkan atau dipilih dengan tepat, praproses terdokumentasi, pembagian data bebas kebocoran; model dan parameternya dipilih dengan alasan yang jelas | Data dan model tepat dengan kekurangan kecil | Data kurang representatif atau terdapat kebocoran data; pemilihan model kurang beralasan | Data atau model tidak sesuai |
+| Implementasi dan integrasi pada ESP32/IoT | CLO-2 | 7 | Komponen AI berjalan penuh di perangkat dan terintegrasi dengan sistem tertanam/IoT; kode terstruktur dan dapat direproduksi | Berjalan dan terintegrasi dengan kekurangan minor | Berjalan sebagian atau belum terintegrasi | Tidak berjalan |
+| Evaluasi hasil, keterbatasan, dan etika | CLO-1 | 5 | Kartu penilaian AI lengkap; metrik sesuai masalah dengan pembanding (*baseline* atau solusi non-AI), hasil dianalisis kritis dan didukung grafik; mode kegagalan, risiko keselamatan, dan isu etis diidentifikasi beserta mitigasinya | Evaluasi tepat; keterbatasan disebut tanpa mitigasi | Metrik kurang tepat atau analisis dangkal | Tidak ada evaluasi yang bermakna |
+| Kerja tim, presentasi, dan dokumentasi | CLO-3 | 6 | Pembagian peran jelas dan tercatat di log kontribusi; skor penilaian antarteman (R4) baik; presentasi runtut; laporan lengkap | Baik dengan kekurangan kecil | Peran kurang jelas atau kontribusi tidak merata; presentasi atau laporan kurang lengkap | Tidak memadai |
+| Peluang bisnis dan *value proposition* | CLO-4 | 8 | Peluang bisnis diturunkan dari masalah teknik yang nyata dan kebutuhan pelanggan yang masuk akal, didukung data; segmen pelanggan, *value proposition*, dan pembeda dari solusi yang ada dirumuskan jelas dalam *canvas* | Peluang dan *value proposition* jelas, dukungan data terbatas | Peluang bisnis disebut secara umum tanpa *value proposition* yang jelas | Tidak ada |
 | **Total** | | **35** | | | | |
 
 ### R2. Rubrik kunci laporan praktikum (CLO-2)
@@ -499,7 +557,7 @@ Digunakan sebagai alat bantu penilai untuk dimensi kerja tim, presentasi, dan do
 
 ### R4. Rubrik penilaian diri dan antarteman (sikap, CLO-3)
 
-Setiap anggota tim menilai dirinya dan setiap rekan setim. Rata-rata skor menjadi **faktor kontribusi** (0,8–1,1) yang mengalikan nilai tugas besar tim untuk masing-masing anggota.
+Setiap anggota tim menilai dirinya dan setiap rekan setim. Rata-rata skor menjadi salah satu masukan skor individu pada dimensi *Kerja tim, presentasi, dan dokumentasi* di R1 (CLO-3), bersama log kontribusi dan observasi dosen.
 
 | Aspek | 1 (Kurang) | 2 (Cukup) | 3 (Baik) | 4 (Sangat Baik) |
 |---|:---:|:---:|:---:|:---:|
@@ -508,7 +566,7 @@ Setiap anggota tim menilai dirinya dan setiap rekan setim. Rata-rata skor menjad
 | Kerja sama dan komunikasi | ☐ | ☐ | ☐ | ☐ |
 | Kejujuran (termasuk atribusi kode dan penggunaan AI generatif) | ☐ | ☐ | ☐ | ☐ |
 
-Konversi yang disarankan: rata-rata 3,5–4,0 → 1,1; 2,5–3,4 → 1,0; 1,5–2,4 → 0,9; di bawah 1,5 → 0,8. Nilai setelah dikalikan dibatasi maksimum 35.
+Konversi yang disarankan ke skor dimensi R1: rata-rata 3,5–4,0 → 4; 2,5–3,4 → 3; 1,5–2,4 → 2; di bawah 1,5 → 1. Dosen dapat menyesuaikan skor berdasarkan log kontribusi dan observasi.
 
 ### R5. Rubrik holistik soal uraian UTS dan kuis (CLO-1)
 
@@ -583,3 +641,71 @@ Usulan berikut melampaui ketentuan Buku Kurikulum 2024 dan memerlukan persetujua
 | 3 | Mengganti deskripsi mata kuliah resmi dengan usulan Bagian 5.6.2 | Deskripsi lama hanya mencakup logika fuzzy dan JST untuk sistem kendali |
 | 4 | Menetapkan ESP32 DevKit sebagai perangkat bersama untuk semester 5 | Memudahkan tugas besar gabungan dan praktikum Edge AI |
 | 5 | Memvalidasi isi revisi dengan mitra industri (PT Logicom Integrasi Teknologi), alumni, dan kelompok keahlian terkait | Memastikan topik baru (perawatan prediktif, Edge AI, LLM) sesuai kebutuhan pengguna lulusan |
+
+## Lampiran A. Kamus Istilah AI
+
+Istilah diperkenalkan pada pertemuan yang tercantum dan dipakai ulang sesudahnya (benang merah T4).
+
+| Istilah | Arti singkat | Kapan dipakai | Pertemuan |
+|---|---|---|:---:|
+| Kecerdasan buatan (AI) | Sistem yang melakukan tugas yang biasanya memerlukan kecerdasan manusia | Istilah payung; sebut paradigmanya bila perlu lebih tepat | 1 |
+| Agen cerdas | Entitas yang mengamati lingkungan dan bertindak untuk mencapai tujuan | Membahas sistem AI yang berinteraksi dengan lingkungan | 1 |
+| Pencarian / optimasi / pembelajaran | Menemukan solusi di ruang keadaan / meminimalkan atau memaksimalkan fungsi objektif / mengestimasi model dari data | Menentukan jenis masalah sebelum memilih metode | 1 |
+| Kartu penilaian AI | Daftar periksa untuk menilai apakah AI sesuai tujuan, diawali pertanyaan "apakah perlu AI?" | Memilih dan menilai solusi AI, termasuk di laporan tugas besar | 1 |
+| Sesuai tujuan (*fit for purpose*) | Memenuhi kebutuhan sistem dan lebih baik dari *baseline*, bukan sekadar skor tinggi | Menyimpulkan apakah suatu AI "baik" | 1 |
+| Heuristik | Perkiraan yang memandu pencarian ke arah solusi | Pencarian terinformasi (A\*) | 2 |
+| *Admissible* | Heuristik yang tidak pernah melebihi biaya sebenarnya | Menjamin A\* menemukan solusi optimal | 2 |
+| Fungsi keanggotaan | Derajat suatu nilai termasuk ke dalam himpunan fuzzy | Logika fuzzy | 3 |
+| Defuzzifikasi | Mengubah keluaran fuzzy menjadi nilai tegas | Keluaran pengendali fuzzy | 3 |
+| Fungsi objektif / *fitness* | Ukuran kualitas solusi yang dioptimasi | PSO, GA, dan optimasi umumnya | 4 |
+| Optimum lokal / global | Solusi terbaik di sekitar / di seluruh ruang pencarian | Menilai hasil optimasi | 4 |
+| Konvergensi | Kondisi solusi tidak lagi membaik secara berarti | Optimasi dan pelatihan model | 4 |
+| *Prior* / *posterior* | Keyakinan sebelum / sesudah melihat bukti | Penalaran Bayes | 5 |
+| Model | Fungsi yang memetakan masukan ke keluaran, dipelajari dari data | Seluruh topik ML | 6 |
+| Parameter / hiperparameter | Nilai yang dipelajari dari data / nilai yang ditetapkan perancang | Membedakan apa yang dilatih dan apa yang disetel | 6 |
+| Fitur / label | Besaran masukan / jawaban yang benar | Menyiapkan data terawasi | 6 |
+| Pelatihan / inferensi | Proses belajar dari data / pemakaian model untuk memprediksi | Membedakan biaya komputasi saat belajar dan saat dipakai | 6 |
+| Fungsi *loss* | Ukuran kesalahan prediksi yang diminimalkan saat pelatihan | Pelatihan model | 6 |
+| *Gradient descent* | Memperbarui parameter searah penurunan *loss* | Pelatihan regresi dan JST | 6 |
+| Generalisasi | Kemampuan model bekerja baik pada data baru | Tujuan utama ML | 6 |
+| *Overfitting* | Model terlalu menyesuaikan data latih sehingga buruk pada data baru (varians tinggi) | Galat validasi jauh di atas galat latih | 6 |
+| *Underfitting* | Model terlalu sederhana sehingga buruk di data latih maupun baru (bias tinggi) | Galat latih dan validasi sama-sama tinggi | 6 |
+| Bias | Tiga arti: (1) bobot konstanta pada neuron; (2) kesalahan sistematis model yang terlalu sederhana; (3) ketimpangan pada data atau hasil terhadap kelompok tertentu | Selalu sebut arti yang dimaksud | 6, 7, 14 |
+| Varians | Kepekaan model terhadap perubahan data latih | Bersama bias saat menjelaskan *overfitting* | 6 |
+| Kebocoran data | Informasi dari data uji ikut masuk ke pelatihan | Memeriksa apakah hasil evaluasi terlalu optimis | 6 |
+| MAE / RMSE / R² | Rata-rata galat absolut / akar rata-rata galat kuadrat / proporsi variasi yang dijelaskan model | Menilai model regresi | 6 |
+| *Baseline* | Model pembanding paling sederhana | Membuktikan model lebih baik dari tebakan sederhana | 8 |
+| *Confusion matrix* | Tabel hasil prediksi vs kelas sebenarnya | Titik awal semua metrik klasifikasi | 7 |
+| Akurasi | Proporsi prediksi yang benar | Kelas seimbang; menyesatkan bila kelas tidak seimbang | 7 |
+| Presisi | Dari yang diprediksi positif, berapa yang benar | Ketika alarm palsu mahal | 7 |
+| *Recall* | Dari yang benar-benar positif, berapa yang terdeteksi | Ketika kejadian yang terlewat mahal (gangguan, kerusakan) | 7 |
+| F1-*score* | Rerata harmonik presisi dan *recall* | Menyeimbangkan presisi dan *recall*; macro-F1 untuk banyak kelas | 7, 8 |
+| Positif palsu / negatif palsu | Alarm palsu / kejadian yang terlewat | Membahas biaya kesalahan di sistem nyata | 7, 9 |
+| *Epoch* / *batch* | Satu putaran seluruh data latih / sebagian data per pembaruan | Pelatihan JST | 7 |
+| *Transfer learning* | Menyesuaikan model terlatih untuk tugas baru | Data sedikit, tugas mirip | 10 |
+| Kuantisasi | Mengurangi presisi bilangan pada model agar lebih kecil dan cepat | *Deploy* ke mikrokontroler | 11 |
+| Latensi | Waktu dari masukan hingga keluaran model | Sistem waktu nyata dan perangkat tepi | 11 |
+| *Reward* / *policy* | Sinyal imbalan / aturan memilih aksi | *Reinforcement learning* | 12 |
+| Eksplorasi / eksploitasi | Mencoba aksi baru / memakai aksi terbaik yang diketahui | *Reinforcement learning* | 12 |
+| *Prompt* | Instruksi masukan untuk LLM | Memakai LLM | 13 |
+| Halusinasi | Keluaran LLM yang meyakinkan tetapi salah | Memverifikasi hasil LLM | 13 |
+| *Explainability* | Kemampuan menjelaskan alasan keputusan model | Sistem kritis keselamatan | 14 |
+
+## Lampiran B. Perkembangan AI 2016–2026 dan Kaitannya dengan Teknik Elektro
+
+Bahan pertemuan 14; tonggak yang relevan juga disisipkan pada pertemuan terkait (benang merah T5).
+
+| Tahun | Tonggak | Kaitan dengan proyek dan produk TE | Pertemuan terkait |
+|---|---|---|:---:|
+| 2016 | AlphaGo mengalahkan juara dunia Go (*deep learning* + RL) | Kebangkitan RL; kebutuhan GPU dan akselerator AI | 12 |
+| 2017 | Arsitektur *transformer* | Dasar LLM dan model multimodal masa kini | 10, 13 |
+| 2018–2019 | Model bahasa pralatih; gerakan TinyML dan pustaka ML untuk mikrokontroler | AI mulai berjalan di MCU berdaya rendah | 11 |
+| 2020 | Model bahasa skala besar; AI untuk sains (prediksi struktur protein) | AI sebagai alat riset rekayasa | 13 |
+| 2021 | Asisten pemrograman berbasis AI | AI membantu penulisan kode dan *firmware* | 13 |
+| 2022 | Chatbot LLM publik; model generatif citra | AI generatif masuk ke alur kerja rekayasa | 13 |
+| 2023 | LLM multimodal; model *open-weight*; SE Menkominfo No. 9/2023 tentang Etika Kecerdasan Artifisial | Etika dan tata kelola AI di Indonesia | 1, 14 |
+| 2024 | NPU umum pada SoC ponsel dan PC; model bahasa kecil di perangkat | Desain chip dan sistem tertanam berorientasi AI | 11 |
+| 2025 | Model penalaran dan agen AI; Buku Putih Peta Jalan Kecerdasan Artifisial Nasional diuji publik | Agen AI untuk tugas rekayasa; arah kebijakan AI nasional | 1, 13 |
+| 2026 | Peta Jalan dan Etika AI Nasional diproses menjadi Perpres | Kerangka kebijakan bagi produk AI di Indonesia | 1, 14 |
+
+Tonggak teknis ditulis secara umum; dosen memperbarui contoh produk dan kebijakan setiap tahun.
