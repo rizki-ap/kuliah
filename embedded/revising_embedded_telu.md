@@ -10,17 +10,22 @@
 
 | # | Issue | Options | Who decides / with whom | Status |
 |---|---|---|---|---|
-| 1 | **No lab hours** (2 SKS lecture, 0 SKS lab) | (a) weekly take-home tasks on ESP32 / Wokwi; (b) Sistem Tertanam modules inside Praktikum Sinyal Diskrit, Otomatisasi & IoT; (c) 1-SKS lab in the next curriculum revision | Course lecturer; Prodi; Praktikum team (ITQ, KDF, JNT) | Open |
-| 2 | **Joint semester-5 project** with Sistem IoT and Kecerdasan Buatan | Joint project with shared rubric vs. separate projects. Milestones: dataset ~Wk 7, model ~Wk 12, demo Wk 16 | Lecturers of Sistem IoT (ITQ) and Kecerdasan Buatan (WAC) | Open |
-| 3 | **Programming level** | Arduino IDE only vs. Arduino → ESP-IDF/register level from Week 4 | Course lecturer | Open |
+| 2 | **Joint semester-5 project** with Sistem IoT and Kecerdasan Buatan | Joint project with shared rubric vs. separate projects. Milestones: dataset ~Wk 7, model ~Wk 12, demo Wk 16 | Lecturers of Sistem IoT (ITQ) and Kecerdasan Buatan (WAC) | Open — note: own project rule is now fixed (team, STM32 or ESP32-S3, RTOS required); a joint project must respect it |
 | 4 | **Assessment weights** | Draft in Section 6 (tasks 15, quiz 10, UTS 25, project 50) | Course lecturer / Prodi | Open |
-| 5 | **CAN/Modbus** in the serial-bus week (Wk 10) | Include as a short topic vs. leave out | Course lecturer; Otomatisasi Industri lecturer | Open |
 | 6 | **PCB/hardware design** | Leave to Perancangan Sistem Elektronika / capstone vs. small assignment here | Prodi | Open |
 | 7 | **Semester mismatch**: RPS says "4 Genap", curriculum book says semester 5 | Confirm semester 5 and fix the RPS | Prodi | Open |
 | 8 | **PLO label error in the Sistem IoT RPS** (design labelled "PLO 7"; it is PLO-04) | Tell the Sistem IoT RPS owner | Sistem IoT lecturer | Open |
 | 9 | **More credits** in the next curriculum revision (benchmarks: 3–7 SKS with labs) | Propose 3 SKS or 2+1 | Curriculum team | Open |
 | 10 | **Benchmark gap**: no current public syllabus for UI (only the 2020-era local comparison file) and no ETH/other EU course detail | Request docs from UI contacts / search further | Course lecturer | Open |
-| 11 | **ML deployment tooling** for Week 13 | emlearn / micromlgen (classical ML) vs. TensorFlow Lite Micro / Edge Impulse (NN) | Course lecturer; AI lecturer | Open |
+| 11 | **ML deployment tooling** for Week 13 (must work in Arduino IDE) | emlearn / micromlgen (classical ML → C header) vs. Arduino TFLite Micro libraries / Edge Impulse Arduino export (NN; fits the ESP32-S3 Sense camera and microphone) | Course lecturer; AI lecturer | Open |
+| 14 | Items taken out of `kurikulum_es_te.md` because they came from the existing RPS: main reference (White, 2024), pass thresholds (50.01; 85.5%), 3×50-minute sessions | Keep vs. revise | Course lecturer / Prodi (thresholds may be a prodi standard) | Open |
+| 16 | **Rest of the 90-hour split** (self-practice is now fixed at 2 h/week) | Face-to-face minutes and structured-assignment time per week, per TelU rule | Prodi / university rule | Open |
+| 18 | **Verify Arduino IDE support** for the two boards | STM32duino debugging via ST-Link (SWD) in Arduino IDE 2 (Weeks 1–7); ESP32-S3 built-in USB-JTAG (Weeks 9–16); **STM32FreeRTOS library on the BlackPill** (needed because project teams may choose STM32 with RTOS) | Course lecturer (quick bench test) | Open |
+| 20 | **Which Arduino board did students use last semester?** | Needed to pitch the Week 2 comparison (e.g. Arduino Uno/AVR vs. ESP32) | Course lecturer | Open — info needed |
+| 24 | **Gap for the curriculum team** (from #23) | No course in the core path or the IC Design electives builds a simple CPU core (e.g. RISC-V) in HDL; could be added to Desain SoC dan FPGA or Desain IC Digital | Curriculum team / IC Design lecturers | Open — info for prodi |
+| 25 | **Workload check after the additions** | Weeks 2, 5, 7, 9, 11, 12 and 13 now carry extra architecture/control content on top of their main topic; check each fits one 2-SKS session + 2 h self-practice. If not: move the SoC case study from Wk 9 to Wk 14, or make the Wk 11 sampling-period comparison part of the project | Course lecturer | Open |
+| 27 | **How many LED panels / motor kits** | One per team vs. a shared set; panels also need 5 V supplies | Course lecturer / Prodi (procurement) | Open |
+| 28 | **ESP32 board alternatives** (idea kept, 2026-12-15) | Current decision stays: XIAO ESP32-S3 Sense. **ESP32-CAM (AI-Thinker) not recommended**: original ESP32 (no S3 vector instructions for ML), camera/SD use most GPIO (still can't drive the 64×32 panel), no onboard USB (needs a USB-serial adapter), no built-in USB-JTAG. **If the LED panel should also run on the ESP32 side**: an ESP32-S3 board with many pins, e.g. ESP32-S3-DevKitC-1 (enough GPIO for HUB75, USB-JTAG, PSRAM, but no camera/mic), or a full-size ESP32-S3 camera board with more pins broken out | Course lecturer | Open — idea, no change for now |
 
 ---
 
@@ -93,36 +98,50 @@
 
 ---
 
-## 5. Revised weekly plan (2 SKS, 16 weeks)
+## 5. Weekly plan, Draft B (designed from scratch) — ADOPTED 2026-12-15, now in `kurikulum_es_te.md`
 
-| Week | Topic | CLO | Link to parallel courses |
-|---|---|---|---|
-| 1 | Introduction to embedded and real-time systems; **review of Mikrokomputer**; ESP32 architecture and memory map | 1 | — |
-| 2 | System diagrams and architecture; choosing an MCU and components; reading datasheets | 1, 2 | — |
-| 3 | Modeling: flowcharts, **finite state machines**, data-flow diagrams | 1 | — |
-| 4 | Toolchain and HW-SW integration: **from Arduino down to ESP-IDF and registers**, build process, reading schematics | 2 | — |
-| 5 | Debugging and testing: on-chip debugger, logic analyzer, unit tests, error correction | 2 | — |
-| 6 | GPIO and interrupts: ISR design, debouncing, latency | 2 | — |
-| 7 | Timers, PWM, input capture | 2 | — |
-| 8 | **Midterm (UTS)** | — | — |
-| 9 | Task management: superloop, event-triggered, time-triggered | 1 | — |
-| 10 | Peripheral drivers (I²C, SPI, UART) and DMA, using the sensors from semester 4; optional CAN/Modbus | 2 | Sensor dan Aktuator; Otomatisasi Industri |
-| 11 | RTOS 1: FreeRTOS tasks, scheduling, **schedulability analysis (RMS, response time, WCET)** | 1, 2 | — |
-| 12 | RTOS 2: queues, semaphores, mutexes, mailboxes; priority inversion | 2 | The IoT course's communication code runs as one RTOS task |
-| 13 | Managing memory and **running ML on the device**: RAM and flash budgets, exporting DT/RF/logistic models trained in the AI course to C | 2 | Kecerdasan Buatan Wk 11–14 |
-| 14 | Reducing power: sleep modes, duty cycling, measuring current, battery-life estimates | 2, 4 | — |
-| 15 | Updating code and reliability: bootloader, OTA, watchdog, **secure boot and flash encryption**, fail-safe states | 2 | — |
-| 16 | Project demo and business case | 3, 4 | Same demo as the Sistem IoT and Kecerdasan Buatan projects |
+> The earlier draft (Draft A) followed the weekly sequence and wording of the existing `RPS Sistem Tertanam.xlsx`. It has been **removed** at the lecturer's request: the weekly plan is to be revised, not inherited. Draft B is built only from the CLOs (Section 4), the prerequisite and parallel-course constraints (Sections 1–2) and the benchmark (Section 7). Adopted by the lecturer on 2026-12-15 ("Plan B").
 
-### Main changes from the current RPS
-1. RTOS moved earlier (Wk 13–14 → Wk 11–12) so the IoT and AI projects can use it.
-2. New week on memory limits and running a model on the device, timed to follow the AI course.
-3. Bootloader/OTA moved to Week 15 with reliability and security topics.
-4. Schedulability analysis added (closes the main gap with Berkeley and CMU).
-5. Shift from the Arduino IDE to ESP-IDF and register level from Week 4.
-6. No connectivity or protocol topics (owned by Sistem IoT).
+### Design principles
+1. **Start at the hardware.** Registers, memory map and the boot sequence come first (as at CMU and UT Austin), so later topics rest on how the chip actually works.
+2. **Build on semesters 3–4.** No re-teaching of ADC or sensor physics; sensors students already know are reused to practise writing drivers.
+3. **No connectivity.** Owned by Sistem IoT.
+4. **One measurable task per week.** There is no lab slot, so every week ends with a small hands-on deliverable (board or Wokwi) that feeds the project.
+5. **Debugging and testing run throughout** rather than being a single week; each task requires a measurement (logic analyzer, timing log, current reading).
+6. **The project starts in Week 1** and the product-constraint weeks (13–15) feed it directly.
 
----
+### Draft B
+
+| Week | Theme | Content | CLO | Weekly task (example) |
+|---|---|---|---|---|
+| 1 | What makes a system "embedded" | Constraints: cost, power, timing, reliability; teardown case study of a real product; project kickoff and team forming | 1, 4 | Teardown analysis of a product: list MCU, peripherals, constraints |
+| 2 | Inside the microcontroller | ESP32 architecture, memory map, memory-mapped registers, reset and boot sequence | 1 | Read and annotate the memory map; trace boot from reset to `main` |
+| 3 | Bare-metal workflow | Toolchain, build and link, flashing, on-chip debugger; first register-level GPIO | 2 | Blink + button using registers only; step through it in the debugger |
+| 4 | Interrupts and event-driven design | ISR rules, latency, debouncing; FSMs to organise event handling | 1, 2 | Interrupt-driven FSM controller; measure ISR latency |
+| 5 | Working with time | Hardware timers, PWM, input capture; measuring timing precisely | 2 | Servo/LED control by PWM; measure a pulse width with input capture |
+| 6 | From datasheet to driver | Writing I²C/SPI/UART drivers for a sensor from semester 4 | 2 | Own driver for a known sensor, verified on a logic analyzer |
+| 7 | Moving data efficiently | DMA, ring buffers, producer–consumer, streaming data | 2 | Stream sensor data at a fixed rate without losing samples |
+| 8 | **UTS** | | | |
+| 9 | Concurrency without an OS | Superloop, cooperative and time-triggered schedulers; shared-data bugs (races, `volatile`, atomicity) | 1 | Find and fix a planted race condition |
+| 10 | RTOS fundamentals | Tasks, task states, preemptive scheduling, stack sizing | 1, 2 | Port the Week 9 program to FreeRTOS tasks |
+| 11 | Real-time analysis | Periodic task model, RMS/EDF, response-time analysis, measuring WCET | 1 | Check schedulability of the project's task set; compare with measurements |
+| 12 | Communication and synchronisation | Queues, semaphores, mutexes; priority inversion and deadlock | 2 | Sensor → processing → output pipeline with queues |
+| 13 | Memory limits and on-device inference | RAM/flash budgets, static vs dynamic allocation, running a small ML model | 2 | Fit and benchmark a small model on the ESP32 (size, latency) |
+| 14 | Energy | Power modes, duty cycling, measuring current; battery-life and BOM-cost estimate | 2, 4 | Measure current in each mode; estimate product battery life and unit cost |
+| 15 | Dependability | Watchdog, fault handling and fail-safe states, bootloader and OTA, secure boot basics, firmware test strategy | 2 | Recover from an injected fault; perform an OTA update |
+| 16 | Project demo and business case | Demo, report, presentation | 3, 4 | — |
+
+### How Draft B differs from the existing RPS
+- No separate "system diagram" and "modeling" weeks: system architecture moves into the Week 1 kickoff and FSMs into the interrupt week (4). Flowcharts and DFDs are no longer a topic of their own (see open issue #13).
+- New: boot sequence and memory map (Wk 2), bare-metal workflow (Wk 3), DMA as its own week (Wk 7), concurrency bugs (Wk 9), a full week of real-time analysis (Wk 11).
+- Debugging is a requirement in every task instead of one week.
+- The project runs from Week 1 rather than only at the end.
+
+### Notes: consequences of "Arduino IDE only" (ideas, to watch)
+- **Secure boot / flash encryption** need ESP-IDF tooling, so Week 15 treats secure boot as a concept only (already reflected in `kurikulum_es_te.md`).
+- **Debugger**: BlackPill needs an ST-Link probe (SWD); the ESP32-S3 has built-in USB-JTAG. Serial Monitor/Plotter is the fallback (see open issue #18).
+- **DMA (Week 7)**: on the BlackPill, STM32duino exposes the STM32 HAL, so DMA can be configured directly from a sketch; on the ESP32-S3 it is reached through core APIs that use DMA internally (I2S, continuous ADC).
+- **Register access (Week 3)**: possible from sketches through the ESP32 register definitions included with the core.
 
 ## 6. Assessment and delivery
 
@@ -216,7 +235,27 @@ Items treated as settled because the curriculum book fixes them or they need no 
 |---|---|---|---|
 | 2026-12-15 | PLO mapping PLO-03, 04, 10, 12 with 4 CLOs | Fixed by Buku Kurikulum 2024 (Tabel 6.3) | Yes |
 | 2026-12-15 | No connectivity/protocol topics in Sistem Tertanam | Already covered by Sistem IoT and the Praktikum RPS | Yes |
-| 2026-12-15 | Weekly topic sequence (Section 5), without the open items in Section 0 | Within the course's own 2 SKS scope | Yes |
+| 2026-12-15 | ~~Weekly topic sequence (Draft A)~~ | **Withdrawn**: it was based on the existing RPS xlsx; weekly plan reopened as issue #12 | Removed |
+| 2026-12-15 | **Weekly plan = Draft B ("Plan B")**, with its Sub-CLOs | Chosen by the lecturer | Yes |
+| 2026-12-15 | Flowcharts/DFDs not a separate topic (FSMs inside Week 4) | Part of Plan B as chosen | Yes |
+| 2026-12-15 | Register-level / bare-metal programming from Week 3 | Part of Plan B as chosen; toolchain still open (#3) | Yes |
+| 2026-12-15 | Measurement tools: logic analyzer and current measurement; Wokwi for weekly tasks | Required by Plan B weekly tasks | Yes |
+| 2026-12-15 | Flowcharts and DFDs taught in the software-design week (Week 4, with FSMs) | Lecturer's decision | Yes |
+| 2026-12-15 | **Arduino IDE only** (ESP32 Arduino core, FreeRTOS included); register access done from sketches | Lecturer's decision (replaces open issue #3) | Yes |
+| 2026-12-15 | CAN and Modbus introduced at overview level (Week 6) | Lecturer's decision (replaces open issue #5) | Yes |
+| 2026-12-15 | No dedicated lab hours; SKS hours outside face-to-face used for self-practice (2 SKS = 90 h/semester) | Lecturer's decision (replaces open issue #1) | Yes |
+| 2026-12-15 | **Boards: STM32 BlackPill and XIAO ESP32-S3 Sense** | Lecturer's decision (replaces open issue #15) | Yes |
+| 2026-12-15 | **Self-practice = 1 h per SKS per week (2 h/week)** | Lecturer's decision (narrows open issue #16) | Yes |
+| 2026-12-15 | **STM32 BlackPill before UTS (Wk 1–7), XIAO ESP32-S3 Sense after UTS (Wk 9–16)**; Week 9 opens with a short ESP32-S3 transition | Lecturer's decision (replaces proposal #17) | Yes |
+| 2026-12-15 | Students already used Arduino last semester: Arduino is reviewed, not taught from scratch (Week 3 = "what Arduino hides") | Fact from the lecturer | Yes |
+| 2026-12-15 | **Course idea: broad view of MCU architecture — the same software can run on different MCUs; quick grasp of key differences between MCU types is pushed** | Lecturer's decision (how to implement: open issue #19) | Yes (description and principles) |
+| 2026-12-15 | **Final assessment = team project**, board of choice (STM32 or ESP32-S3), **RTOS required** | Lecturer's decision | Yes |
+| 2026-12-15 | **Weekly plan in `kurikulum_es_te.md` confirmed as good** (16 weeks, two boards, Week 3 "what Arduino hides", Week 9 ESP32-S3 transition) | Lecturer's confirmation | Already there |
+| 2026-12-15 | **"Same software, many MCU architectures" implemented**: (a) Week 2 key-difference checklist for three chips; (b) Week 9 porting task STM32 → ESP32-S3, combined with the race-condition task; (c) new Sub-CLO 1.5 (C4); (d) CLO-1 adds "termasuk membandingkan berbagai jenis mikrokontroler" | Lecturer accepted the recommendation (closes open issue #19) | Yes |
+| 2026-12-15 | **Control: A + C + running case study of DC motor position/speed control with encoder** (Wk 5 PWM + encoder, Wk 11 control loop as periodic task, Wk 12 RTOS pipeline encoder → PID → PWM; motor control allowed as a project theme; new Sub-CLO 2.11) | Lecturer's decision (closes #21) | Yes |
+| 2026-12-15 | **Hardware: small DC motor + encoder** (with a motor driver, needed to drive it) | Lecturer's decision (closes #22; procurement left to prodi) | Yes |
+| 2026-12-15 | **Architecture: A + short B, no RTL coding** — Wk 2 core organisation; Wk 9 ISA comparison, short RISC-V intro, ESP32-S3 as SoC case study; Wk 13 memory hierarchy, vector instructions and why SoCs need accelerators; Wk 14 ULP coprocessor | Lecturer's decision (closes #23). Split of B: RISC-V in Wk 9, accelerator need in Wk 13 to keep Wk 9 manageable | Yes |
+| 2026-12-15 | **64×32 LED matrix: A + B + C** — (A) project theme for STM32 + FreeRTOS teams only (XIAO lacks GPIO); (B) alternative weekly task in Wk 5 (timer-ISR refresh) and Wk 7 (DMA refresh), chosen instead of the motor/sensor task so no extra load; (C) Wk 11 class demo of missed refresh deadlines. Consequence: Wk 9 porting now uses the Wk 6 sensor driver (plus the Wk 7 stream for option-a students), since the matrix cannot be ported to the XIAO | Lecturer's decision (closes #26) | Yes |
 
 ---
 
