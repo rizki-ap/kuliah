@@ -21,6 +21,7 @@
 | 29 | **Access to the shared kits** (2–3 sets per case study, about 45 students) | Booking schedule per team; lab-room hours; home practice with the simulated motor in the guide's code; Wokwi for anything else | Course lecturer | Open |
 | 30 | **Which single-colour panel exactly** | Mono HUB75 64×32 (about 9 GPIO) vs. four P10-type HUB12 32×16 modules chained to 64×32 (6 GPIO); decides pin count, interface board and the LED guide | Course lecturer | Open — info needed |
 | 31 | **Guide and example code for the LED-matrix case study** | Write it like the motor-control guide once the panel type (#30) is known | Course lecturer / Claude | Next |
+| 32 | **Week 13 lab and slides** (lecturer's material in `D:\GitHub\kuliah\ai\mlsysbook-labwork`: Lab 1 setup, Lab 2 image classification, Lab 3 FOMO object detection, Lab 4 keyword spotting, Lab 4 motion classification/anomaly; Labs 2–4 also in Indonesian) | Proposal: Lab 1 setup as Week 12 homework; Week 13 self-practice = Lab 2 (image classification) comparing two model sizes (MobileNetV1 α0.10 vs MobileNetV2 α0.35), EON on/off, measuring RAM, flash, latency, accuracy; Lab 3/4 as project options. To fit 2 h, lecturer prepares a ready Edge Impulse project/dataset so students focus on deploy + measure. Motion lab needs an extra MPU6050 IMU (XIAO Sense has none) → link to the motor case study (vibration anomaly) as a project idea. Note: the labs recommend ESP32 core 2.0.11 (written when 3.x was alpha) → settle with #18b | Course lecturer | Open — proposal |
 ---
 
 
