@@ -1,0 +1,465 @@
+I reviewed the `ai/` directory in your GitHub repository, including the full curriculum document, the course-design summary, and the reference-book inventory.
+
+**My overall assessment: this is a strong and thoughtfully structured AI curriculum for undergraduate Electrical Engineering students.** Its most important strength is that it does not equate Artificial Intelligence with Machine Learning. However, I would make several significant revisions before treating it as the final RPS.
+
+**Overall review**
+
+# **8.2/10**
+
+My qualitative assessment, not an accreditation score.
+
+Curriculum philosophy
+
+Excellent
+
+Relevance to Electrical Engineering
+
+Excellent
+
+OBE and assessment design
+
+Strong
+
+Technical depth
+
+Needs refinement
+
+Workload and feasibility
+
+Needs refinement
+
+Alignment with modern AI
+
+Strong
+
+## **1. What I particularly like**
+
+### **A. You have the right philosophy: AI is broader than ML**
+
+This is probably the strongest aspect of the curriculum.
+
+You retain six important areas:
+
+1. Symbolic AI and intelligent search.
+2. Knowledge representation and expert systems.
+3. Probabilistic and fuzzy reasoning.
+4. Evolutionary and swarm intelligence.
+5. Machine learning and neural networks.
+6. Edge AI and modern generative AI.
+
+This is a much more balanced foundation than a course that teaches only Python, scikit-learn, CNNs, and LLMs.
+
+For Electrical Engineering, this distinction matters.
+
+For example:
+
+| Engineering problem                 | Appropriate AI approach            |
+| ----------------------------------- | ---------------------------------- |
+| Robot path planning                 | A\*                                |
+| Motor speed control                 | Fuzzy logic                        |
+| Equipment fault diagnosis           | Expert system / Bayesian reasoning |
+| PID parameter tuning                | PSO / GA                           |
+| Motor vibration classification      | ML / ANN                           |
+| Image or spectrogram classification | CNN                                |
+| Adaptive control                    | Reinforcement learning             |
+| Embedded sensor intelligence        | TinyML                             |
+
+The course teaches students to select a suitable technique rather than automatically choosing deep learning.
+
+**I would preserve this philosophy.**
+
+### **B. The engineering orientation is appropriate**
+
+The curriculum connects AI with:
+
+- Electronics.
+- Control systems.
+- Signal processing.
+- Instrumentation.
+- Power systems.
+- Embedded systems.
+- Telecommunications.
+
+This is important because an Electrical Engineering AI course should not simply reproduce an introductory Computer Science AI course.
+
+Your emphasis on motor control, sensor data, predictive maintenance, and ESP32 deployment provides a recognizable engineering identity.
+
+### **C. Edge AI is a very good differentiator**
+
+[Mengenal ESP 32: Otak Pintar di Balik Proyek IoT Modern](https://images.openai.com/static-rsc-4/DScUi8eReyHfhNfi9iwV7GOi5shQCeJkZYIdbGoh3iP0vqqid41pGP__fHlmd6rF5qEi6YoiJTXqx97HuesyLj3yhouf73WX-YLptPiKPzV1arGrh0A8B_xMQSW13lXxdkl6AMP0vyB3Cw1oVEfouFHq4O1AOWGpt6YVZ_pTjZw?purpose=inline)
+
+**Data → Model → Deployment → Evaluation**
+
+Students should not finish the course having only trained a model in Google Colab. They should understand the practical constraints of running AI on an actual embedded device.
+
+Measuring memory, latency, and accuracy is particularly valuable.
+
+This is also an area where your embedded systems and FPGA expertise can eventually provide opportunities for more advanced projects.
+
+## **2. The most important weaknesses**
+
+### **Issue 1 — Too many topics for 14 teaching meetings**
+
+High priority
+
+The proposed syllabus contains:
+
+- Search algorithms.
+- Expert systems.
+- Bayesian reasoning.
+- Fuzzy logic.
+- GA.
+- PSO.
+- ML fundamentals.
+- Classical ML.
+- Time-series analysis.
+- Anomaly detection.
+- ANN.
+- CNN.
+- Edge AI.
+- Reinforcement learning.
+- LLMs.
+- Responsible AI.
+
+That is an enormous amount of material for a 3-SKS course.
+
+The issue is not necessarily the number of topics. It is the expectation that students will understand, implement, and evaluate nearly all of them.
+
+For example, the curriculum expects students to:
+
+- Implement a perceptron from scratch.
+- Train an MLP.
+- Compare classical ML with ANN.
+- Perform time-series anomaly detection.
+- Implement CNN transfer learning.
+- Deploy a quantized model on ESP32.
+- Implement Q-learning.
+
+These are individually reasonable activities, but together they create a substantial workload.
+
+**My recommendation:** distinguish three learning depths.
+
+| Level      | Expected competency                                   | Topics                                              |
+| ---------- | ----------------------------------------------------- | --------------------------------------------------- |
+| Understand | Explain principles and identify suitable applications | Search, expert systems, Bayesian reasoning, RL, LLM |
+| Implement  | Implement basic algorithms and interpret results      | Fuzzy, GA, PSO, classical ML, ANN                   |
+| Apply      | Build and evaluate an engineering solution            | Sensor ML, anomaly detection, Edge AI               |
+
+This distinction should appear explicitly in the curriculum and assessment design.
+
+### **Issue 2 — The ML section needs a stronger conceptual foundation**
+
+High priority
+
+Your ML sequence is:
+
+- Week 6: ML workflow and gradient descent.
+- Week 7: ANN.
+- Week 8: Classical ML.
+- Week 9: Time series and anomaly detection.
+- Week 10: CNN.
+
+The sequence is workable, but I would reconsider how ML fundamentals are introduced.
+
+Students should understand the difference between:
+
+- Supervised learning.
+- Unsupervised learning.
+- Semi-supervised learning.
+- Reinforcement learning.
+
+They should also understand:
+
+- Classification versus regression.
+- Training versus inference.
+- Generalization.
+- Overfitting and underfitting.
+- Bias–variance trade-off.
+- Data leakage.
+- Model evaluation.
+
+These concepts are more fundamental than knowing how to call individual ML libraries.
+
+One specific concern: gradient descent is introduced before students have a sufficiently broad understanding of the ML problem formulation.
+
+I would introduce the learning problem first:
+
+\\[ \text{Data} \rightarrow \text{Model} \rightarrow \text{Loss} \rightarrow \text{Optimization} \\]
+
+Then connect gradient descent to linear regression and neural networks.
+
+### **Issue 3 — Reinforcement learning is too compressed**
+
+Medium priority
+
+One meeting for RL, including Q-learning and an application to control, is ambitious.
+
+The students need at least an introductory understanding of:
+
+- Markov decision processes.
+- State and action spaces.
+- Reward functions.
+- Policy.
+- Exploration versus exploitation.
+- Q-learning updates.
+
+More importantly, students must understand why RL is different from supervised learning.
+
+I suggest treating RL as an introduction and conceptual demonstration rather than requiring students to develop a working RL controller for a physical system.
+
+For the Electrical Engineering context, a simple simulated energy-management or motor-control problem is sufficient.
+
+### **Issue 4 — Search and optimization need clearer boundaries**
+
+Your curriculum includes A\*, GA, PSO, and Bayesian reasoning.
+
+This is appropriate, but students should understand the distinction between:
+
+- Search for finding a solution in a state space.
+- Optimization for minimizing or maximizing an objective function.
+- Learning for estimating a model from data.
+
+These are related but not interchangeable.
+
+I would explicitly teach this distinction in Week 1 and revisit it when introducing each family.
+
+Also, ACO is mentioned in the course summary but is not meaningfully assessed in the detailed curriculum. Either include a small ACO demonstration or remove it from the expected competency.
+
+## **3. Review of the OBE structure**
+
+This is one of the stronger parts of the document.
+
+The curriculum has a logical progression:
+
+**CLO-1 — Engineering Knowledge**
+
+Understand and analyze AI techniques for EE problems
+
+**CLO-2 — Modern Tools Utilization**
+
+Implement algorithms and deploy models
+
+**CLO-3 — Teamwork**
+
+Develop and analyze an interdisciplinary engineering solution
+
+**CLO-4 — Entrepreneurship**
+
+Identify business opportunities and value propositions
+
+However, I see three areas requiring attention.
+
+**A. CLO-1 is too broad.**
+
+It includes nearly every topic in the course. This makes it difficult to construct a meaningful examination and evaluate achievement consistently.
+
+Consider splitting its scope into two conceptual dimensions:
+
+- Understanding and selecting AI techniques.
+- Analyzing their suitability for engineering problems.
+
+These can remain under one CLO if the institutional template requires it, but the assessment indicators should distinguish them.
+
+**B. CLO-2 needs more than a single project integration criterion.**
+
+The curriculum gives 30% to practical work and 5% to project implementation. This is reasonable, but the nine laboratory reports need explicit mapping to individual technical competencies.
+
+Otherwise, students could submit reports without demonstrating that they can independently implement the relevant algorithms.
+
+**C. PLO-05 deserves serious consideration.**
+
+The document itself identifies this as an opportunity.
+
+I agree with the proposal to add Data & Experiments as a mapped PLO, subject to program approval.
+
+This course already includes substantial experimentation:
+
+- Comparing GA and PSO.
+- Evaluating ML models.
+- Investigating overfitting.
+- Analyzing anomaly-detection performance.
+- Comparing quantized and non-quantized models.
+
+These are directly relevant to experimental design and interpretation.
+
+## **4. Assessment design: an important correction**
+
+The recommended assessment distribution is:
+
+| Assessment                           | Weight   |
+| ------------------------------------ | -------- |
+| Quizzes                              | 15%      |
+| Practicum reports and LLM reflection | 30%      |
+| UTS                                  | 20%      |
+| Joint final project                  | 35%      |
+| **Total**                            | **100%** |
+
+I agree with this general composition.
+
+However, there are two issues.
+
+**First: individual competence must be protected.**
+
+The joint project involves several courses. A student might receive a good project score because of another team member's contribution.
+
+The peer-assessment factor of 0.8–1.1 is a useful starting point, but it should not be the only mechanism for individual accountability.
+
+I recommend:
+
+- Individual technical questioning during demonstrations.
+- Individual practical checks.
+- Individual contribution records.
+- A short individual reflection explaining the AI design decisions.
+
+**Second: the business component deserves a clearer boundary.**
+
+The project rubric allocates 10 out of 35 points to business opportunity and value proposition.
+
+That is substantial.
+
+It is justified because PLO-12 is explicitly mapped, but the assessment must distinguish engineering quality from business quality. Students should not receive a high AI grade simply because they produce an attractive Business Model Canvas.
+
+I would retain the 10 points but require evidence of a real engineering problem and a plausible customer need.
+
+## **5. My proposed adjustment to the weekly syllabus**
+
+I would not radically change your structure. Instead, I would consolidate several topics and improve the progression.
+
+| Week | Recommended topic                                        | Main practical outcome                         |
+| ---- | -------------------------------------------------------- | ---------------------------------------------- |
+| 1    | AI fundamentals and intelligent agents                   | Classify AI approaches in EE                   |
+| 2    | Problem formulation and search                           | BFS, DFS, A\*                                  |
+| 3    | Knowledge representation, expert systems and fuzzy logic | Electrical fault diagnosis / fuzzy control     |
+| 4    | Intelligent optimization                                 | GA and PSO for PID tuning                      |
+| 5    | Probabilistic reasoning                                  | Bayesian fault diagnosis                       |
+| 6    | ML fundamentals and data preparation                     | Sensor data preprocessing and model evaluation |
+| 7    | Neural networks and backpropagation                      | Implement basic ANN                            |
+| 8    | UTS                                                      | Individual assessment                          |
+| 9    | Supervised and unsupervised ML                           | Compare classification and clustering          |
+| 10   | Signal and time-series intelligence                      | Sensor anomaly detection                       |
+| 11   | CNN and deep learning                                    | Spectrogram or image classification            |
+| 12   | Edge AI and TinyML                                       | Deploy a model on ESP32                        |
+| 13   | Reinforcement learning and intelligent control           | Q-learning simulation                          |
+| 14   | Generative AI, responsible AI and engineering evaluation | Verify LLM-generated engineering code          |
+| 16   | Joint final project presentation                         | Integrated engineering demonstration           |
+
+This preserves your overall philosophy while making the progression more coherent.
+
+One important addition: introduce model evaluation and data leakage early, then revisit them throughout the ML practicals.
+
+## **6. Reference books and repository organization**
+
+The selected books are generally appropriate:
+
+[Brand New Paperback - Artificial Intelligence: A Modern Approach, 4Th Edition with Easy Returns and Replacements - Walmart.com](https://images.openai.com/static-rsc-4/jNskSCaxSLPOcbgT6OsqMqZu_NafdTVl8dpCS6ptkDD-1ByKw4Bbq6nRD8Xs5O3rNsCj28OOE66YZpUJWJQr6Zv-YLE19wtAmbGSvQk1tqpBnILCtJ251Sixj2E721KdvWckFiEVezl2WtPnVjp4y5rVhYaaDvE9BmZGzdRrxPc?purpose=inline)
+
+**Artificial Intelligence: A Modern Approach**
+
+Russell & Norvig
+
+Main reference
+
+Excellent for classical AI, search, reasoning and intelligent agents.
+
+[PPT - INTRODUCTION TO COMPUTATIONAL INTELLIGENCE PowerPoint Presentation - ID:2382552](https://images.openai.com/static-rsc-4/qU7VwMBJ5KYKTzh1Rmb_Euvjd-U2Yf1xW5ssritY2xgOxemAXWuUJsxx_c6qAs_PlCbZbTXeHgC-or7pmCcoKgtmtGmkGxqKlWrnvZqnMTDCoZAStpabfuO2AXf6ClQeXreqa-FmBoAmAW3L2l0rLA83kevlOzTOWmLKVBWqg18?purpose=inline)
+
+**Computational Intelligence: An Introduction**
+
+Engelbrecht
+
+Important reference
+
+Useful for GA, PSO, neural networks and computational intelligence.
+
+[Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow](https://images.openai.com/static-rsc-4/I1KPFBUCTpcIKX3j_VRydNk1Awy3w-4he9eSuKY8Pey_IgadD_Rg1DX1WsuQR7TlzJk2e-gEPitlPJDqqU0hXPRjBIAKK6GyAJ2rlGnpJcl1mfhPS_PYhaoNjBMLidup-BV93RxWa1PGPv74kZiZI4f90twV58AFw2cDn6D4h58?purpose=inline)
+
+**Hands-On Machine Learning**
+
+Géron
+
+Practical reference
+
+Very suitable for Python-based ML and deep learning exercises.
+
+[Reinforcement Learning, second edition by Richard S. Sutton - Penguin Books Australia](https://images.openai.com/static-rsc-4/vUw2hs6UkQDxM3Wldo6IvljKjcSEbeSO1SUBQCLJjLOAT52xlsicEutCQIJdv6fSyZtBSFhCEEGo7FIWysxh7rlIdDymCeA646yQh91KpSipPwaHsCVLdD7FxGd0Fw0sxXKnXdTRhgqERCdRMRVAw3rOKNv33QqPPXj3VDS6wbs?purpose=inline)
+
+**Reinforcement Learning: An Introduction**
+
+Sutton & Barto
+
+Supplementary
+
+Excellent reference, but too advanced to require as a primary textbook for this course.
+
+I would also add a few practical references for:
+
+- Scikit-learn.
+- TensorFlow Lite for Microcontrollers / current LiteRT for Microcontrollers documentation.
+- ESP32 deployment.
+- Time-series analysis and anomaly detection.
+
+One repository-level issue: the `readme.md` contains only a generic description. I recommend adding a proper README explaining the course, document hierarchy, version status, and intended use of each file.
+
+Also, the `books/` directory contains complete commercial textbooks. Before maintaining these in a public repository, check the distribution permissions and copyright status. Linking to legitimate publisher or author resources is safer than redistributing unauthorized copies.
+
+## **7. The biggest strategic opportunity: connect this course to your research**
+
+Your work on FPGA, acoustic localization, GSL, and ADL creates a particularly interesting opportunity.
+
+The course could have a coherent set of EE examples instead of relying mostly on generic examples.
+
+[Real-Time Motor Fault Diagnosis Based on TCN and Attention](https://images.openai.com/static-rsc-4/iEtz70KxrPNxcxvMTp2uSuJuc92YFG1jvfxHBcMeM5GKS2sVthrhdSj-EZW5qdYw91SMkDLIpfAw143ochTOdh-QAl0TVONMCP45Zk20YhiGaRz-NyGXmQBlexSfEFjrmUcsOfQ_WOg5xdELP_qCIwGyB5a4G3ltTWr9v1RuP0k?purpose=inline)
+
+**Predictive maintenance**
+
+Vibration and current signals, anomaly detection, classification.
+
+[Localising sources of sound with the acoustic camera](https://images.openai.com/static-rsc-4/7tDI_d2FNXUWf2C8C3IY-j1mc_J6QA6b88R0LCHFSnX4U-NscbwMSEBlXfuok3367honfFjFzYT0EqFOjbMjr3Zyyy6LGmxfrxJG_bqHAN7P7eolqLB87ljTzm27tv0uMgwuFAt9nErK9MBLIFe66YnzBZ5y7L3snMGWRarNj3o?purpose=inline)
+
+**Acoustic intelligence**
+
+Audio classification, feature extraction, source detection.
+
+[PolarFire FPGA Design Contest | Microchip Technology](https://images.openai.com/static-rsc-4/_3xNO0FjvqTA92Z2ljzOp1HOb_ZTdrzTPLcXwU4oJDZmN8ddWknLmzZE-2Y3V--zv2HoGL9ytjY3PzMGRlRCbQa_IOB2A5lO79v7C93CmHTTwU6snCU1RD9JmS-9I9uT6O1PTxqfne2DELWRBs6ogTd5yOGQ3I0kDtGmfOn3af0?purpose=inline)
+
+**Hardware acceleration**
+
+Model inference, latency, resource utilization, FPGA versus MCU.
+
+[Proton AI Core – ESP32-S3 Edge AI & Vision Development Board](https://images.openai.com/static-rsc-4/vQLP0wmcFZ5NiQkNOVWIAkCIqXcVjhhLmOXt-jz5lP8I0dSx7Ge2SLsQfMXQJaSeTYV1g9dHNs-o-1KqHrcCcEfRQt9NR5BauL585wXlfyFqhyzaJnkOIVL6UTb30M7iO9QHjBtYhej2wLgUUsDIamlJJ18Vz2lsJVZSUNP98BQ?purpose=inline)
+
+**Edge AI**
+
+Model compression, quantization, deployment and evaluation.
+
+I would not make FPGA implementation compulsory in this introductory course. That would make the scope too specialized.
+
+Instead, use FPGA as an advanced example when discussing hardware acceleration and deployment constraints. This can create a natural pathway into more advanced courses and undergraduate research.
+
+## **8. My priority list for the next revision**
+
+| Priority | Revision                                  | Reason                                     |
+| -------- | ----------------------------------------- | ------------------------------------------ |
+| 1        | Clarify learning depth for each topic     | Prevent curriculum overload                |
+| 2        | Strengthen ML fundamentals and evaluation | Improve conceptual understanding           |
+| 3        | Simplify RL expectations                  | More realistic for one meeting             |
+| 4        | Improve individual assessment             | Protect individual competency              |
+| 5        | Revisit PLO-05 mapping                    | Better alignment with experimental work    |
+| 6        | Clarify project assessment boundaries     | Avoid duplicated assessment across courses |
+| 7        | Improve README and reference management   | Better repository quality                  |
+
+## **Final verdict**
+
+I would keep the fundamental structure of this curriculum.
+
+In fact, I think its central idea is quite valuable: **an Electrical Engineering student should understand symbolic AI, reasoning, optimization, learning, and embedded intelligence—not merely deep learning.**
+
+The main risk is trying to teach too much rather than teaching the fundamentals sufficiently well.
+
+My recommendation is to position this course as:
+
+**Fundamental AI for Electrical Engineering: Intelligent Reasoning, Optimization, Learning, and Embedded Applications.**
+
+It should produce graduates who can select, implement, and evaluate suitable AI techniques for engineering problems—not necessarily develop sophisticated AI algorithms themselves.
+
+The next useful step would be a detailed technical audit of the 15 Sub-CLOs against the 14 meetings, laboratory workload, CLO assessment weights, and the actual competencies expected from a third-year Electrical Engineering student.
