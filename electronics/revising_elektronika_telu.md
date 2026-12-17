@@ -293,6 +293,104 @@ Optional [beyond 2024]: open-source PDK module (SKY130/GF180) assessed under Pra
 
 ---
 
+## 2F. References / textbooks (proposal)
+
+Current (same list in all three RPS + book syllabus): Sedra & Smith 2004 (5th ed.) main; Boylestad & Nashelsky 2013; Jaeger & Blalock; Neamen 2010; Razavi. Praktikum adds the lab module and two IEEE/AEU research papers.
+In the repo `books/`: Sedra et al. 8th ed. (2020), Razavi Fundamentals (2013/2014), Neamen (2009), Jaeger & Blalock (2015), Boylestad 11th ed., Hart Power Electronics, Rashid Power Electronics Handbook, Whitaker Microelectronics (CRC handbook).
+
+Benchmark references found (public):
+- UGM Elektronika Dasar: Boylestad; Sedra & Smith 6th ed. (2011); Razavi Fundamentals (2014); Agarwal & Lang.
+- ITS Rangkaian Analog: Coughlin & Driscoll; Fiore (Creative Commons, free); Gayakwad. ITS Rangkaian Elektronika lanjutan (EE185740): Boylestad 11th ed.
+- ITS IC-oriented course (EE185241): Baker CMOS; Sedra & Smith 6th ed.; Streetman & Banerjee (device physics).
+- UM Malaysia KIE4021: Neamen 4th ed. (2016); Sedra & Smith.
+- SUTD 30.106: Fonstad (free PDF). NTU advanced analog: Razavi, Design of Analog CMOS ICs.
+- ITB EL2005: no reading list published.
+
+Proposed list:
+
+| Course | Main | Supporting | Why |
+|---|---|---|---|
+| Elektronika 1 | Sedra, Smith, Chan Carusone & Gaudet, *Microelectronic Circuits*, 8th ed., 2020 | Razavi, *Fundamentals of Microelectronics*, 2nd ed. (MOSFET-first, IC view); Neamen, *Microelectronics*, 4th ed. (worked examples; frequency response ch. 7); Boylestad & Nashelsky 11th ed. (numerical drill); Herdiana, *Seni Mendesain Rangkaian Elektronika Dasar*, Penerbit BRIN 2025 (free, Indonesian, CC) | update 2004 → 2020; 8th ed. has its own semiconductors chapter (covers the physics gap in 0B) |
+| Elektronika 2 | Sedra et al. 8th ed. (feedback, output stages, filters, oscillators, op-amp limits) | Fiore, *Operational Amplifiers & Linear ICs* (free, CC; used by ITS); Franco, *Design with Operational Amplifiers and Analog ICs*; Hart, *Power Electronics* (switching regulators chapter only) | one main book for both courses; free op-amp text lowers cost |
+| Praktikum | Modul Praktikum Elektronika (lab) | Gaudet & Smith, *Laboratory Explorations* (Sedra companion); Horowitz & Hill, *The Art of Electronics*, 3rd ed.; LTspice docs; component datasheets | lab-oriented texts instead of the two research papers |
+| [beyond 2024] IC feeder | – | Razavi, *Design of Analog CMOS ICs* (for the IC Design Block, not these courses); open-source PDK docs (SKY130/GF180) | only if the PDK module is adopted |
+
+Drop from the course lists: Jaeger & Blalock (overlaps Sedra/Neamen), Whitaker (handbook, not a course text), Rashid handbook (power-electronics elective), the two IEEE/AEU papers (keep as optional enrichment at most).
+
+Open issues:
+- [ ] Library: does Tel-U Open Library hold Sedra 8th ed. and Razavi 2nd ed. in enough copies?
+- [ ] Update the book syllabus (Elektronika A) reference list at the next revision.
+
+---
+
+## 2G. Simulation and lab software (proposal, free tools first)
+
+Current: Elektronika 1/2 RPS list LTspice; Praktikum RPS lists "LTspice, Circuit Simulator"; Praktikum Rangkaian Listrik (book) uses **Multisim** (commercial); PCB tool for the Praktikum final project not named.
+
+Benchmark evidence: ITB EL2205 CPMK requires SPICE simulators + lab instruments; ADI University Program publishes Electronics I/II lab sets with LTspice files for ADALM1000/ADALM2000; UIUC ECE343 and MIT PCB lab use LTspice; BITS analog lab lists LTspice, PSpice, Multisim; NTU final-year projects use LTspice.
+
+| Tool | Free? | Use | Course / CLO |
+|---|---|---|---|
+| **LTspice** (Analog Devices) | yes | main SPICE simulator: DC op, AC/Bode, transient, .step sweeps, real part models | E1 CLO-3/4, E2 CLO-1/3, Praktikum CLO-1/2 |
+| **KiCad 10** (built-in ngspice) | yes, open source | schematic → simulation → PCB in one tool; imports LTspice models | Praktikum CLO-3 (PCB final project); replaces any paid PCB tool |
+| **Falstad CircuitJS** (browser) | yes | live animated circuits for lectures and phones; intuition before SPICE | E1 lectures (diode, transistor switch, CMOS inverter) |
+| **Python (Jupyter + numpy/scipy/matplotlib)** or GNU Octave | yes | Bode plots from hand calculation, plotting calc vs sim vs measurement, report figures | E1 CLO-3, Praktikum CLO-2 |
+| **ADALM2000 + Scopy** (or Digilent Analog Discovery + WaveForms) | software free; low-cost hardware | portable scope/generator/supply; Bode analyser for the frequency-response lab; take-home labs; ADI provides ready lab material with LTspice files | Praktikum (new Bode module), E2 project |
+| Multisim (NI) | no (commercial) | currently in Praktikum RL | migrate RL lab to LTspice so students use one simulator from sem 3 |
+| [beyond 2024] **Xschem + ngspice + open PDK (SKY130/GF180)** | yes, open source | CMOS inverter, current mirror with real process models; feeder for IC Design Block | optional Praktikum module (2D) |
+
+Recommended minimum set: LTspice + KiCad + Python/Octave (all free). Add ADALM2000/Scopy if the lab can buy boards; add Xschem/open PDK only if the IC module is adopted.
+
+Open issues:
+- [ ] Agree with the Rangkaian Listrik lab to move from Multisim to LTspice (one simulator sem 3 → sem 5)?
+- [ ] Budget for ADALM2000 / Analog Discovery boards (ADI University Program may help)?
+- [ ] LTspice runs natively on Windows/macOS only; Linux users need Wine or use KiCad/ngspice.
+
+---
+
+## 2H. ADI University Program "Electronics I & II" (wiki.analog.com/university/courses/electronics)
+
+What it is: free text chapters + ~45 short lab activities for ADALM2000/Scopy (ADALM1000/ALICE with changes), most with LTspice files. Free for non-commercial education if ADI attribution is kept. Course page last updated 4 Sep 2022.
+
+Assessment:
+- **Fits our gaps well (labs):** MOS + BJT side by side; current mirrors; differential pairs; amplifier frequency response; loop gain; CD4007 CMOS logic; oscillators; DC-DC; ADC/DAC; LTspice files match our simulator choice.
+- **Not a replacement for Sedra (text):** order is op-amp/diode first, transistors in part II; app-note style, few graded problems; not at Sedra/Razavi depth for analysis CLOs.
+- **Practical limits:** needs ADALM2000 boards + ADALP2000 parts kit; English only; content not refreshed since 2022; activities are short and have no rubrics.
+
+Proposed use: lab backbone, not lecture text. Translate/adapt with attribution into Modul Praktikum Elektronika.
+
+| Our need | ADI lab activity |
+|---|---|
+| Praktikum: Bode / frequency-response module (new) | E-I 16 "Amplifier Frequency Response"; E-I 4–8 RC filters (review) |
+| Praktikum: current mirror / IC building blocks | E-I 17 BJT & MOS current mirror; E-I 19 stabilized current source |
+| Praktikum: differential pair | E-I 24 BJT & MOS differential pair |
+| CMOS inverter (lab only, 2B decision) | E-II 15 CMOS logic with CD4007 |
+| Praktikum: MOSFET characterisation | E-I 14–15 BJT/MOS as diode, device I/V curves |
+| Elektronika 2: feedback/stability demo | E-I 9 op-amp loop gain; E-I 16 CE loop gain |
+| Elektronika 2: oscillators, regulators, power, converters | E-II 6–7 oscillators; E-I 21–22 reference/shunt regulator; E-I 26 output stages; E-II 11–12 DC-DC; E-II 4 ADC/DAC |
+
+Open issues:
+- [ ] Adopt ADI labs as the base for the revised modules (needs ADALM2000 boards + kits)?
+- [ ] Who translates/adapts, keeping ADI attribution?
+
+### 2H-b. Lab material for standard bench equipment (scope, function generator, DMM, dual supply)
+
+| Option | Cost / licence | Content | Fit |
+|---|---|---|---|
+| **Fiore, *Laboratory Manual for Semiconductor Devices*** (v1.4.12, Oct 2024; also on LibreTexts) | free, CC BY-NC-SA | 28 exercises: diodes, rectifiers, clippers/clampers, Zener, BJT/FET bias, small-signal amplifiers, class A/B; station = dual supply, dual-trace scope, function generator, DMM | best base for Praktikum Elektronika; weak on MOS IC blocks (current mirror, diff pair) and Bode measurement |
+| **Fiore, *Laboratory Manual for Op-Amps & Linear ICs* 3e** | free, CC BY-NC-SA | 22 exercises: op-amp limits, filters, oscillators, regulators, ADC/DAC | lab support for Elektronika 2 topics |
+| **MIT OCW 6.101 Introductory Analog Electronics Lab** | free, CC BY-NC-SA (OCW) | design-build-debug labs, handouts (feedback, high-frequency cutoff), final project; 2007 | project-style ideas for the final project and E2 team CLO |
+| **TI Analog System Lab Kit PRO manual** | manual free; needs ASLK PRO board + bench scope/FG | 14 experiments: op-amp systems, comparators/multivibrators, filters, PLL, LDO, DC-DC | Elektronika 2 system-level labs; English only, thin theory |
+| **Keysight oscilloscope lab guide + fundamentals slides** | free download | scope skills (trigger, probing, bandwidth); training signals on Keysight InfiniiVision; Bode training kit with 1000X-G models | "Module 0" instrument skills; full use needs Keysight scopes |
+| **Gaudet & Smith, *Laboratory Explorations*** (Sedra companion) | commercial | labs mapped to Sedra chapters | if Sedra 8e is the main text |
+| **Hayes & Horowitz, *Learning the Art of Electronics*** | commercial | lab-centred course book | design intuition, instructor reference |
+
+Note: ADI activities (2H) are breadboard circuits; they can be run with bench instruments by replacing the Scopy steps with scope/FG/DMM steps. So the IC-block labs (current mirror, diff pair, CD4007) can come from ADI and the device/amplifier labs from Fiore.
+
+Proposed mix for Modul Praktikum Elektronika: Module 0 = Keysight/Tek scope guide (or own); modules 1–6 adapted from Fiore (diodes → BJT/MOSFET amplifiers); modules 7–9 adapted from ADI E-I 16, 17, 24 + E-II 15 (Bode, current mirror, diff pair, CMOS); final project per MIT 6.101 style. All adaptations keep author attribution (CC BY-NC-SA / ADI terms).
+
+---
+
 ## 3. Benchmark notes (public sources)
 
 - ITB EL2005 Elektronika I (3 SKS): materials, diodes, thyristor, BJT, MOS, frequency response, MOS logic families, CMOS logic design, output stage/power amplifier. CPMK at C3–C6. https://akademik.itb.ac.id/en/program/S1/study-program/132/53262
