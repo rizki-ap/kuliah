@@ -55,8 +55,8 @@ Proposed formal prerequisites (to write in RPS "Matakuliah Syarat"):
 - Elektronika 2: Elektronika 1; recommended Sinyal dan Sistem Waktu Kontinu, Sistem Kendali.
 
 Open issues:
-- [ ] Semiconductor physics gap: keep 1 week in Elektronika 1, or ask Fisika 3A/another course to cover it?
-- [ ] Align simulator: Multisim (RL lab) vs LTspice (Elektronika)?
+- [x] Semiconductor physics gap: keep 1 week in Elektronika 1, or ask Fisika 3A/another course to cover it? → **Decided:** keep 1 week in Elektronika 1 (week 1), supported by Sedra 8e ch. 3.
+- [x] Align simulator: Multisim (RL lab) vs LTspice (Elektronika)? → **Decided:** propose that the Rangkaian Listrik lab moves to LTspice (RZD raises it).
 
 ---
 
@@ -65,17 +65,17 @@ Open issues:
 ### 1A. Document errors (fix regardless of content decisions)
 
 **Elektronika 1**
-- [ ] Two conflicting versions in one workbook: `RPS MK-Draft 1` (5 CLOs, weights total 100) and `RPS MK` (8 CLOs, weights total only 40; CLO 6–8 = 0). Decide which is current and delete the other.
-- [ ] CLO→PLO mapping in Draft 1 is wrong:
+- [x] Two conflicting versions in one workbook: `RPS MK-Draft 1` (5 CLOs, weights total 100) and `RPS MK` (8 CLOs, weights total only 40; CLO 6–8 = 0). Decide which is current and delete the other. → **Decided:** fixed in the old-curriculum baseline `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx`.
+- [x] CLO→PLO mapping in Draft 1 is wrong: → **Decided:** fixed in the old-curriculum baseline `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx`.
   - CLO-2 (BJT/FET analysis) → PLO-7; should be PLO-3
   - CLO-3 (multistage/op-amp analysis) → PLO-7; should be PLO-3
   - CLO-4 (design & implement) → PLO-10 (teamwork); should be PLO-7
-- [ ] Weekly Sub-CLO weights sum to 110 (extra 5 on the week-11 CLO-4 row); the total cell is hard-coded 100.
-- [ ] 35% of the grade is "Desain Rangkaian" + "Implementasi dan Presentasi", but no project week exists and Hardware = "-".
-- [ ] Header says T=4, P=1; the book says 3 SKS (see section 0). Also fix the course code: ABK2EAB3 → **ABK2FAB3**.
-- [ ] Course description is a placeholder ("…bersifat wajib").
-- [ ] Main textbook cited as Sedra & Smith 2004; folder has the 8th ed. (2020). Update the citation.
-- [ ] Week 14 has three CLO rows in one week; week 15 packs integrator, differentiator, instrumentation amp, NIC, GIC, ADC and DAC into one session.
+- [x] Weekly Sub-CLO weights sum to 110 (extra 5 on the week-11 CLO-4 row); the total cell is hard-coded 100. → **Decided:** fixed in the old-curriculum baseline `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx`.
+- [x] 35% of the grade is "Desain Rangkaian" + "Implementasi dan Presentasi", but no project week exists and Hardware = "-". → **Decided:** fixed in the old-curriculum baseline `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx`.
+- [x] Header says T=4, P=1; the book says 3 SKS (see section 0). Also fix the course code: ABK2EAB3 → **ABK2FAB3**. → **Decided:** fixed in the old-curriculum baseline `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx`.
+- [x] Course description is a placeholder ("…bersifat wajib"). → **Decided:** fixed in the old-curriculum baseline `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx`.
+- [x] Main textbook cited as Sedra & Smith 2004; folder has the 8th ed. (2020). Update the citation. → **Decided:** fixed in the old-curriculum baseline `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx`.
+- [x] Week 14 has three CLO rows in one week; week 15 packs integrator, differentiator, instrumentation amp, NIC, GIC, ADC and DAC into one session. → **Decided:** fixed in the old-curriculum baseline `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx`.
 
 **Elektronika 2**
 - [ ] Template placeholders left in: prodi "DIPLOMA/SARJANA…", fakultas "…", description "[deskripsi MK – minimal 70 kata]", week-1 Sub-CLO is the template example ("dasar-dasar penelitian"), Ketua KK "[ketua KK]", team teaching "[nama-nama dosen pengampu]".
@@ -92,23 +92,23 @@ Open issues:
 - [ ] Prerequisite "Rangkaian Listrik 1, 2" vs. lecture prerequisite "Rangkaian Listrik": check consistency.
 
 **All three**
-- [ ] Rubrics are holistic and only restate the CLO with "sangat kurang … sangat mampu"; no observable criteria. Scale tops out at 80. Replace with analytic rubrics (3–4 criteria each, e.g. correct DC operating point, correct small-signal model, gain within ±10% of simulation, documentation).
-- [ ] Sub-CLOs mostly at C2 ("menjelaskan", "memahami"). Target C3–C5 for analysis/design weeks.
+- [x] Rubrics are holistic and only restate the CLO with "sangat kurang … sangat mampu"; no observable criteria. Scale tops out at 80. Replace with analytic rubrics (3–4 criteria each, e.g. correct DC operating point, correct small-signal model, gain within ±10% of simulation, documentation). → **Decided:** new curriculum: analytic rubrics (as in the E1 rev2026 baseline); still to do for the old E2/Praktikum baselines.
+- [x] Sub-CLOs mostly at C2 ("menjelaskan", "memahami"). Target C3–C5 for analysis/design weeks. → **Decided:** new curriculum: C3–C4/P2 per section 5.
 
 ### 1B. Content gaps vs. benchmark (need decisions)
 
-- [ ] **Frequency response missing in both courses** (Bode plots, coupling/bypass capacitor corners, high-frequency transistor models, Miller effect). ITB EL2005 has it as a CPMK (C4); NTU EE2002 lists it; NUS EE3407 covers it. Proposal: 2 weeks in Elektronika 1.
-- [ ] **IC building blocks missing**: current mirrors/current sources, active load, CMOS inverter. ITB EL2005 has MOS logic families + CMOS design; NUS EE2021 has CMOS inverters and current sources/sinks. Proposal: 1 week in Elektronika 1 (current mirror + active load), CMOS inverter in lab.
-- [ ] **Op-amp too compressed in Elektronika 1, non-idealities never taught**: offset, bias current, GBW, slew rate, CMRR. Comparators/Schmitt trigger absent (ITS EE234406 has them).
-- [ ] **Duplicate topics**: cascode + differential amplifier in Elektronika 1 (wk 12–13) and Elektronika 2 (wk 2–3).
-- [ ] **Project**: decide whether the 35% design/implementation lives in the lecture courses (needs weeks + hardware) or moves to the Praktikum.
+- [x] **Frequency response missing in both courses** (Bode plots, coupling/bypass capacitor corners, high-frequency transistor models, Miller effect). ITB EL2005 has it as a CPMK (C4); NTU EE2002 lists it; NUS EE3407 covers it. Proposal: 2 weeks in Elektronika 1. → **Decided:** adopted — 2 weeks in new Elektronika 1 (weeks 13–14), jω/Bode approach (Laplace not yet available).
+- [x] **IC building blocks missing**: current mirrors/current sources, active load, CMOS inverter. ITB EL2005 has MOS logic families + CMOS design; NUS EE2021 has CMOS inverters and current sources/sinks. Proposal: 1 week in Elektronika 1 (current mirror + active load), CMOS inverter in lab. → **Decided:** current mirror/active load **not** added to lecture; CMOS inverter as a Praktikum module only (CD4007, ADI E-II 15).
+- [x] **Op-amp too compressed in Elektronika 1, non-idealities never taught**: offset, bias current, GBW, slew rate, CMRR. Comparators/Schmitt trigger absent (ITS EE234406 has them). → **Decided:** new Elektronika 2 adds op-amp non-idealities and comparators/Schmitt trigger.
+- [x] **Duplicate topics**: cascode + differential amplifier in Elektronika 1 (wk 12–13) and Elektronika 2 (wk 2–3). → **Decided:** removed from Elektronika 2 (stays in Elektronika 1, merged into one week).
+- [x] **Project**: decide whether the 35% design/implementation lives in the lecture courses (needs weeks + hardware) or moves to the Praktikum. → **Decided:** design tasks (paper + LTspice) in Elektronika 1, hardware design-build in the Praktikum project.
 
 ### 1C. Lab (Praktikum) ideas
 
 - Keep: PCB final project, LTspice, AI-use levels per module (strengths vs. benchmark).
-- [ ] Add: Bode-plot measurement module (function generator + scope) once frequency response is in the lecture.
-- [ ] Consider: power amplifier module and MOS inverter module (both in ITB EL2205).
-- [ ] Rewrite lab CLOs to C4–C5 like ITB EL2205 ("characterise with instruments and SPICE", "prove circuit properties from simulation + measurement").
+- [x] Add: Bode-plot measurement module (function generator + scope) once frequency response is in the lecture. → **Decided:** not adopted for now (no Bode lab module).
+- [x] Consider: power amplifier module and MOS inverter module (both in ITB EL2205). → **Decided:** CMOS inverter module adopted; power amplifier module not adopted.
+- [x] Rewrite lab CLOs to C4–C5 like ITB EL2205 ("characterise with instruments and SPICE", "prove circuit properties from simulation + measurement"). → **Decided:** lab CLOs at book level C4/P2.
 
 ---
 
@@ -190,12 +190,12 @@ CLO-3 at C5 is **[beyond 2024]**; C4 fallback: analyse and size filters/oscillat
 Book depth for ES-06 is C3–C4, P2: CLO-2 (C5), CLO-3 (C5, P4) and the P3 level of CLO-1 are **[beyond 2024]**. C4/P2 fallbacks: "membandingkan hasil perhitungan, simulasi, dan pengukuran" (C4); "merealisasikan penguat bertingkat pada PCB mengikuti rancangan" (P2).
 
 ### Decisions needed
-- [ ] Keep the design CLO in Elektronika 1 (needs graded design tasks) or move all design to the Praktikum?
+- [x] Keep the design CLO in Elektronika 1 (needs graded design tasks) or move all design to the Praktikum? → **Decided:** both — E1 design tasks (CLO-4, C4) + Praktikum project.
 - [x] ~~Elektronika 2 team CLO / Praktikum PLO-12~~: settled by the book (Tabel 6.3) — both are required.
-- [ ] Elektronika 2: the PLO-10 CLO needs a real team task; is it the 35% project or a smaller team assignment?
-- [ ] Levels: write CLOs within the book's C3–C4/P2, or keep C5 design CLOs as [beyond 2024]?
-- [ ] Raise with prodi: Tabel 6.3 vs Tabel 7.2 PLO mapping for ES-06; outdated "Elektronika A, 4 SKS" syllabus text.
-- [ ] CMOS inverter: lab module only, or add to Elektronika 1 CLO-1?
+- [x] Elektronika 2: the PLO-10 CLO needs a real team task; is it the 35% project or a smaller team assignment? → **Decided:** small team assignment (2-week filter/oscillator design with LTspice + presentation).
+- [x] Levels: write CLOs within the book's C3–C4/P2, or keep C5 design CLOs as [beyond 2024]? → **Decided:** book levels C3–C4/P2; C5 versions kept only as [beyond 2024] notes.
+- [x] Raise with prodi: Tabel 6.3 vs Tabel 7.2 PLO mapping for ES-06; outdated "Elektronika A, 4 SKS" syllabus text. → **Decided:** RZD (Rizki Ardianto Priramadhi) raises these with the prodi.
+- [x] CMOS inverter: lab module only, or add to Elektronika 1 CLO-1? → **Decided:** Praktikum module only.
 
 ---
 
@@ -249,9 +249,9 @@ Recommendation:
 3. **[beyond 2024] options:** one Praktikum module with an open-source PDK (e.g. SKY130/GF180 + ngspice/Xschem) to simulate a CMOS inverter and a current mirror with real process models; IC-design mini case in Elektronika 2 CLO-5.
 
 Open issues:
-- [ ] Teach MOSFET before BJT (IC-oriented, as Razavi/Sedra 8e allow) or keep BJT first?
-- [ ] Include the open-source PDK lab module [beyond 2024]?
-- [ ] Bring the profile/FGD recommendation to the prodi (Kaprodi Husneni Mukhtar, Ketua KK) — who owns it?
+- [x] Teach MOSFET before BJT (IC-oriented, as Razavi/Sedra 8e allow) or keep BJT first? → **Decided:** BJT first (as in the old curriculum).
+- [x] Include the open-source PDK lab module [beyond 2024]? → **Decided:** not included now.
+- [x] Bring the profile/FGD recommendation to the prodi (Kaprodi Husneni Mukhtar, Ketua KK) — who owns it? → **Decided:** RZD.
 
 ---
 
@@ -318,8 +318,8 @@ Proposed list:
 Drop from the course lists: Jaeger & Blalock (overlaps Sedra/Neamen), Whitaker (handbook, not a course text), Rashid handbook (power-electronics elective), the two IEEE/AEU papers (keep as optional enrichment at most).
 
 Open issues:
-- [ ] Library: does Tel-U Open Library hold Sedra 8th ed. and Razavi 2nd ed. in enough copies?
-- [ ] Update the book syllabus (Elektronika A) reference list at the next revision.
+- [x] Library: does Tel-U Open Library hold Sedra 8th ed. and Razavi 2nd ed. in enough copies? → **Decided:** RVD and RZD check.
+- [x] Update the book syllabus (Elektronika A) reference list at the next revision. → **Decided:** RZD, together with the other prodi items.
 
 ---
 
@@ -342,9 +342,9 @@ Benchmark evidence: ITB EL2205 CPMK requires SPICE simulators + lab instruments;
 Recommended minimum set: LTspice + KiCad + Python/Octave (all free). Add ADALM2000/Scopy if the lab can buy boards; add Xschem/open PDK only if the IC module is adopted.
 
 Open issues:
-- [ ] Agree with the Rangkaian Listrik lab to move from Multisim to LTspice (one simulator sem 3 → sem 5)?
-- [ ] Budget for ADALM2000 / Analog Discovery boards (ADI University Program may help)?
-- [ ] LTspice runs natively on Windows/macOS only; Linux users need Wine or use KiCad/ngspice.
+- [x] Agree with the Rangkaian Listrik lab to move from Multisim to LTspice (one simulator sem 3 → sem 5)? → **Decided:** yes, propose (RZD).
+- [x] Budget for ADALM2000 / Analog Discovery boards (ADI University Program may help)? → **Decided:** no board budget requested now.
+- [x] LTspice runs natively on Windows/macOS only; Linux users need Wine or use KiCad/ngspice. → **Decided:** noted; KiCad/ngspice is the Linux fallback.
 
 ---
 
@@ -370,8 +370,8 @@ Proposed use: lab backbone, not lecture text. Translate/adapt with attribution i
 | Elektronika 2: oscillators, regulators, power, converters | E-II 6–7 oscillators; E-I 21–22 reference/shunt regulator; E-I 26 output stages; E-II 11–12 DC-DC; E-II 4 ADC/DAC |
 
 Open issues:
-- [ ] Adopt ADI labs as the base for the revised modules (needs ADALM2000 boards + kits)?
-- [ ] Who translates/adapts, keeping ADI attribution?
+- [x] Adopt ADI labs as the base for the revised modules (needs ADALM2000 boards + kits)? → **Decided:** adopt ADI circuits adapted to bench instruments (no ADALM2000 boards), combined with Fiore.
+- [x] Who translates/adapts, keeping ADI attribution? → **Decided:** RVD and RZD.
 
 ### 2H-b. Lab material for standard bench equipment (scope, function generator, DMM, dual supply)
 
@@ -388,6 +388,124 @@ Open issues:
 Note: ADI activities (2H) are breadboard circuits; they can be run with bench instruments by replacing the Scopy steps with scope/FG/DMM steps. So the IC-block labs (current mirror, diff pair, CD4007) can come from ADI and the device/amplifier labs from Fiore.
 
 Proposed mix for Modul Praktikum Elektronika: Module 0 = Keysight/Tek scope guide (or own); modules 1–6 adapted from Fiore (diodes → BJT/MOSFET amplifiers); modules 7–9 adapted from ADI E-I 16, 17, 24 + E-II 15 (Bode, current mirror, diff pair, CMOS); final project per MIT 6.101 style. All adaptations keep author attribution (CC BY-NC-SA / ADI terms).
+
+---
+
+## 5. New curriculum — decided outline (from 17 Dec 2026)
+
+The revised file `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx` represents the **old curriculum** (baseline). This section is the **new** curriculum as decided; it supersedes sections 2, 2B and 2E where they differ. Next step: move it into the clean plan (Indonesian) and build the new RPS files.
+
+### 5A. Decisions in force
+| Topic | Decision |
+|---|---|
+| Elektronika 1 content | Old topics kept; **frequency response added (2 weeks)**. Multistage weeks 12–13 merged into one week; op-amp applications (old week 15) move to Elektronika 2. No current mirror/active load in lecture. |
+| Transistor order | BJT first |
+| CMOS inverter | Praktikum module only |
+| Semiconductor physics | Week 1 of Elektronika 1 |
+| Design | E1 design tasks (paper + LTspice, CLO-4 at C4) + Praktikum hardware project |
+| Bloom levels | Book levels C3–C4 / A2 / P2; C5 only as [beyond 2024] notes |
+| Elektronika 2 content | Drop repeated cascode/differential; add op-amp non-idealities and comparators/Schmitt trigger; take in integrator, differentiator, instrumentation amp, NIC/GIC, ADC/DAC |
+| E2 teamwork (PLO-10) | Small 2-week team assignment (filter or oscillator design, LTspice, presentation) |
+| Lecture weights (E1, E2) | Kuis 20 / Tugas 25 (incl. 10% team) / UTS 25 / UAS 30 |
+| Praktikum base | Fiore lab manuals + ADI activities, adapted to bench instruments (scope, function generator, DMM, supply) |
+| Praktikum PLO-12 | BOM/cost CLO in the final project |
+| Tools | LTspice (main), KiCad (PCB), Python/Octave, Falstad CircuitJS; propose RL lab → LTspice. No ADALM2000 boards, no open-source PDK module for now. No Bode lab module for now. |
+| Owners | RZD: prodi items (book PLO-mapping conflict, outdated "Elektronika A 4 SKS" syllabus, semiconductor focus in profile/FGD, RL lab simulator, book reference list). RVD + RZD: adapt Fiore/ADI lab material, check library copies of Sedra 8e / Razavi. |
+
+### 5B. Elektronika 1 (ABK2FAB3, 3 SKS, sem 4) — CLOs
+
+| CLO | PLO | Level | CPMK |
+|---|---|---|---|
+| CLO-1 | PLO-3 | C3–C4 | Menerapkan model bahan semikonduktor dan dioda serta menganalisis rangkaian aplikasi dioda. |
+| CLO-2 | PLO-3 | C4 | Menganalisis prategangan DC, model sinyal kecil, penguat satu tingkat BJT/FET, serta penguat bertingkat dan diferensial. |
+| CLO-3 | PLO-3 | C4 | Menganalisis tanggapan frekuensi penguat satu transistor dan rangkaian dasar op-amp ideal. |
+| CLO-4 | PLO-7 | C4 | Menentukan nilai komponen penguat transistor atau op-amp agar memenuhi spesifikasi dan memverifikasinya dengan simulasi LTspice. |
+| CLO-5 | PLO-10 | A2 | Bekerja sama dalam tim untuk menyelesaikan dan mempresentasikan tugas perancangan. |
+
+### 5C. Elektronika 1 — weekly plan
+
+| Wk | Topic | CLO | Assessment |
+|---|---|---|---|
+| 1 | Bahan semikonduktor (pita energi, pembawa muatan, doping, drift/difusi) | 1 | Tugas 1 |
+| 2 | Sambungan PN dan karakteristik dioda | 1 | Tugas 2 |
+| 3 | Aplikasi dioda I: penyearah, clipper, clamper, pelipat tegangan | 1 | Tugas 3 |
+| 4 | Aplikasi dioda II: Zener/TVS, LED, fotodioda, logika dioda | 1 | Kuis 1 |
+| 5 | BJT: struktur dan daerah kerja | 2 | Tugas 4 |
+| 6 | BJT: prategangan DC dan model sinyal kecil | 2 | Tugas 5 |
+| 7 | Penguat CE/CB/CC; penentuan nilai komponen penguat BJT | 2, 4 | Kuis 2, Tugas desain 1 (LTspice) |
+| 8 | UTS | | UTS |
+| 9 | MOSFET: struktur, daerah kerja, prategangan DC | 2 | Tugas 6 |
+| 10 | FET: model sinyal kecil, penguat CS/CG/CD | 2 | Tugas 7 |
+| 11 | Penguat FET; penentuan nilai komponen penguat MOSFET | 2, 4 | Tugas desain 2 (LTspice) |
+| 12 | Penguat bertingkat (cascade, cascode) dan diferensial (single/double-ended) — one week | 2 | Tugas 8 |
+| 13 | Tanggapan frekuensi I: kapasitor kopling/bypass, frekuensi sudut rendah, diagram Bode (review RL2) | 3 | Tugas 9 |
+| 14 | Tanggapan frekuensi II: model frekuensi tinggi, efek Miller, lebar pita CE/CS | 3 | Kuis 3 |
+| 15 | Op-amp ideal: inverting, non-inverting, adder, subtractor; tugas kelompok perancangan op-amp | 3, 4, 5 | Tugas kelompok |
+| 16 | UAS | | UAS |
+
+Weights: Kuis 20 / Tugas 25 (individual 15 incl. design tasks + team 10) / UTS 25 / UAS 30. Prerequisites: RL1 and RL2; co-requisite Praktikum Elektronika. References: Sedra et al. 8e (main); Razavi 2e, Neamen 4e, Boylestad 11e, Herdiana (BRIN 2025).
+
+### 5D. Elektronika 2 (ABK3AAB3, 3 SKS, sem 5) — CLOs and weekly outline
+
+| CLO | PLO | Level | CPMK |
+|---|---|---|---|
+| CLO-1 | PLO-3 | C4 | Menganalisis pengaruh keterbatasan op-amp nyata (offset, arus bias, GBW, slew rate, CMRR) dan memilih op-amp dari datasheet sesuai spesifikasi. |
+| CLO-2 | PLO-3 | C4 | Menganalisis penguat umpan balik negatif dan menilai kestabilannya menggunakan loop gain serta margin fasa/penguatan. |
+| CLO-3 | PLO-7 | C4 | Menganalisis dan menentukan parameter rangkaian aplikasi op-amp, komparator/Schmitt trigger, osilator, dan filter aktif sesuai spesifikasi, diverifikasi dengan simulasi. |
+| CLO-4 | PLO-3 | C4 | Menganalisis regulator linear/switching, tahap daya kelas A/B/AB/D, saklar transistor, serta ADC/DAC, termasuk pertimbangan efisiensi–biaya. |
+| CLO-5 | PLO-10 | A2 | Bekerja sama dalam tim untuk merancang filter atau osilator dan mempresentasikannya. |
+
+| Wk | Topic | CLO |
+|---|---|---|
+| 1 | Review penguat; tanggapan frekuensi penguat bertingkat | 1 |
+| 2 | Op-amp nyata I: offset, arus bias, CMRR | 1 |
+| 3 | Op-amp nyata II: GBW, slew rate; memilih op-amp dari datasheet | 1 |
+| 4 | Umpan balik: topologi dan karakteristik | 2 |
+| 5 | Loop gain, kestabilan, kompensasi | 2 |
+| 6 | Aplikasi op-amp: integrator, diferensiator, penguat instrumentasi | 3 |
+| 7 | Komparator dan Schmitt trigger | 3 |
+| 8 | UTS | |
+| 9 | Osilator dasar (Barkhausen, Wien, phase-shift) | 3 |
+| 10 | Osilator LC/kristal dan relaksasi (555); mulai tugas kelompok | 3, 5 |
+| 11 | Filter aktif: analisis | 3 |
+| 12 | Filter aktif: perancangan; NIC/GIC; presentasi tugas kelompok | 3, 5 |
+| 13 | Regulator linear dan switching | 4 |
+| 14 | Penguat daya kelas A, B, AB, D | 4 |
+| 15 | Saklar BJT/FET (open-collector, totem-pole); ADC dan DAC | 4 |
+| 16 | UAS | |
+
+Weights: Kuis 20 / Tugas 25 (incl. 10 team) / UTS 25 / UAS 30. Prerequisite: Elektronika 1; recommended Sinyal dan Sistem Waktu Kontinu, Sistem Kendali.
+
+### 5E. Praktikum Elektronika (ABK2GAB1, 1 SKS, sem 4) — CLOs and modules
+
+| CLO | PLO | Level | CPMK |
+|---|---|---|---|
+| CLO-1 | PLO-5 | C4, P2 | Mengkarakterisasi dioda, BJT, MOSFET, dan rangkaian op-amp menggunakan instrumen laboratorium dan LTspice. |
+| CLO-2 | PLO-5 | C4 | Membandingkan hasil perhitungan, simulasi, dan pengukuran serta menjelaskan perbedaannya dalam laporan teknis. |
+| CLO-3 | PLO-7 | C4, P2 | Merealisasikan penguat bertingkat pada PCB (KiCad) mengikuti rancangan dan spesifikasi. |
+| CLO-4 | PLO-10 | A2 | Bekerja sama dalam tim pada proyek akhir serta mempresentasikannya. |
+| CLO-5 | PLO-12 | C4 | Memilih komponen proyek akhir dengan target biaya dan menjustifikasi daftar komponen (BOM). |
+
+| Module | Content | Source (adapted, with attribution) |
+|---|---|---|
+| 0 | Keterampilan instrumen: osiloskop, generator fungsi, DMM, catu daya | Keysight lab guide / own |
+| 1 | Karakteristik dioda, penyearah dan filter | Fiore |
+| 2 | Clipper dan clamper | Fiore |
+| 3 | Karakteristik BJT | Fiore; ADI E-I 15 |
+| 4 | BJT sebagai saklar | Fiore |
+| 5 | Penguat CE/CB/CC: penguatan, Rin, Rout | Fiore |
+| 6 | Karakteristik MOSFET | ADI E-I 14–15 |
+| 7 | MOSFET sebagai saklar dan penguat | Fiore |
+| 8 | Inverter CMOS (CD4007) | ADI E-II 15 |
+| 9 | Op-amp dasar | Fiore (op-amp manual) |
+| 10 | Penguat bertingkat dan pasangan diferensial | ADI E-I 24 |
+| 11–12 | Proyek akhir: penguat bertingkat, LTspice → PCB KiCad, BOM dengan target biaya, demo | own |
+
+### 5F. Still open (not decisions — follow-ups)
+- [ ] RZD: raise prodi items (see 5A Owners).
+- [ ] RVD + RZD: adapt Fiore/ADI modules; library check.
+- [ ] Old-curriculum fixes still pending for the Elektronika 2 and Praktikum RPS files (section 1A), if those baselines are needed.
+- [ ] Write the clean plan (Indonesian) and the new RPS files from section 5. → Elektronika 1 done (17 Dec 2026); Elektronika 2 and Praktikum to follow.
 
 ---
 
@@ -431,3 +549,7 @@ Topic split (common pattern across benchmarks):
 | 2026-12-17 | Read Buku Kurikulum 2024: course codes/SKS/semesters, course→PLO mapping and ES-06 minimum material are fixed constraints (section 0) | — |
 | 2026-12-17 | Added PEO alignment (2C) and semiconductor-push recommendation (2D); no decision yet | — |
 | 2026-12-17 | Consolidated CLO set v2 written (2E), within book levels; awaiting decisions | — |
+| 2026-12-17 | **Elektronika 1 RPS revision (fix-only)**: scope = fix document errors, keep current topics/weeks; base = Draft 1 (5 CLOs); BJT before MOSFET; 35% design/implementation moved to Praktikum; CLO-4 at C4; weights Kuis 15 / Tugas 20 (incl. 10% team task) / UTS 30 / UAS 35; semester label 4 / Genap 2026/2027; main text Sedra et al. 8th ed. → file `RPS_ELEKTRONIKA_1_ABK2FAB3_rev2026.xlsx` | RPS file (not yet the clean plan) |
+| 2026-12-17 | Elektronika 1 RPS follow-up: rubric levels as score ranges ≤40/41–50/51–65/66–80/81–100; Peta Capaian and Silabus MK sheets filled and unhidden; week 15 trimmed to integrator, differentiator, instrumentation amp (NIC, GIC, ADC, DAC → Elektronika 2) | RPS file |
+| 2026-12-17 | **New curriculum decisions** (rounds 1–4 with RZD): see section 5. The rev2026 RPS is the old-curriculum baseline. | not yet (clean plan pending) |
+| 2026-12-17 | Elektronika 1 (new curriculum) final: new-RPS start semester Genap 2026/2027; multistage weeks merged (wk 12), frequency response wk 13–14, ideal op-amp + team task wk 15; CLO weights 20/37/20/18/5 → moved to `kurikulum_elektronika_te.md` §1 and `RPS_ELEKTRONIKA_1_ABK2FAB3_baru.xlsx` | yes (§1) |
