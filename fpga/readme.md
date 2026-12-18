@@ -1,1 +1,0 @@
-Kuliah-kuliah Edes
