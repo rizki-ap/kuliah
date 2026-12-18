@@ -56,6 +56,16 @@ Each student has **3 elective slots of 3 SKS** (Pilihan 1 in semester 7, Pilihan
 
 On paper, digital front-end, back-end/standard cell, analog and devices each have at least one named owner.
 
+**Update (18 Dec 2026), wider lecturer pool** (from the IC group's profile review; full tables in `ic-design_executive_summary.md` §5):
+- **Industry experience:** Estananto (Infineon/Qimonda, standard cells), Willy A. Cahyadi (Versatile Silicon Technologies), Teddy Sjafrizal (Chartered Semiconductor, metrology), Novi (Xirka internship)
+- **ITB microelectronics:** Sukman, Hasbi Ash Shiddieqy (FPGA ML hardware, SoC), Willy, Diyah
+- **ICDeC:** Fairuz Azmi (VLSI Front-end Design Division since 2024)
+- **Semiconductor manufacturing education:** Ashif Aminulloh Fathnan (Asia University, Taiwan; PhD UNSW)
+- **Materials and devices:** Abrar Ismardi, Ismudiati Puri Handayani, M. Rivaldi Ali Septian, Faisal Budiman, Mamat Rokhmat, Memoria Rosi, Husneni Mukhtar
+- **Other campuses:** Jangkung Raharjo (Tel-U Surabaya; semiconductor manufacturing and chip metrology), Herryawan Pujiharsono (Tel-U Purwokerto; microelectronics, to verify)
+
+This weakens T3: most core courses can now have two lecturers.
+
 **S5. A usable FPGA fleet.** About 35 boards (E3): Lab Ideas P312 has 14 (DE1-SoC, DE10-Lite, 5× DE10-Standard, 5× DE10-Nano, 2× DE2-115), plus 2 Kintek DSP kits with ADC and FMCOMM1 add-ons. Lab MCL FIT has 14 (4× FPGA Cloud Connectivity Kit, 5× DE10-Standard, 5× DE10-Nano). TK has 7 (2× DE1-SoC, 5× Elbert V2). Most are Intel/Terasic SoC-FPGA boards, so a single Quartus + HPS (ARM) flow covers Teknik Digital, SoC/FPGA and HW/SW co-design.
 
 **S6. The feeder courses are already being aligned.** The Elektronika 1 redesign, final since 17 Dec 2026, explicitly adds the CMOS inverter, puts the MOSFET first and adds frequency response as an IC Design Block feeder (E4). Current mirrors, active loads and the differential pair are planned for Elektronika 2. These are the prerequisites for Desain IC Analog and Digital.
@@ -116,7 +126,7 @@ So twice, eight years apart, Tel-U students got an FPGA design into an internati
 
 **T2. Regional supply.** The same Malaysian and Vietnamese programmes that create demand (O1) also produce large numbers of local graduates, often with lab-heavy dedicated degrees (UTHM, UniMAP, KMITL). Tel-U graduates without portfolio evidence will lose out to them.
 
-**T3. Few people per specialism.** Each sub-field has 1–2 people: back-end/standard cell has Estananto, analog IC has Sukman (+ Khilda), digital ASIC has Ma'muri. Study leave, a change in duties or a departure can take a course offline.
+**T3. Few people per specialism** (reduced by the wider pool in S4; still applies to verification, physical-design sign-off and analog layout). Before the update, each sub-field had 1–2 people: back-end/standard cell has Estananto, analog IC has Sukman (+ Khilda), digital ASIC has Ma'muri. Study leave, a change in duties or a departure can take a course offline.
 
 **T4. Dependence on outside tool access.** Cadence through ICDEC depends on membership and licence terms Tel-U doesn't control. Open PDK and shuttle programmes have shut down or changed before. A course built on a single access route is fragile.
 

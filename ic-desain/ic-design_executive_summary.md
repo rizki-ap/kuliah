@@ -18,6 +18,7 @@
   - ICDEC member with Cadence access
   - Students reached the final of the international **LSI Design Contest** (Okinawa): **1st Runner-Up in 2018** (D3 students) and **finalist with a Fighting-Spirit Award in 2026** (S1 TE)
   - A lecturer taught in the **Polytron–ICDeC chip-design MBKM**
+  - **Lecturers with real chip-industry experience** (Infineon, Qimonda, Chartered Semiconductor, Versatile Silicon), **one working in ICDeC's VLSI division**, and **20+ lecturers across three campuses** in IC design, semiconductor materials and devices, and manufacturing/metrology
   - About **35 FPGA boards** across three labs
   - A signed 2024 curriculum with a **13-course Electronics & IC Design Block**
 - **What is missing:**
@@ -106,34 +107,63 @@ The QS 2027 slip from 1001–1200 to 1201–1400 is an added reason to invest in
 ## 5. Our strengths
 
 ### 5.1 Lecturers: background and competency
-| Lecturer | Competency | Home programme / faculty | Role in the IC plan |
-|---|---|---|---|
-| Rizki Ardianto Priramadhi | FPGA/SoC architecture, application-specific accelerators, HW/SW co-design; Polytron–ICDeC MBKM trainer | S1 TE [confirm faculty] | Coordinator; Desain SoC dan FPGA; Digital IC; contest mentoring |
-| Ma'muri | Digital ASIC architecture, RTL, cryptographic hardware, FPGA | [confirm] | Digital IC Design; RTL; verification |
-| Estananto | Standard-cell development, CMOS, semiconductor IC industry experience | [confirm] | Back-end and verification; VLSI; industry liaison |
-| Suksmandhira Harimurti (Sukman) | Analog IC, NFC/RF front ends, mixed-signal, biomedical electronics; analog IC projects at ITB's microelectronics centre | [confirm] | Analog IC Design; mixed-signal |
-| Khilda Afifah | Analog integrated circuits (CEIS profile) [confirm details] | [confirm] | Analog IC (second lecturer) |
-| Novi Prihatiningrum | Digital design, embedded systems, semiconductor-memory research | [confirm] | Digital logic, RTL, SoC |
-| Diyah Widiyasari | Radar DSP, electronic design, sensors | [confirm] | DSP IP; application projects |
-| Husneni Muktar | Microelectronics, photonics, semiconductor devices (PhD) | [confirm] | Semiconductor devices and processing |
-| Willy Anugrah Cahyadi | Microelectronics (MSc, ITB), computer hardware | [confirm] | VLSI fundamentals; computer architecture |
-| Rivaldi Ali Septian | Devices / materials [confirm] | [confirm] | Device characterisation |
 
-**Supporting contributors:**
+Tel-U has **more semiconductor industry and microelectronics experience than is commonly known**. Several lecturers have worked at chip companies (Infineon, Qimonda, Chartered Semiconductor, Versatile Silicon), and one works in ICDeC's VLSI front-end division. Together they cover three groups.
+
+**A. IC design core: the people who can build the programme**
+| Lecturer | Track record in semiconductors | Strength | Role in the IC plan |
+|---|---|---|---|
+| Estananto | Standard Cell Development Engineer at **Infineon** (2001–2006) and **Qimonda** (2006–2008) | Very high: standard cells, CMOS digital IC | Back-end & Verification; VLSI; industry liaison |
+| Ma'muri | IC design engineering: RTL, ASIC, FPGA, microarchitecture, cryptographic IP, hardware security | Very high: digital IC and ASIC architecture | Digital IC Design; RTL; hardware security |
+| Suksmandhira Harimurti (Sukman) | Technical team leader for analog IC projects at the **ITB Microelectronics Center**, with an Indonesian IC design house and an international foundry | Very high: analog IC, RF front ends | Analog IC Design; mixed-signal; tape-out lead (analog) |
+| Fairuz Azmi | **VLSI Front-end Design Division, ICDeC** (since 2024); digital IC, FPGA, embedded systems | Very high: digital IC and VLSI | Digital IC / VLSI; direct link to ICDeC |
+| Rizki Ardianto Priramadhi | FPGA/SoC architecture, accelerators, HW/SW co-design; trainer in the **Polytron–ICDeC MBKM** | High: FPGA/SoC | Programme coordinator; Desain SoC dan FPGA; contest mentoring |
+| Willy Anugrah Cahyadi | M.Eng. Microelectronics (ITB); engineer at **Versatile Silicon Technologies** (2008–2012) | High: semiconductor industry, digital electronics | VLSI fundamentals; computer hardware |
+| Hasbi Ash Shiddieqy | M.Sc. Microelectronics (ITB); researcher at the **ITB Microelectronics Center** (FPGA machine-learning hardware, SoC) | High: VLSI, FPGA, SoC | SoC/FPGA; AI hardware projects |
+| Khilda Afifah | Official research area: analog integrated circuits | High: analog IC | Analog IC (second lecturer) |
+| Ashif Aminulloh Fathnan | Master's in **Semiconductor Manufacturing Technology** (Asia University, Taiwan); PhD in EE (UNSW) | High: semiconductor manufacturing, applied EM, metamaterials | Semiconductor processing technology; RF/EM |
+| Novi Prihatiningrum | Split-gate SuperFlash memory research; internship at **Xirka Silicon Technology** (Java Card VM) | Related: memory devices, smart cards | Digital design, RTL, SoC |
+| Diyah Widiyasari | Master's specialisation in Microelectronics (ITB); electronic design, FMCW radar signal processing | Related: microelectronics, electronic systems | DSP IP; application projects |
+
+**B. Semiconductor materials, devices and nanotechnology**
+| Lecturer | Track record | Strength |
+|---|---|---|
+| Abrar Ismardi | PhD at UKM's Institute of Microengineering and Nanoelectronics; metal-oxide semiconductor nanostructures since 2008 (ZnO nanowires, In₂O₃, gas sensors) | Very high: semiconductor materials, nanodevices |
+| Ismudiati Puri Handayani | MoS₂, GaSe and 2D materials; valleytronics; MoS₂ photodetectors | Very high: 2D semiconductors, optoelectronics |
+| M. Rivaldi Ali Septian | Research assistant, Organic Electronic Research Center, Ming Chi University of Technology (Taiwan); organic photodetectors, OPV, perovskite solar cells | Very high: organic semiconductor devices |
+| Husneni Mukhtar | PhD in Electronics, Microelectronics and Photonics (Université de Strasbourg) | High: microelectronics, photonics |
+| Faisal Budiman | Master's and doctoral research in materials engineering; semiconductor nanotechnology | High: semiconductor nanotechnology |
+| Mamat Rokhmat | 5+ years of solar-cell research (TiO₂, TiO₂/CuO, quantum dots) | High: semiconductor photovoltaic materials |
+| Memoria Rosi | Teaches Semiconductor Engineering; nanocomposites, carbon and energy-storage materials | Medium–high: semiconductor materials education |
+
+**C. Manufacturing, metrology and adjacent technologies**
+| Lecturer | Track record | Strength |
+|---|---|---|
+| Teddy Sjafrizal | Metrology Equipment Engineer at **Chartered Semiconductor Manufacturing, Singapore** (2004–2005); later product designer at Panasonic Industrial Devices Singapore | High: fab equipment and metrology |
+| Jangkung Raharjo | Official expertise includes semiconductor manufacturing and chip metrology, electronics, sensors | High: manufacturing and metrology |
+| Herryawan Pujiharsono | Listed with microelectronics expertise | To be verified |
+
+**Other contributors:**
 - Arif Abdul Aziz (RF circuits)
 - Yusuf Nur Wijayanto (photonics, microwave)
-- Faisal Budiman (materials, sensors)
 - Mohamad Ramdhani (electronics)
-- Embedded/IoT lecturers: Muhammad Ary Murti, Sony Sumaryo, Irham Mulkan Rodiana, Suto Setiyadi
-- Sugondo Hadiyoso (FPGA, embedded; D3 programme, School of Applied Science)
+- Embedded/IoT lecturers (Muhammad Ary Murti, Sony Sumaryo, Irham Mulkan Rodiana, Suto Setiyadi)
+- Sugondo Hadiyoso (FPGA, embedded)
 
-### 5.2 Spread across programmes and faculties
-- **S1 Teknik Elektro:** most of the core team [confirm per person]
-- **D3 Teknologi Telekomunikasi (School of Applied Science):** FPGA/embedded expertise; the programme behind the 2018 LSI runner-up
-- **Other programmes:** RF, photonics, materials and sensors [confirm: telecom engineering, engineering physics]
-- **Research groups:** CEIS, INACOS, and the acoustic/radar groups (GSL/ADL) [confirm names]
+**What this means:** at least **four lecturers have worked in the chip industry** (Infineon/Qimonda, Chartered, Versatile Silicon, plus Xirka as an internship). **Three come from ITB's microelectronics centre or programme**, and **one works in ICDeC's VLSI division now**. This is a credible core for an industry-oriented IC programme. What is missing is a shared lab, tools and time, not people.
 
-**Point for the Rector:** IC design at Tel-U is a **cross-programme capability**. A university-level IC Design Lab can serve S1 TE, D3 telecom, telecom engineering and engineering physics students at once, and can attract co-funding from each.
+### 5.2 Spread across programmes, faculties and campuses
+| Unit [confirm each] | Lecturers | Contribution |
+|---|---|---|
+| S1 Teknik Elektro, Bandung | Rizki, Sukman, Khilda, Ashif, Husneni, Diyah [confirm others] | IC design core, devices, RF |
+| Computer Engineering research group [confirm programme] | Fairuz Azmi [confirm others] | Digital IC/VLSI, FPGA |
+| Engineering Physics [confirm] | Abrar Ismardi, Ismudiati Puri Handayani, Mamat Rokhmat, Memoria Rosi, Faisal Budiman [confirm] | Semiconductor materials, nanodevices, photovoltaics |
+| Telkom University **Surabaya** campus, Electrical Engineering | Jangkung Raharjo | Manufacturing and chip metrology |
+| Telkom University **Purwokerto** campus, Electrical Engineering | Herryawan Pujiharsono | Microelectronics |
+| D3 Teknologi Telekomunikasi (School of Applied Science) | Sugondo Hadiyoso; 2018 LSI runner-up team | FPGA, embedded |
+| [confirm] | Estananto, Ma'muri, Willy, Hasbi, Novi, Teddy Sjafrizal, Rivaldi | Industry experience, digital IC, metrology, organic devices |
+
+**Point for the Rector:** IC and semiconductor capability at Tel-U spans **several programmes and three campuses** (Bandung, Surabaya, Purwokerto). A university-level **IC & Semiconductor Lab** can serve all of them: design on shared EDA servers reachable from every campus, and devices and materials in the existing labs. It can also draw co-funding from each faculty, which makes it more efficient than separate investments in each programme.
 
 ### 5.3 Research that can feed IC design
 - Acoustic localisation and drone detection (GCC-PHAT, FFT) → FPGA/ASIC DSP accelerators
@@ -154,6 +184,19 @@ The QS 2027 slip from 1001–1200 to 1201–1400 is an added reason to invest in
 | 2026 | **Finalist and Fighting-Spirit Award, 29th LSI Design Contest (Okinawa)**: team Pecinta Jukut (Muhammad Hafiz, Rega Arzula Akbar, Ersha Anandita Larasati; S1 TE), "Quantized 16-bit 32×32 RGB GAN Generator on Low-end FPGA". One of only 4 Indonesian teams among 11 finalists |
 | 2026 | Electronics 1 redesigned as the feeder to IC design (MOSFET-first, CMOS inverter, frequency response) |
 | [add] | Publications, grants, theses and student projects in FPGA/IC design [prodi to list] |
+
+**Lecturer track record (industry and research)**
+| Period | Track record |
+|---|---|
+| 2001–2008 | Estananto: standard-cell development engineer at Infineon and Qimonda |
+| 2004–2005 | Teddy Sjafrizal: metrology equipment engineer at Chartered Semiconductor Manufacturing, Singapore |
+| 2008–2012 | Willy Anugrah Cahyadi: engineer at Versatile Silicon Technologies |
+| since 2008 | Abrar Ismardi: research on metal-oxide semiconductor nanostructures (UKM Institute of Microengineering and Nanoelectronics) |
+| [year] | Sukman: technical team leader for analog IC projects at ITB Microelectronics Center, with an IC design house and an international foundry |
+| [year] | Hasbi Ash Shiddieqy: FPGA machine-learning hardware and SoC projects at ITB Microelectronics Center |
+| [year] | Novi Prihatiningrum: internship at Xirka Silicon Technology; SuperFlash memory research |
+| since 2024 | Fairuz Azmi: VLSI Front-end Design Division, ICDeC |
+| ongoing | Ismudiati Puri Handayani (2D semiconductors, MoS₂ photodetectors); M. Rivaldi Ali Septian (organic semiconductor devices, Ming Chi University of Technology, Taiwan); Mamat Rokhmat (semiconductor solar cells) |
 
 ---
 
@@ -290,7 +333,7 @@ The QS 2027 slip from 1001–1200 to 1201–1400 is an added reason to invest in
 ## 12. Risks and how we handle them
 | Risk | Mitigation |
 |---|---|
-| Few specialists per field (one person leaving stops a course) | Two lecturers per course; adjunct industry lecturers; training plan |
+| Few specialists per field (one person leaving stops a course) | Pair lecturers per course from the wider pool in 5.1 (e.g., Ma'muri + Fairuz for Digital IC, Estananto + Willy for Back-end, Sukman + Khilda for Analog, Rizki + Hasbi for SoC/FPGA); adjunct industry lecturers; training plan |
 | Dependence on outside tool access (Cadence through ICDEC) | Open-source flow in parallel; Cadence used for capstones |
 | Low enrolment spread over 13 electives | Published pathways; contest projects built into courses |
 | Indonesia's market can't yet absorb many specialists | FPGA/SoC skills also serve telecom, defence, automotive and IoT; regional placements in Malaysia and Singapore |
@@ -311,4 +354,5 @@ The QS 2027 slip from 1001–1200 to 1201–1400 is an added reason to invest in
 - LSI Design Contest 2026 results and proceedings: https://www.lsi-contest.com/2026/result_2026.html ; https://www.lsi-contest.com/2026/LSI_Contest_2026_Proceeding.pdf
 - LSI Design Contest 2018, Tel-U: https://dte.telkomuniversity.ac.id/?p=5545
 - Tel-U rankings: https://en.tempo.co/read/2019796/top-8-private-universities-in-indonesia-based-on-qs-wur-2026-binus-ranks-first ; https://www.topuniversities.com/universities/telkom-university/more ; https://www.metrotvnews.com/read/b7WCYOL1-luke-shaw-kembali-menepi (QS Asia 2026 #257)
+- Lecturer track records (sections 5–6): compiled by the IC design group from public profiles (The Habibie Center organisational structure, FlexEnS Lab biography, ICDeC / Computer Engineering Research Group, Smart Science and Technology, Journals of Telkom University biographies, S1 Teknik Elektro lecturer pages, Tel-U Surabaya and Purwokerto pages, LinkedIn). Recheck before formal submission
 - Internal: `ic-desain/readme.md` (FPGA inventory, lecturer list, earlier analyses), `ic-desain/ic-design_swot.md`, Buku Kurikulum 2024 S1 TE
