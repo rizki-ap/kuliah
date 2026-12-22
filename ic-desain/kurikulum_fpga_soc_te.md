@@ -25,7 +25,7 @@ Bahan diskusi, sumber data, dan hal yang belum diputuskan ada di `revising_fpga_
 
 ## 2. Deskripsi
 
-Mata kuliah ini membimbing mahasiswa merancang sebuah *System on Chip* (SoC) kecil di atas FPGA. Mahasiswa merancang akselerator perangkat keras dengan Verilog, membuktikan kebenarannya melalui verifikasi otomatis, menghubungkannya ke prosesor Nios V, lalu mengukur kinerjanya dibandingkan program C. Pembelajaran berpusat pada praktik: lima lab bertahap, lalu satu proyek tim. Minggu 1–7 membahas perancangan dengan FPGA, sedangkan minggu 9–16 membahas perancangan SoC.
+Mata kuliah ini membimbing mahasiswa merancang sebuah *System on Chip* (SoC) kecil di atas FPGA. Mahasiswa merancang akselerator perangkat keras dengan Verilog, membuktikan kebenarannya melalui verifikasi otomatis, menghubungkannya ke prosesor Nios V, lalu mengukur kinerjanya dibandingkan program C. Pembelajaran berpusat pada praktik: lima lab bertahap, lalu satu proyek tim. Minggu 1 adalah pengantar, minggu 2–7 membahas perancangan dengan FPGA, sedangkan minggu 9–16 membahas perancangan SoC.
 
 ## 3. Arah kompetensi
 
@@ -54,34 +54,35 @@ Tiga alasan di balik arah ini:
 
 | Kode | Mahasiswa mampu… | Minggu |
 |---|---|---|
-| 1-1 | menjelaskan arsitektur FPGA serta menulis rangkaian kombinasional dalam Verilog | 1 |
-| 1-2 | merancang FSM dan *datapath* dalam Verilog | 2 |
-| 1-3 | membandingkan arsitektur serial dan paralel berdasarkan kecepatan, luas, dan ketelitian *fixed-point* | 4 |
-| 1-4 | merancang aliran data dengan memori, FIFO, dan *handshake ready/valid* | 6 |
-| 1-5 | mempertanggungjawabkan pilihan platform, prosesor, IP, dan *tool* | 13 |
-| 2-1 | membuat *testbench* Verilog yang menyatakan lulus atau gagal secara otomatis | 3 |
-| 2-2 | melengkapi rencana uji, mengukur cakupan fungsional, dan membandingkan hasil dengan model acuan Python | 3 |
-| 2-3 | menjalankan regresi dengan satu perintah dan menelusuri kesalahan di papan | 6–7 |
+| 1-1 | menjelaskan FPGA, SoC, alur perancangan, dan perangkat yang dipakai | 1 |
+| 1-2 | merancang rangkaian kombinasional secara struktural dan berhierarki dalam Verilog | 2 |
+| 1-3 | merancang rangkaian sekuensial dan FSM sederhana dalam Verilog | 3 |
+| 1-4 | merancang FSM dengan *datapath* serta membandingkan arsitektur serial dan paralel berdasarkan kecepatan, luas, dan ketelitian *fixed-point* | 5 |
+| 1-5 | memakai memori, FIFO, dan *handshake ready/valid* | 7 |
+| 1-6 | mempertanggungjawabkan pilihan platform, prosesor, IP, dan *tool* | 12, 16 |
+| 2-1 | membuat *testbench* Verilog yang menyatakan lulus atau gagal secara otomatis | 4 |
+| 2-2 | melengkapi rencana uji, mengukur cakupan fungsional, dan membandingkan hasil dengan model acuan Python | 4 |
+| 2-3 | menjalankan regresi dengan satu perintah dan menelusuri kesalahan di papan | 4, 7, 13 |
 | 2-4 | memeriksa dan menjalankan ulang rancangan tim lain | 15 |
-| 3-1 | menulis batasan *clock*, membaca laporan *timing*, dan memperbaiki pelanggaran | 5 |
+| 3-1 | menulis batasan *clock*, membaca laporan *timing*, dan memperbaiki pelanggaran | 6 |
 | 3-2 | menjelaskan arsitektur SoC dan membangun sistem Nios V dengan memori, peta alamat, dan JTAG UART | 9 |
-| 3-3 | membungkus RTL menjadi IP dengan peta register dan antarmuka Avalon-MM | 10 |
+| 3-3 | membungkus RTL menjadi IP dengan peta register dan antarmuka Avalon-MM | 10–11 |
 | 3-4 | menulis *driver* C dan mengukur kinerja perangkat lunak dibandingkan perangkat keras | 11–12 |
-| 3-5 | mengintegrasikan sistem lengkap tanpa pelanggaran *timing* | 14, 16 |
+| 3-5 | mengintegrasikan sistem lengkap tanpa pelanggaran *timing* | 12, 14, 16 |
 | 4-1 | menyusun proposal, pembagian kerja, dan jadwal proyek | 9, 10 |
 | 4-2 | bekerja dalam repositori bersama dan mempertanggungjawabkan kontribusi pribadi | 10–16 |
 
 ### 4.3 Kompetensi prasyarat
 
-Mahasiswa umumnya baru mengenal HDL dan FPGA dalam satu sesi praktikum. Karena itu Verilog diajarkan dari awal pada minggu 1–2, dan prasyarat di bawah ini tidak memuat HDL.
+Mahasiswa umumnya baru mengenal HDL dan FPGA dalam satu sesi praktikum. Karena itu Verilog diajarkan dari awal mulai minggu 2, dan prasyarat di bawah ini tidak memuat HDL.
 
 **Wajib dikuasai sebelum minggu 1**
 
 | Kode | Mahasiswa sudah mampu… | Diperoleh dari | Dipakai pada |
 |---|---|---|---|
-| P1 | merancang rangkaian kombinasional dan sekuensial, termasuk FSM Moore dan Mealy (C3) | Teknik Digital | Minggu 1–2 |
-| P2 | mengonversi bilangan biner dan heksadesimal serta menghitung dengan komplemen dua (C3) | Teknik Digital | Minggu 2–4 |
-| P3 | membaca diagram waktu *flip-flop*, register, dan *counter* (C2) | Teknik Digital | Minggu 2 dan 5 |
+| P1 | merancang rangkaian kombinasional dan sekuensial, termasuk FSM Moore dan Mealy (C3) | Teknik Digital | Minggu 2, 3, dan 5 |
+| P2 | mengonversi bilangan biner dan heksadesimal serta menghitung dengan komplemen dua (C3) | Teknik Digital | Minggu 2, 4, dan 5 |
+| P3 | membaca diagram waktu *flip-flop*, register, dan *counter* (C2) | Teknik Digital | Minggu 3 dan 6 |
 | P4 | menulis program C dengan array, fungsi, dan *pointer* (C3) | Algoritma dan Pemrograman | Minggu 9–12 dan proyek |
 | P5 | menjelaskan prosesor, memori, bus, *interrupt*, dan komunikasi serial, serta memprogram perangkat keras dalam C (C3) | Mikrokomputer | Minggu 9–12 dan proyek |
 | P6 | mengalikan matriks dan vektor (C3) | Aljabar Linier | Proyek |
@@ -91,7 +92,7 @@ Mahasiswa umumnya baru mengenal HDL dan FPGA dalam satu sesi praktikum. Karena i
 | Kode | Mahasiswa sudah mampu… | Diperoleh dari | Dipakai pada |
 |---|---|---|---|
 | R1 | mengalikan dua bilangan kompleks dalam bentuk a + jb (C3) | Variabel Kompleks | Minggu 2–12 |
-| R2 | menulis skrip Python sederhana: array serta membaca dan menulis berkas (C3) | Sinyal dan Sistem Waktu Diskrit atau Kecerdasan Buatan | Minggu 3 dan proyek |
+| R2 | menulis skrip Python sederhana: array serta membaca dan menulis berkas (C3) | Sinyal dan Sistem Waktu Diskrit atau Kecerdasan Buatan | Minggu 4 dan proyek |
 | R3 | menghitung keluaran jaringan saraf kecil secara manual (C3) | Kecerdasan Buatan | Proyek, kecuali topik *regional maxima/minima* |
 | R4 | membaca dokumentasi teknis berbahasa Inggris | – | Seluruh minggu |
 
@@ -137,30 +138,30 @@ Panduan instalasi dan pengurusan lisensi dibagikan dua minggu sebelum kuliah dim
 Beban per minggu: tatap muka 3×50 menit, tugas terstruktur 3×60 menit, belajar mandiri 3×60 menit.
 Tanda ● berarti papan FPGA diperlukan.
 
-**Pembagian semester:** minggu 1–7 hanya membahas FPGA; UTS menguji materi FPGA; minggu 9–16 membahas SoC.
+**Pembagian semester:** minggu 1 adalah pengantar tanpa Verilog; minggu 2–7 hanya membahas FPGA; UTS menguji materi FPGA; minggu 9–16 membahas SoC.
 
 **Benang merah minggu 2–12 adalah satu pengali kompleks**, (a + jb)(c + jd) = (ac − bd) + j(ad + bc), yang terus dikembangkan: dirancang, diuji, dipercepat, dijadikan IP, lalu dipanggil dari C. Mahasiswa mengulang jalur yang sama pada proyeknya.
 
-**Sesi papan sebelum UTS:** pengenalan papan pada minggu 1, serta dua lab yang dinilai pada minggu 5 dan 7. Rancangan hanya boleh dijalankan di papan setelah lulus simulasi.
+**Sesi papan sebelum UTS:** pengenalan papan pada minggu 1, serta dua lab yang dinilai pada minggu 6 dan 7. Rancangan hanya boleh dijalankan di papan setelah lulus simulasi.
 
 | Minggu | Sub-CLO | Materi | Kegiatan dan luaran | Papan | Bobot |
 |---|---|---|---|---|---|
-| 1 | 1-1 | Gambaran mata kuliah dan pekerjaan *FPGA/SoC engineer*; arsitektur FPGA; alur perancangan FPGA; Verilog kombinasional | Tim dibentuk; tes awal (tidak dinilai); instalasi selesai; LED menyala di kedua papan tim | ● | – |
-| 2 | 1-2 | Register dan *counter*; FSM Moore dan Mealy; FSM dan *datapath* | **Lab 1:** merancang pengali kompleks; *testbench* disediakan dosen | | 3 |
-| 3 | 2-1, 2-2 | Struktur *testbench* Verilog; *testbench* yang memeriksa hasilnya sendiri; otomasi masukan dan pemeriksaan hasil dengan Python; uji acak; cakupan fungsional dengan templat rencana uji | **Lab 2:** membuat *testbench* dan menemukan *bug* yang ditanam pada pengali kompleks | | 5 |
-| 4 | 1-3 | Bilangan *fixed-point*; arsitektur serial dan paralel; kecepatan dan luas | Pengali kompleks serial (satu pengali) dan paralel (empat pengali) dibandingkan | | – |
-| 5 | 3-1 | Batasan *clock*; *setup* dan *hold*; *pipelining*; membaca laporan *timing*; uji mandiri di papan | **Lab 3:** memperbaiki pengali kompleks yang gagal *timing*, lalu menjalankannya di papan pada frekuensi target | ● | 4 |
-| 6 | 1-4, 2-3 | Memori dalam chip; FIFO; aliran *ready/valid*; satu pola aman lintas *clock*; cakupan kode pada FIFO (demo singkat); perluasan ke *multiply-accumulate* sebagai bekal proyek | Pengali kompleks versi aliran data lulus regresi, termasuk saat FIFO penuh dan kosong | | – |
-| 7 | 2-3 | Regresi satu perintah di Git; penelusuran di papan dengan Signal Tap | **Lab 4:** menemukan kesalahan di papan | ● | 4 |
+| 1 | 1-1 | Pengantar tanpa Verilog: gambaran mata kuliah; pekerjaan dan peluang *FPGA engineer*; apa itu FPGA dan SoC; alur perancangan; perangkat yang dipakai; target proyek dan LSI Design Contest | Tim dibentuk; tes awal (tidak dinilai); Quartus, Questa, RiscFree, Python, dan Git terpasang; proyek contoh berjalan di kedua papan tim | ● | – |
+| 2 | 1-2 | Verilog kombinasional dan bilangan bertanda; konkurensi; rancangan struktural, hierarki, dan *top module*; menjalankan simulasi | Awal Lab 1: pengali kompleks dari submodul; *testbench* disediakan dosen | | – |
+| 3 | 1-3 | Register dan *counter*; *blocking* dan *non-blocking*; FSM sederhana; perilaku *clock* dan latensi; membaca gelombang simulasi | **Lab 1:** pengali kompleks paralel dengan register | | 3 |
+| 4 | 2-1, 2-2, 2-3 | *Testbench* yang memeriksa hasilnya sendiri; otomasi dengan Python; uji acak; regresi satu perintah di Git; cakupan fungsional dengan templat rencana uji | **Lab 2:** membuat *testbench* dan menemukan *bug* yang ditanam pada pengali kompleks | | 5 |
+| 5 | 1-4 | FSM dan *datapath*; arsitektur serial dan paralel; akumulator sebagai bekal proyek; *fixed-point* secara singkat | Pengali kompleks serial (satu pengali) dibuat dan dibandingkan dengan versi paralel (empat pengali) | | – |
+| 6 | 3-1 | Batasan *clock*; *setup* dan *hold*; membaca laporan *timing*; pengaturan Quartus dan batasnya; *pipelining* dan latensi | **Lab 3:** memperbaiki *timing* pengali kompleks di Quartus, lalu satu kali uji mandiri di papan | ● | 4 |
+| 7 | 1-5, 2-3 | Memori dalam chip; FIFO; aliran *ready/valid*; penelusuran di papan dengan Signal Tap | **Lab 4:** mengamati rancangan siap pakai, lalu menemukan dan memperbaiki *bug* FIFO di papan | ● | 4 |
 | 8 | CLO-1, CLO-2 | **UTS** | Praktik melengkapi dan menguji modul Verilog; soal tertulis singkat | | 20 |
 | 9 | 3-2, 4-1 | Arsitektur SoC: prosesor, memori, bus, dan periferal; SoC pertama dengan Nios V/m, RAM, JTAG UART, dan peta alamat | Program C mengirim teks dan mengendalikan LED; topik proyek ditetapkan | ● | – |
-| 10 | 3-3, 4-1 | RTL menjadi IP: peta register, antarmuka Avalon-MM, uji bus; perbandingan dengan AXI4-Lite | **Tahap 1 proyek:** proposal, diagram blok, rencana uji | | 5 |
-| 11 | 3-4 | *Driver* C; *polling* dan *interrupt* | **Lab 5:** pengali kompleks dipanggil dari C pada Nios V | ● | 4 |
-| 12 | 3-4 | Menghitung siklus; letak waktu terbuang; batas memori dan percepatan; konsep DMA | Hasil ukur pengali kompleks: perangkat lunak dan perangkat keras | ● | – |
-| 13 | 1-5, 2-3 | Set instruksi terbuka, inti tertutup: Nios V, inti RISC-V terbuka, dan Arm; lisensi dan kontrol ekspor | **Memo pilihan teknologi** (5); **Tahap 2 proyek:** RTL lulus regresi (5) | | 10 |
-| 14 | 3-5 | Integrasi sistem dan *timing closure* (klinik proyek) | **Tahap 3 proyek:** Nios V membaca hasil yang benar dari akselerator | ● | 6 |
-| 15 | 2-4, 4-2 | Tukar repositori antartim | Proyek tim lain dibangun ulang dari repositorinya dan dijalankan di papan; laporan tinjauan | ● | 5 |
-| 16 | 3-5, 4-2 | **UAS** | Demo dan tanya jawab individu (15); laporan akhir dan repositori (14); kontribusi individu (5) | ● | 34 |
+| 10 | 3-3, 4-1 | RTL menjadi IP: peta register, antarmuka Avalon-MM, uji bus; perbandingan dengan AXI4-Lite | Awal Lab 5; **Tahap 1 proyek:** proposal, diagram blok, peta register, rencana uji | | 5 |
+| 11 | 3-3, 3-4 | *Driver* C dengan *polling*; *interrupt* sebagai demo | **Lab 5:** IP pengali kompleks dipanggil dari C pada Nios V | ● | 4 |
+| 12 | 1-6, 3-4, 3-5 | Menghitung siklus dan biaya bus; set instruksi terbuka, inti tertutup: Nios V, inti RISC-V terbuka, dan Arm; lisensi dan kontrol ekspor | Hasil ukur pengali kompleks; **Tahap 2 proyek:** kerangka SoC dengan akselerator sementara | ● | 2 |
+| 13 | 2-3 | Klinik proyek, tanpa materi baru | **Tahap 3 proyek:** RTL lulus regresi | | 5 |
+| 14 | 3-5 | Integrasi sistem dan *timing closure* pada kedua papan (klinik proyek) | **Tahap 4 proyek:** akselerator asli menggantikan akselerator sementara; Nios V membaca hasil yang benar | ● | 4 |
+| 15 | 2-4, 4-2 | Tukar repositori antartim | Versi beku proyek tim lain dibangun ulang dari repositorinya dan dijalankan di papan; laporan tinjauan | ● | 5 |
+| 16 | 1-6, 3-5, 4-2 | **UAS** | Uji lisan individu (15); demo tim (5); laporan akhir dan repositori (14); kontribusi individu (5) | ● | 39 |
 | | | | | **Total** | **100** |
 
 ## 7. Proyek akhir
@@ -213,20 +214,21 @@ Nios V/m tidak memiliki pengali perangkat keras, sehingga akselerator jaringan s
 
 | Komponen | Minggu | CLO-1 | CLO-2 | CLO-3 | CLO-4 | Total |
 |---|---|---|---|---|---|---|
-| Lab 1 | 2 | 3 | – | – | – | 3 |
-| Lab 2 | 3 | – | 5 | – | – | 5 |
-| Lab 3 | 5 | 2 | – | 2 | – | 4 |
+| Lab 1 | 2–3 | 3 | – | – | – | 3 |
+| Lab 2 | 4 | – | 5 | – | – | 5 |
+| Lab 3 | 6 | 2 | – | 2 | – | 4 |
 | Lab 4 | 7 | – | 3 | 1 | – | 4 |
 | UTS | 8 | 10 | 10 | – | – | 20 |
 | Proyek tahap 1 | 10 | 3 | – | – | 2 | 5 |
-| Lab 5 | 11 | – | – | 4 | – | 4 |
-| Memo pilihan teknologi (individu) | 13 | 5 | – | – | – | 5 |
-| Proyek tahap 2 | 13 | – | 5 | – | – | 5 |
-| Proyek tahap 3 | 14 | – | – | 6 | – | 6 |
+| Lab 5 | 10–11 | – | – | 4 | – | 4 |
+| Proyek tahap 2: kerangka SoC | 12 | – | – | 2 | – | 2 |
+| Proyek tahap 3: RTL lulus regresi | 13 | – | 5 | – | – | 5 |
+| Proyek tahap 4: integrasi | 14 | – | – | 4 | – | 4 |
 | Tukar repositori | 15 | – | – | – | 5 | 5 |
 | Laporan akhir dan repositori | 16 | 2 | 2 | 7 | 3 | 14 |
 | Kontribusi individu di Git | 16 | – | – | – | 5 | 5 |
-| UAS: demo dan tanya jawab individu | 16 | – | – | 10 | 5 | 15 |
+| UAS: demo tim | 16 | – | – | 5 | – | 5 |
+| UAS: uji lisan individu | 16 | 5 | – | 5 | 5 | 15 |
 | **Total** | | **25** | **25** | **30** | **20** | **100** |
 
 ### 8.1 Rubrik ringkas
@@ -242,8 +244,20 @@ Nios V/m tidak memiliki pengali perangkat keras, sehingga akselerator jaringan s
 
 | Kegiatan | Aturan |
 |---|---|
-| UTS dan tanya jawab UAS | Tanpa AI |
+| UTS dan uji lisan UAS | Tanpa AI |
 | Lab dan proyek | Boleh dibantu AI, dengan catatan pemakaian. Mahasiswa bertanggung jawab atas setiap baris yang dikumpulkan |
+
+### 8.3 Uji lisan individu
+
+Uji lisan menggantikan tugas tertulis tentang pilihan teknologi, karena tugas tertulis mudah dikerjakan dengan AI. Setiap mahasiswa menjawab tiga pertanyaan tanpa catatan, dengan repositori tim ditampilkan di layar.
+
+| Pertanyaan | Contoh | CLO | Bobot |
+|---|---|---|---|
+| Bagian sendiri | "Jelaskan bagaimana FSM ini tahu bahwa data sudah siap." | CLO-3 | 5 |
+| Bagian rekan | "Apa yang terjadi pada register ini ketika program C menulis *start*?" | CLO-4 | 5 |
+| Perubahan skenario | "Lisensi Nios V tidak lagi tersedia. Berkas mana yang harus berubah, dan mengapa?" | CLO-1 | 5 |
+
+Dosen menyiapkan bank pertanyaan skenario dan mengacaknya, sehingga anggota satu tim mendapat skenario berbeda.
 
 ## 9. Penyelenggaraan setiap semester
 
@@ -251,7 +265,12 @@ Nios V/m tidak memiliki pengali perangkat keras, sehingga akselerator jaringan s
 - Peminjaman 10 papan Lab MCL FIT dikonfirmasi sebelum setiap semester dimulai, dengan catatan serah terima.
 - Rencana dan lab tetap sama; yang diganti hanya data, bobot, atau ukuran pada proyek dan *bug* yang ditanam.
 - Dosen menyediakan proyek Nios V siap pakai untuk setiap jenis papan.
-- Untuk Lab 3, dosen menyediakan pembungkus uji mandiri: data uji minggu 3 tersimpan di memori dalam chip, hasil diperiksa otomatis, dan LED menunjukkan lulus atau gagal.
+- Lab 3 berurutan: temukan jalur paling lambat; coba pengaturan Quartus saja dan catat Fmax; tambahkan *pipeline* di Verilog dan catat Fmax lagi; ulangi *testbench* minggu 4 karena latensi berubah; lalu program papan satu kali. Melonggarkan batasan *clock* agar laporan lulus tidak diterima.
+- **Lab 4** terdiri atas dua bagian, dengan proyek terpisah untuk setiap jenis papan. Bagian A: rancangan dan berkas Signal Tap siap pakai; mahasiswa menjalankan, membaca gelombang, dan menjelaskan *ready/valid*. Bagian B: rancangan kedua mengabaikan sinyal *full* pada FIFO, sehingga lulus simulasi tetapi kehilangan data di papan. Mahasiswa memilih sinyal dan *trigger*, menemukan penyebabnya, menambah kasus uji yang hilang, lalu memperbaikinya.
+- **Kerangka SoC minggu 12:** Nios V menulis dan membaca register milik tim, sedangkan akselerator di belakangnya masih memberi jawaban tetap. Dengan begitu sambungan terbukti dua minggu sebelum integrasi.
+- Setiap tim membekukan satu versi dengan *tag* Git sebelum tukar repositori minggu 15. Perbaikan setelahnya masuk ke laporan akhir.
+- UAS direncanakan dua sesi, sekitar 26 menit per tim: demo 5 menit dan uji lisan 7 menit per mahasiswa. Bila hanya satu sesi, uji lisan menjadi 3 menit per mahasiswa.
+- Untuk Lab 3, dosen menyediakan pembungkus uji mandiri: data uji minggu 4 tersimpan di memori dalam chip, hasil diperiksa otomatis, dan LED menunjukkan lulus atau gagal.
 - Pada Lab 3, dosen menjelaskan bahwa laporan *timing* memperhitungkan kondisi terburuk. Rancangan yang melanggar *timing* dapat tampak berjalan di meja, tetapi tetap dinyatakan gagal.
 
 ## 10. Pustaka

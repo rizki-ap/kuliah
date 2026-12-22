@@ -13,14 +13,15 @@ Decided items are in the decision log (§10).
 | O2 | Quartus version. The current course guide installs 18.1, which is **too old for Nios V** | Quartus Prime Lite **25.1** with Questa Starter and the RiscFree IDE, for everyone | Teaching team, lab |
 | O3 | Agreement on the revision | Novi (NVP, RPS author), Diyah (YAW), Ma'muri, Rizki | Teaching team |
 | O4 | PLO mapping (4, 5, 7, 10) | As in §6 | Prodi |
-| O5 | The practicum does not say which HDL it uses; its supporting book is VHDL | Weeks 1–2 teach Verilog from the start | Digital lab |
+| O5 | The practicum does not say which HDL it uses; its supporting book is VHDL | Verilog is taught from zero, starting in week 2 | Digital lab |
 | O7 | AI rules: none for UTS and the oral, allowed with disclosure for labs and project | As written in the clean plan §8.2 | Teaching team |
 | O8 | Ma'muri's lecturer code, and whether to add Ma'muri as RPS developer | Name only for now, under team teaching | Rizki |
 | O9 | The template's lab and UTS rubric tops out at 80, while the project rubric goes to 100 | Kept as in the 2024 template | Prodi |
 | O10 | Topic list rolls forward each year: CNN (2027) would replace DQN (2022) after March 2027 | As written in the clean plan §7.2 | Teaching team |
 | O11 | Formal prerequisite: **Mikrokomputer added** to the 2024 pair (Teknik Digital, Algoritma dan Pemrograman), because weeks 9–12 need C on hardware, memory maps and interrupts. It is compulsory in semester 3, so it should not shut anyone out | Added in the plan and RPS draft | Prodi |
 | O12 | Written confirmation of ICDeC as development partner | Verbal agreement from Prof. Trio (told to Rizki) | ICDeC |
-| O13 | Does the free Questa edition support code coverage? | If not, week 6 drops the demo | Lab pilot |
+| O14 | One or two UAS sessions? 10 teams do not fit well in 150 minutes | Two sessions, 25–30 minutes per team; a one-session fallback is written in | Rizki |
+| O15 | Target clock for Lab 3: the multiplier must fail with Quartus settings alone and pass with pipelining | To be found on the DE10-Nano device | Lab pilot |
 
 ## 1. Main conclusion
 
@@ -61,7 +62,7 @@ Source: `RPS-Sistem Chipset Tunggal-Versi 2.xlsx` (27 Aug 2024). 3 SKS, no pract
 | Teknik Digital (AZK2HAB3) | None in the weekly plan; Quartus and FPGA board "optional" |
 | Praktikum Teknik Digital & Mikrokomputer (ABK2DAB1) | **One session** (week 2): FPGA, its software, and basic gates in HDL. Weeks 3–8 cover combinational and sequential circuits without mentioning HDL. Quartus is not in the software list |
 
-So students have **seen** an FPGA and an HDL once. They have not designed with one. The two-week Verilog start stays.
+So students have **seen** an FPGA and an HDL once. They have not designed with one. Verilog is therefore taught from zero, starting in week 2.
 
 ## 3. The chip war: what it changes in the course
 
@@ -112,7 +113,7 @@ PLO-4 already asks for this: design *"dengan mempertimbangkan sumber daya nasion
 | Hardware/software integration (C driver, memory-mapped registers) | Common | Missing | **Core**, on Nios V |
 | On-board debugging | Common | Not explicit | **Core** |
 | Python/Tcl scripting, Git | Common | Missing | Used in every lab, not taught separately |
-| Clock-domain crossing | Common in senior posts | Missing | Core, one safe pattern |
+| Clock-domain crossing | Common in senior posts | Missing | Left out; projects use one clock |
 | HLS | Some | Missing | Exposure only |
 | SystemVerilog verification, assertions, UVM | Very common in verification posts | Missing | **Leave out** (→ Back-end & Verifikasi) |
 | PCIe/high-speed serial | Mostly experienced posts | Missing | **Leave out** |
@@ -123,12 +124,12 @@ PLO-4 already asks for this: design *"dengan mempertimbangkan sumber daya nasion
 
 | CLO | Rumusan | PLO | Bloom | Bobot | Bukti |
 |---|---|---|---|---|---|
-| **1. Design** | Mampu merancang datapath dan pengendali RTL dalam Verilog yang sintesisabel dari spesifikasi, serta membandingkan alternatif arsitektur, platform, dan IP berdasarkan kinerja, sumber daya, lisensi, dan ketersediaan | 4 | C5–C6 | 25% | RTL, laporan sintesis, 1 halaman *technology choice memo* |
+| **1. Design** | Mampu merancang datapath dan pengendali RTL dalam Verilog yang sintesisabel dari spesifikasi, serta membandingkan alternatif arsitektur, platform, dan IP berdasarkan kinerja, sumber daya, lisensi, dan ketersediaan | 4 | C5–C6 | 25% | RTL, laporan sintesis, uji lisan individu (UAS) |
 | **2. Verify** | Mampu memverifikasi rancangan dengan testbench Verilog *self-checking*, model acuan Python, dan rencana uji, serta menafsirkan data cakupan dan kegagalan | 5 | C4–C5 | 25% | Rencana uji, log regresi, laporan cakupan |
 | **3. Integrate** | Mampu mengintegrasikan IP buatan sendiri ke SoC berbasis Nios V melalui bus standar, mencapai *timing closure*, dan membuktikan kinerjanya di papan FPGA | 7 | C5, P3 | 30% | Demo, laporan *timing*, perbandingan HW vs SW |
 | **4. Deliver** | Mampu merencanakan dan menyelesaikan proyek SoC dalam tim dengan repositori yang dapat dijalankan ulang oleh pihak lain | 10 | A3 | 20% | Riwayat Git, demo, penilaian individu |
 
-**Changes from the current RPS:** verification gets its own CLO; SoC integration becomes the largest one; PLO-9 is replaced by PLO-5 and PLO-7, which fit the evidence better. The chip-war content sits in the *technology choice memo* of CLO-1: the student defends the choice of FPGA, processor and tools, including what happens if a supplier is lost.
+**Changes from the current RPS:** verification gets its own CLO; SoC integration becomes the largest one; PLO-9 is replaced by PLO-5 and PLO-7, which fit the evidence better. The chip-war content is assessed in the individual oral test (CLO-1 part): the student defends the choice of FPGA, processor and tools, including what happens if a supplier is lost.
 
 **Minimum standard for a pass (proposal):** the design runs on the board, the regression passes from a clean clone, timing has no violations, and each student can explain any part of the code.
 
@@ -158,10 +159,10 @@ Each team writes one design with a thin top-level file per board. That makes bot
 
 | File | Use |
 |---|---|
-| `old/Verilog Testbench with Python` | Week 3: already matches the Verilog + Python method |
+| `old/Verilog Testbench with Python` | Week 4: already matches the Verilog + Python method |
 | `ICDEC/Quartus_LED_Tutorial.pptx` | Week 1: update from 18.1 to 25.1, add DE10-Nano pins |
 | `ICDEC/FPGA & SoC Introduction.pptx` | Week 1 (FPGA part) and week 9 (SoC part): the concepts fit, but most device slides are Xilinx/Zynq; replace with Cyclone V and Nios V |
-| `old/yaw/` slides and Tugas 2 | Weeks 1–2: Verilog basics; board there is DE1-SoC |
+| `old/yaw/` slides and Tugas 2 | Weeks 2–3: Verilog basics; board there is DE1-SoC |
 
 **Time is the real limit:** 3 SKS with no lab hours. That is why UVM, high-speed serial, Linux and physical design are out.
 
@@ -192,22 +193,22 @@ A **complex multiplier** grows through weeks 2–12: first designed, then verifi
 
 | Week | CLO | Topic | Lab or output | Board |
 |---|---|---|---|---|
-| 1 | 1 | Course overview and what an FPGA/SoC engineer does; FPGA architecture; FPGA design flow; Verilog for combinational logic | Teams formed; entry check (ungraded); tools and Nios V licence installed; LED running on the team's board | ● |
-| 2 | 1 | Registers, counters, FSM + datapath in Verilog | **Lab 1:** design the complex multiplier; testbench provided | |
-| 3 | 2 | Self-checking Verilog testbench; Python generates inputs and checks outputs; random tests; functional coverage checklist (test plan template provided) | **Lab 2:** write the testbench and find the planted bugs in a complex multiplier | |
-| 4 | 1 | Fixed-point numbers; serial vs parallel architecture; speed vs area | Complex multiplier with one shared multiplier vs four, compared | |
-| 5 | 1, 3 | Clock constraints, setup/hold, pipelining, reading a timing report, on-board self-test | **Lab 3:** make a failing complex multiplier meet timing, then run it on the board at the target clock | ● |
-| 6 | 1, 2 | On-chip memory, FIFO, ready/valid streaming, one safe clock-crossing pattern; code coverage on the FIFO (short demo); extension to multiply-accumulate for the projects | Streaming complex multiplier passes its regression | |
-| 7 | 2, 3 | One-command regression in Git; on-board debugging with Signal Tap | **Lab 4:** debug a fault on the board | ● |
+| 1 | 1 | Introduction, no Verilog: course overview; FPGA engineer jobs and motivation; what an FPGA and an SoC are; design workflow; tools; targets (final project, LSI Design Contest) | Teams formed; entry check (ungraded); tools and licences installed; a ready-made project running on both boards | ● |
+| 2 | 1 | Combinational Verilog, signed numbers, concurrency, structural design, hierarchy, top module; running a simulation | Start of Lab 1: complex multiplier built from submodules; testbench provided | |
+| 3 | 1 | Registers, counters, blocking vs non-blocking, simple FSM, clock behaviour and latency, reading waveforms | **Lab 1:** registered parallel complex multiplier | |
+| 4 | 2 | Self-checking testbench, Python automation, random tests, one-command regression in Git, functional coverage checklist | **Lab 2:** write the testbench and find the planted bugs | |
+| 5 | 1 | FSM + datapath, serial vs parallel, accumulator for the projects, short fixed-point intro | Serial complex multiplier (one multiplier) compared with the parallel one (four) | |
+| 6 | 1, 3 | Clock constraints, setup/hold, reading a timing report, what Quartus settings can and cannot fix, pipelining | **Lab 3:** fix the complex multiplier's timing in Quartus (settings first, then pipelining), re-run the testbench, program the board once | ● |
+| 7 | 1, 2, 3 | On-chip memory, FIFO, ready/valid streaming, Signal Tap | **Lab 4:** part A, observe a ready-made design; part B, find and fix a FIFO bug that passes simulation but fails on the board | ● |
 | 8 | 1, 2 | **UTS:** practical (complete and verify a small Verilog module) plus a short written part | | |
 | 9 | 3 | SoC architecture; first SoC in Platform Designer: Nios V/m, on-chip RAM, JTAG UART, memory map | "Hello" and LED control from C; project topics chosen | ● |
-| 10 | 3, 4 | Turning RTL into a reusable IP: register map, Avalon-MM wrapper, bus-level test; how AXI4-Lite compares | **Gate 1:** proposal, block diagram, test plan | |
-| 11 | 3 | C driver, polling vs interrupt | **Lab 5:** complex multiplier called from C on Nios V | ● |
-| 12 | 3 | Counting cycles; where the time goes; memory limits; DMA idea; limits of speed-up | Measured software-vs-hardware result for the complex multiplier | ● |
-| 13 | 1, 2 | Open instruction set, closed core: Nios V vs an open RISC-V core vs the Arm on the same chip; licences and export controls | **Technology choice memo**; **Gate 2:** project RTL passes its regression | |
-| 14 | 3, 4 | System integration and timing closure (project clinic) | **Gate 3:** Nios V reads a correct result from the accelerator | ● |
+| 10 | 1, 3, 4 | Turning RTL into a reusable IP: register map, Avalon-MM wrapper, bus-level test; how AXI4-Lite compares | Start of Lab 5; **Gate 1:** proposal, block diagram, register map, test plan | |
+| 11 | 3 | C driver with polling; interrupts as a demo | **Lab 5:** complex multiplier IP called from C on Nios V | ● |
+| 12 | 1, 3 | Counting cycles and bus cost; open instruction set, closed core: Nios V vs an open RISC-V core vs Arm; licences and export controls | Measured software-vs-hardware result; **Gate 2:** SoC skeleton, with a dummy accelerator behind the team's registers | ● |
+| 13 | 2 | Project clinic, no new lecture | **Gate 3:** project RTL passes its regression | |
+| 14 | 3 | System integration and timing closure on both boards (project clinic) | **Gate 4:** the real accelerator replaces the dummy; Nios V reads a correct result | ● |
 | 15 | 2, 4 | Repository swap: each team rebuilds another team's project from its repository and runs it on a board | Review report; fixes | ● |
-| 16 | 3, 4 | **UAS:** demo plus individual oral questions | Final report and repository | ● |
+| 16 | 1, 3, 4 | **UAS:** team demo plus individual oral test | Final report and repository | ● |
 
 ### 8.4 Assessment
 
@@ -215,13 +216,13 @@ A **complex multiplier** grows through weeks 2–12: first designed, then verifi
 |---|---|---|---|---|---|
 | Labs 1–5 | 5 | 8 | 7 | – | 20 |
 | UTS | 10 | 10 | – | – | 20 |
-| Technology choice memo (individual) | 5 | – | – | – | 5 |
 | Project: gates and final report | 5 | 7 | 13 | 5 | 30 |
-| UAS: demo and individual oral | – | – | 10 | 5 | 15 |
+| UAS: team demo | – | – | 5 | – | 5 |
+| UAS: individual oral test | 5 | – | 5 | 5 | 15 |
 | Repository swap and individual Git contribution | – | – | – | 10 | 10 |
 | **Total** | **25** | **25** | **30** | **20** | **100** |
 
-The UTS, memo and oral keep individual work visible inside a team course.
+The UTS and the oral test keep individual work visible inside a team course.
 
 ### 8.5 Running it in both semesters
 
@@ -274,6 +275,12 @@ The UTS, memo and oral keep individual work visible inside a team course.
 | 22 Dec 2026 | Week 2 = sequential design only (testbench provided); testbench and Python automation move to week 3; random tests and **functional** coverage also in week 3, **code** coverage only in week 6 on the FIFO. Lab 1 = 3%, Lab 2 = 5%; CLO totals unchanged |
 | 22 Dec 2026 | At least **two graded hardware labs before UTS**: Lab 3 (week 5) and Lab 4 (week 7), plus the ungraded week 1 board session. Simulation must pass first. Teams form in week 1 |
 | 22 Dec 2026 | **Weeks 1–7 = FPGA only, UTS tests FPGA, weeks 9–16 = SoC.** SoC architecture and the choice of project topic move to week 9 |
+| 22 Dec 2026 | Lab 3 timing work is done in Quartus (settings, then pipelining); the board is programmed once at the end |
+| 22 Dec 2026 | Weeks 9–16: SoC skeleton with dummy accelerator in week 12 (2%, taken from integration, now 4%); DMA dropped; platform comparison in week 12; week 13 is clinic only; repositories frozen before the week 15 swap; CLO totals unchanged |
+| 22 Dec 2026 | **Technology choice memo removed** (too easy to write with AI). Replaced by an **individual oral test** in the UAS, 15% (CLO-1, 3 and 4, 5% each); team demo 5% |
+| 22 Dec 2026 | **Week 1 is introduction only, no Verilog** (jobs, FPGA, SoC, workflow, tools, LSI contest target, installation). Verilog starts in week 2; FSM + datapath move from week 2 to week 4 |
+| 22 Dec 2026 | **New order for weeks 2–7** (replaces earlier entries): 2 combinational + hierarchy, 3 sequential, 4 testbench + regression + functional coverage, 5 FSM + datapath, 6 timing (Lab 3, board), 7 FIFO + Signal Tap (Lab 4, board). Clock-domain crossing and the code coverage demo are dropped |
+| 22 Dec 2026 | Lab 4: ready-made Signal Tap design for part A; part B has a hidden FIFO-full bug that the provided testbench misses |
 | 22 Dec 2026 | Class size: **30 students** (10 teams of 3) |
 | 22 Dec 2026 | Processor: **Nios V** (replaces the earlier Arm-first proposal) |
 | 22 Dec 2026 | Clean Indonesian plan written: `kurikulum_fpga_soc_te.md`. From now on **that file is the reference**; §8 here is its draft |
