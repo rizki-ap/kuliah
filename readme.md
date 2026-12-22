@@ -15,3 +15,5 @@ Purpose :
 - reviewing todays EE curriculum
 - updating TelU EE undergraduate profile and competency
 - proposing new curriculum
+- Creating RPS for every course
+- Creating course material : Slides, labwork, homework, quizz

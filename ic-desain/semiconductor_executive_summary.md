@@ -36,7 +36,8 @@
 3. **Flagship option:** a **Tel-U Semiconductor Institute** across Bandung, Surabaya and Purwokerto, combining **chip design, devices and sensors, and metrology/test**. Few Indonesian universities can offer all three. Its signature outputs would be **sensor-plus-chip systems** and **secure IoT chips** (Section 8).
 
 **Indicative cost** (rough estimates, Section 6.1 and 8.2):
-- **Staged path, 2027–2030:** about **Rp 6–14 billion** in total, released gate by gate. The first tranche (G1, the design lab) is about **Rp 1.2–2.3 billion**.
+- **Staged path, 2027–2030:** about **Rp 6–15 billion** in total, released gate by gate. The first tranche (G1) is a **10-seat design lab** for about **Rp 0.6–1.1 billion**. It grows to 20 and then 30 seats only when enrolment fills it.
+- **Expected benefit (Section 9.1):** once running (around 2030), the group should bring the University about **Rp 1.8–4.9 billion per year** in cash on the staged path (extra students, grants, industry projects, training), or **Rp 11–24 billion per year** with the flagship. In cash alone the staged path pays back in about 4–6 years (2030–2032), before counting ranking, IKU and accreditation benefits.
 - **Flagship Institute, 2028–2032:** about **Rp 35–80 billion over 5 years** (≈ US$1.9–4.3 million), ideally co-funded by government and industry. For comparison, the national chip-design programme in the Blue Book is US$16.2 million.
 
 **What the University risks now:** a room, policy decisions and lecturer time. No money is committed until there is evidence.
@@ -152,10 +153,12 @@
 
 | Gate | Condition (evidence) | Tranche released | Cost |
 |---|---|---|---|
-| **G1: Proof done** (Q4 2027) | P1, P2, P4, P7 met, plus at least 3 of the other proof targets | **Design lab tranche:** EDA server + 30 seats; boards topped up to 30 identical units; 1 lab technician | **≈ Rp 1.5–2.3 billion** (≈ Rp 1.2–1.9 billion with thin clients instead of new PCs) |
+| **G1: Proof done** (Q4 2027) | P1, P2, P4, P7 met, plus at least 3 of the other proof targets | **Design lab, step 1:** expandable EDA server + **10 seats**; existing boards; part-time lab technician | **≈ Rp 0.7–1.1 billion** (≈ Rp 0.6–1.0 billion with thin clients) |
 | **G2a: On demand** | A team reaches an international final | Travel and registration **for that team only** | **≈ Rp 60–150 million** per team of 4 |
 | **G2b: On demand** | A design passes DRC/LVS and ICDEC review | Shuttle (tape-out) fee **for that design only** | **≈ Rp 5–20 million** (small shared-shuttle design) to **≈ Rp 40–150 million** (full 180 nm slot, about 1,000 chips) per design |
 | **G2c: On demand** | A grant or industry contract is won that needs a specific instrument | Co-funding for **that instrument** | Case by case; e.g. a source-measure unit ≈ Rp 170 million (university share ≈ 50%) |
+| **L2: Lab step 2** (earliest with G3, end 2028) | 10 seats used ≥ 80% for 2 semesters **and** ≥ 15 students per class wanting a seat (waiting list) | **+10 seats → 20**; server upgrade; boards to 20 identical units; technician to full time | **≈ Rp 0.4–0.7 billion** (≈ Rp 0.3–0.55 billion with thin clients) |
+| **L3: Lab step 3** (earliest with G4, 2029–2030) | 20 seats used ≥ 80% for 2 semesters **and** ≥ 25 students per class wanting a seat | **+10 seats → 30**; second server node; boards to 30 identical units | **≈ Rp 0.6–0.9 billion** (≈ Rp 0.5–0.8 billion with thin clients) |
 | **G3: Delivery proven** (end 2028) | IC practicum running for 2 semesters; ≥ 1 cross-pillar prototype tested; ≥ 2 external grants funded; ≥ 3 industry partners | **Characterisation and test tranche:** probe station, source-measure units, device and chip test setup; lecturer training (verification, physical design, device characterisation); 1–2 adjunct industry lecturers | **≈ Rp 0.8–1.85 billion** |
 | **G4: Impact proven** (2029–2030) | First Tel-U chip tested; first sensor + chip system demonstrated; 20–30 semiconductor-focused graduates per year; external funding ≥ Rp 2 billion (cumulative) | **Tel-U Semiconductor Institute** (multi-campus) and the decision on the flagship option | **≈ Rp 3–6 billion** *(assumption; detailed once G3 is met)* |
 | **Matching rule** (always) | Any external grant or industry money won | University matches 1:1, up to Rp 1 billion per year | ≤ Rp 1 billion per year |
@@ -166,19 +169,46 @@
 
 Prices below are public web prices (Dec 2026), converted at Rp 18,400/US$ with ×1.3 for import costs. *(assumption)* marks our own estimates where no public price exists.
 
-**G1: Design lab tranche**
+**The design lab grows in three steps: 10 → 20 → 30 seats**
+
+The lab starts small and grows only when enrolment proves the demand (gates L2 and L3). Choose a room that can later hold 30 seats, but fit out only what each step needs. The server is bought expandable, so step 2 is an upgrade rather than a replacement.
+
+**Step 1 (G1): 10 seats**
 | Item | Qty | Unit basis | Estimate |
 |---|---|---|---|
-| Room fit-out (power, network, AC, furniture) for about 100 m² | 1 room | Rp 2.5–4.5 million/m² *(assumption)* | Rp 250–450 million |
-| EDA compute server (2-socket Xeon, 512 GB RAM, e.g. Dell PowerEdge R760 class) | 1 | Dell R760 from US$16,000 base; realistic config US$25–35k | Rp 600–850 million |
-| Storage, UPS, network switch | 1 set | *(assumption)* | Rp 50–100 million |
-| Student seats: desktop PCs (i7/Ultra 7, 32 GB) | 30 | Rp 15–20 million each *(assumption, business desktop without GPU)* | Rp 450–600 million |
-| *Alternative:* thin clients connected to the EDA server | 30 | Rp 5–8 million each *(assumption)* | Rp 150–240 million |
-| SoC-FPGA boards to reach 30 identical units (DE10-Nano) | 20 | US$99 academic / ≈US$225 retail | Rp 50–110 million |
-| AI/DSP capstone boards (AMD Kria KV260 + accessory pack) | 4–6 | US$249 + US$59 | Rp 30–45 million |
-| Lab technician (laboran) | 1 FTE/year | UMK Kab. Bandung 2027: Rp 4.27 million/month (floor); budget Rp 5.5–7.5 million/month incl. benefits | Rp 80–110 million/year |
+| Room fit-out for the first 10 seats (power, network, AC, furniture), about 40–50 m² | 1 room | Rp 2.5–4.5 million/m² *(assumption)* | Rp 100–225 million |
+| EDA compute server, expandable (1 CPU now, room for a 2nd CPU and more RAM; e.g. Dell PowerEdge R760 class) | 1 | Dell R760 from US$16,000 base; entry config US$16–22k | Rp 380–530 million |
+| Storage, UPS, network switch | 1 set | *(assumption)* | Rp 30–60 million |
+| Student seats: desktop PCs (i7/Ultra 7, 32 GB) | 10 | Rp 15–20 million each *(assumption, business desktop without GPU)* | Rp 150–200 million |
+| *Alternative:* thin clients connected to the EDA server | 10 | Rp 5–8 million each *(assumption)* | Rp 50–80 million |
+| SoC-FPGA boards | 10 | **Already owned:** 10 DE10-Nano or 10 DE10-Standard give 10 identical units | Rp 0 |
+| AI/DSP capstone boards (AMD Kria KV260 + accessory pack) | 2 | US$249 + US$59 | Rp 15–20 million |
+| Lab technician (laboran), shared with an existing lab | 0.5 FTE/year | UMK Kab. Bandung 2027: Rp 4.27 million/month (floor); budget Rp 5.5–7.5 million/month incl. benefits | Rp 40–55 million/year |
 | Cadence licences | — | Via ICDEC membership; no public price | [confirm with ICDEC] |
-| **G1 total** | | | **≈ Rp 1.5–2.3 billion** (≈ Rp 1.2–1.9 billion with thin clients) |
+| **Step 1 total** | | | **≈ Rp 0.7–1.1 billion** (≈ Rp 0.6–1.0 billion with thin clients) |
+
+**Step 2 (L2): +10 seats → 20**
+| Item | Qty | Basis | Estimate |
+|---|---|---|---|
+| More seats: desktop PCs (or thin clients) | 10 | as step 1 | Rp 150–200 million (Rp 50–80 million) |
+| Server upgrade: 2nd CPU, RAM to 512 GB, more storage | 1 | *(assumption)* | Rp 100–250 million |
+| SoC-FPGA boards to reach 20 identical units (DE10-Nano) | 10 | US$99 academic / ≈US$225 retail | Rp 25–55 million |
+| Furniture, power and network for 10 more seats | — | *(assumption)* | Rp 50–100 million |
+| AI/DSP capstone boards (Kria KV260) | +2 | as step 1 | Rp 15–20 million |
+| Lab technician from 0.5 to 1 FTE | +0.5 FTE/year | as step 1 | +Rp 40–55 million/year |
+| **Step 2 total** | | | **≈ Rp 0.4–0.7 billion** (≈ Rp 0.3–0.55 billion with thin clients) |
+
+**Step 3 (L3): +10 seats → 30**
+| Item | Qty | Basis | Estimate |
+|---|---|---|---|
+| More seats: desktop PCs (or thin clients) | 10 | as step 1 | Rp 150–200 million (Rp 50–80 million) |
+| Second EDA server node (for 30 simultaneous users) | 1 | as step 1 server | Rp 380–530 million |
+| SoC-FPGA boards to reach 30 identical units (DE10-Nano) | 10 | US$99 academic / ≈US$225 retail | Rp 25–55 million |
+| Furniture, power and network for 10 more seats | — | *(assumption)* | Rp 50–100 million |
+| AI/DSP capstone boards (Kria KV260) | +2 | as step 1 | Rp 15–20 million |
+| **Step 3 total** | | | **≈ Rp 0.6–0.9 billion** (≈ Rp 0.5–0.8 billion with thin clients) |
+
+All three steps together cost about Rp 1.4–2.7 billion, slightly more than building 30 seats at once (≈ Rp 1.2–2.3 billion), mainly because of the second server node. In exchange, the University never pays for empty seats: if demand stays at 10–20 students, steps 2 or 3 are simply not triggered.
 
 **G2: On-demand items**
 | Item | Basis | Estimate |
@@ -205,12 +235,14 @@ Prices below are public web prices (Dec 2026), converted at Rp 18,400/US$ with �
 
 | Component | Estimate |
 |---|---|
-| G1 | Rp 1.2–2.3 billion |
+| G1: lab step 1 (10 seats) | Rp 0.6–1.1 billion |
+| L2: lab step 2 (+10 → 20 seats), if triggered | Rp 0.3–0.7 billion |
+| L3: lab step 3 (+10 → 30 seats), if triggered | Rp 0.5–0.9 billion |
 | G2 (≈ 1–2 international teams and 2–3 tape-outs per year, 3 years) | Rp 0.5–1.2 billion |
 | G3 | Rp 0.8–1.85 billion |
 | G4 | Rp 3–6 billion |
 | Matching (only if external money is won) | up to Rp 3 billion |
-| **Total** | **≈ Rp 6–14 billion over 4 years** (≈ US$0.3–0.75 million) |
+| **Total** | **≈ Rp 6–15 billion over 4 years** (≈ US$0.3–0.8 million), less if L2/L3 are not triggered |
 
 ## 7. Roadmap and KPIs (staged path)
 
@@ -288,6 +320,65 @@ If Phase 0 and G1 succeed, the University can choose to **skip gates** and make 
 | Leadership backing for ICDEC, Polytron, Arm, Batam industry, Telkom group and international MoUs | Better **IKU**, **QS** visibility (research, international outcomes, employer reputation), **accreditation** evidence |
 | Cross-faculty and cross-campus policies (shared equipment, co-supervision, teaching-load credit) | One university identity that joins up strengths scattered across faculties and campuses |
 | (Flagship) building, equipment, licences, people, scholarships | (Flagship) own chips and sensor systems, a test-service centre, a spin-off and patents, a national reputation as the private university for semiconductors |
+
+### 9.1 What the semiconductor group is worth to the University each year
+
+These are **planning estimates, not forecasts**. They use 2026 public figures (tuition, grant sizes) and our own assumptions, marked *(assumption)*. They count only money that reaches the University, not salaries or prizes paid to individuals.
+
+**A. Cash benefits per year at steady state (from about 2030)**
+
+| Benefit | How it is calculated | Staged path | Flagship |
+|---|---|---|---|
+| **1. Extra students attracted or kept** | One extra S1 TE student pays UP3 Rp 10 million + SDP2 Rp 11–22.5 million + BPP Rp 12 million × 8 semesters ≈ **Rp 117–129 million over 4 years ≈ Rp 30 million per year**. Assume a visible semiconductor pathway brings **+10–20 S1 students per intake** (staged) or **+40–60** (flagship), including students who would otherwise choose ITB or study abroad *(assumption)*. After 4 intakes, 40–80 (staged) or 160–240 (flagship) extra students are enrolled at any time | **Rp 1.2–2.4 billion** | **Rp 4.8–7.2 billion** |
+| **2. S2 students (flagship only)** | A new S2 IC design / semiconductor track with 15–30 paying students *(assumption: Rp 25–40 million tuition per student per year)* | — | **Rp 0.4–1.2 billion** |
+| **3. External research grants** | Kemdiktisaintek Fundamental grants start at **Rp 150 million per year**; BRIN RIIM Kompetisi up to **Rp 250 million per year**; RIIM international collaboration up to **Rp 1 billion per project per year**; from 2027 the research endowment can fund up to **Rp 2 billion per project**. Assume **2–4 funded grants per year** (staged) or **6–10 + 1–2 large ones** (flagship). Selection is tight (13% acceptance for pure research in 2026), which is why the proposals need the lab evidence | **Rp 0.3–1.5 billion** | **Rp 2–5 billion** |
+| **4. Industry projects, matching funds, design and test services** | Kedaireka-type matching funds with industry partners, sponsored student projects, FPGA/IC design services; in the flagship also test and characterisation services and spin-off fees *(assumption)* | **Rp 0.2–0.5 billion** | **Rp 1–3 billion** |
+| **5. Training and short courses** | Paid workshops for engineers, other universities and the Surabaya/Purwokerto campuses: Rp 3–7.5 million per participant for a 3–5 day course *(assumption)*. Staged: 2 courses × 20–30 participants. Flagship: up to **1,000 trained per year**, e.g. as a training site for national programmes (the Danantara–Arm programme targets 15,000 engineers in 3 years and has trained in other universities such as ITS) | **Rp 0.1–0.45 billion** | **Rp 3–7.5 billion** |
+| **Total cash benefit per year** | | **≈ Rp 1.8–4.9 billion** | **≈ Rp 11–24 billion** |
+| Yearly cost during the build-up (Section 6.1 and 8.2) | | Rp 1.5–3.75 billion (Rp 6–15 billion over 2027–2030) | Rp 7–16 billion (2028–2032) |
+| Yearly running cost after the build-up (technician, licences, consumables, contests, tape-outs; flagship also staff and scholarships) *(assumption)* | | Rp 0.3–1.0 billion | Rp 3.5–7.5 billion |
+| **Benefit ÷ running cost after the build-up** | | **≈ 2–5×** | **≈ 1.5–3×** |
+
+**B. Year by year, staged path (cash only, two scenarios, mid-point figures)**
+
+Student income builds up slowly, because each new intake adds to those already enrolled. Grants follow about a year after the first proposals. The two scenarios are consistent with the gates: if demand stays modest, steps L2, L3 and G4 are **not** triggered, so their costs never arise.
+
+*Scenario 1: modest demand.* G1 and G3 happen; L2, L3 and G4 are not triggered; little matching. Benefits at the low end.
+
+| Year | Cost | Cash benefit | Running balance |
+|---|---|---|---|
+| 2027 | Rp 0.85 billion (G1: 10-seat lab) | Rp 0 | −Rp 0.85 billion |
+| 2028 | Rp 1.6 billion (G3, contests, matching) | Rp 0.5 billion | −Rp 1.95 billion |
+| 2029 | Rp 0.3 billion | Rp 1.2 billion | −Rp 1.05 billion |
+| 2030 | Rp 0.3 billion | Rp 1.5 billion | **+Rp 0.15 billion (paid back)** |
+| 2031 | Rp 0.3 billion (running) | Rp 1.8 billion | +Rp 1.65 billion |
+
+*Scenario 2: target (all gates met).* Lab grows to 30 seats, G4 Institute built, matching used every year. Benefits in the middle of the range.
+
+| Year | Cost | Cash benefit | Running balance |
+|---|---|---|---|
+| 2027 | Rp 0.85 billion (G1) | Rp 0.2 billion | −Rp 0.65 billion |
+| 2028 | Rp 2.1 billion (G3, contests, tape-outs, matching) | Rp 1.25 billion | −Rp 1.5 billion |
+| 2029 | Rp 3.3 billion (L2, first half of G4, contests, matching) | Rp 2.45 billion | −Rp 2.35 billion |
+| 2030 | Rp 4.0 billion (second half of G4, L3, contests, matching) | Rp 2.9 billion | −Rp 3.45 billion |
+| 2031 | Rp 0.75 billion (running) | Rp 3.35 billion | −Rp 0.85 billion |
+| 2032 | Rp 0.75 billion (running) | Rp 3.4 billion | **+Rp 1.8 billion (paid back)** |
+
+**What this means:** in cash terms alone the staged path pays back in **about 4–6 years** (2030 with modest demand, 2032 if everything is built). The bigger investment only happens when demand and impact are proven, so the University is not left with costs that cannot pay back. Matching funds are only spent when outside money has already arrived.
+
+**C. Strategic benefits that are not counted as cash above**
+
+| Benefit | Yearly indicator the University can report (staged path, from 2028) |
+|---|---|
+| **IKU: student achievement** | 1–2 international finalists per year (LSI Design Contest), plus national competition placings |
+| **IKU: learning outside campus** | ≥ 5–10 students per year in Polytron–ICDeC MBKM, IC internships or international programmes |
+| **IKU: lecturers with industry or international experience** | Lecturers teaching in ICDeC, Polytron, Arm-programme or international guest lectures (as in CIT India, 2026) |
+| **IKU: collaboration** | 5–8 industry partners and active international partners (ICDEC, Polytron, CIT India, Taiwanese and Malaysian partners) |
+| **QS ranking inputs** | More Q1/Q2 papers (research output), international co-authors and partners, employer reputation from graduates hired in the semiconductor industry. This helps recover the QS 2027 drop (1001–1200 → 1201–1400) |
+| **Accreditation (LAM Teknik / IABEE)** | Documented labs, RPS, capstones and graduate outcomes |
+| **Reputation and media** | International press (e.g. *The Hindu* and *Covai Mail*, Sep 2026), contest results and national programme roles; Tel-U becomes visible in a sector the government is funding |
+| **National role** | A seat in ICDEC and the national semiconductor roadmap; eligibility to host part of national training and design programmes |
+
 
 ---
 
@@ -372,4 +463,5 @@ If Phase 0 and G1 succeed, the University can choose to **skip gates** and make 
 - Raditiana Patmasari: https://garuda.kemdiktisaintek.go.id/author/view/1478850
 - **Cost basis (checked 18 Dec 2026):** exchange rate https://databoks.katadata.co.id/en/market/statistics/32ec67c22c32882/rupiah-exchange-rate-weakens-to-idr-183876-per-us-dollar-friday-11-december-2026 · Terasic/Intel academic board prices https://www.intel.co.uk/content/www/uk/en/programmable/support/training/university/boards.html ; https://www.intel.com/content/www/us/en/developer/articles/technical/fpga-academic-boards.html · DE10-Nano retail https://www.digikey.com/en/videos/t/terasic/de10-nano-kit · AMD Kria KV260 https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html · Dell PowerEdge R760 https://www.dell.com/en-us/shop/cty/pdp/spd/poweredge-r760/ · Keithley 2450 https://www.transcat.com/brand/keithley-store/keithley-2450-interactive-digital-sourcemeter · Keithley 4200A-SCS (used) https://www.transcat.ca/keithley-4200a-scs-used-for-sale-s-parameter-analyzer · refurbished probe stations https://www.ebay.com/str/siliconprobe/Test-Measurement-Inspection/_i.html · Tiny Tapeout pricing https://store.efabless.com/products/tiny-tapeout-project ; https://tinytapeout.com/ · wafer.space GF180MCU https://www.crowdsupply.com/wafer-space/gf180mcu-run-3 · flights Jakarta–Okinawa https://flights.evaair.com/id-id/penerbangan-ke-okinawa ; https://www.jal.co.jp/flights/id-id/penerbangan-ke-jepang · Naha hotels https://www.budgetyourtrip.com/hotels/japan/naha-1856035 · UMK Kab. Bandung 2027 https://ekonomi.bisnis.com/read/20261125/12/2024238/daftar-lengkap-umk-2027-kabupaten-dan-kota-se-jawa-barat · Tel-U S1 tuition https://mamikos.com/info/biaya-kuliah-telkom-university-bandung-sarjana-s1-mhs/?halaman=all · APAC office fit-out cost https://achmadnurhidayat.id/biaya-renovasi-kantor-jakarta
 - CIT International Center for Global Engagement opening, 17 Sep 2026 (lists "Dr. Rizki Ardianto Priamadhi, Telkom University"): https://cit.edu.in/uploads/file_manger/1789407415_International_Center.pdf ; The Hindu coverage: https://www.thehindu.com/news/cities/Coimbatore/coimbatore-institute-of-technology-launches-centre-for-global-academic-engagement/article71508620.ece ; Covai Mail coverage (21 Sep 2026): https://covaimail.com/cit-launches-international-centre-for-global-engagement/ ; Tel-U–CIT short course, May 2026: https://io.telkomuniversity.ac.id/?p=15939
+- **Benefit basis (Section 9.1):** Tel-U S1 tuition 2026 https://mamikos.com/info/biaya-kuliah-telkom-university-bandung-sarjana-s1-mhs/?halaman=all · Penelitian Fundamental from Rp 150 million/year https://duniadosen.com/riset/penelitian-fundamental/ · RIIM Kompetisi up to Rp 250 million/year https://www.qoo10.co.id/info/517178/brin-riim-kompetisi-2026-pendanaan-riset-rp250-juta/ · RIIM Kolaborasi up to Rp 1 billion/project/year https://www.its.ac.id/drpm/wp-content/uploads/sites/71/2026/08/Panduan-RIIM-Kolaborasi-JSPS-2026.pdf · research endowment up to Rp 2 billion per project (2027) https://pojoksatu.id/edugov/dana-riset-2027-tembus-rp6-triliun-hibah-penelitian-naik-hingga-rp2-miliar-dan-konsorsium-rp5-miliar · 13% acceptance for pure research 2026 https://megapolitan.antaranews.com/berita/524975/ini-penjelasan-kemdiktisaintek-soal-pencairan-dana-riset-rp17-triliun · Danantara–Arm training (15,000 in 3 years; 1,000 in the first wave) https://infobanknews.com/danantara-arm-targetkan-cetak-15-ribu-talenta-industri-semikonduktor ; training at ITS https://www.metrotvnews.com/read/KvJCylDW-danantara-pilih-desain-cip-untuk-kembangkan-industri-semikonduktor
 - Internal: `ic-desain/readme.md`, `ic-desain/ic-design_swot.md`, Buku Kurikulum 2024 S1 TE (p. 100: elective block)
