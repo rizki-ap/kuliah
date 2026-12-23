@@ -506,6 +506,7 @@ Weights: Kuis 20 / Tugas 25 (incl. 10 team) / UTS 25 / UAS 30. Prerequisite: Ele
 - [ ] RVD + RZD: adapt Fiore/ADI modules; library check.
 - [ ] Old-curriculum fixes still pending for the Elektronika 2 and Praktikum RPS files (section 1A), if those baselines are needed.
 - [ ] Write the clean plan (Indonesian) and the new RPS files from section 5. → Elektronika 1 done (17 Dec 2026); Elektronika 2 and Praktikum to follow.
+- [ ] **Week-1 material (23 Dec 2026):** new deck `slides/W1-BahanSemikonduktor-v2027.pptx` replaces `old_slides/W1-BahanSemikonduktor v2026.pptx`. It adds nᵢ(T), mass-action law, drift/σ, diffusion, Einstein relation and two worked examples, and fixes old errors (Elektrik definition, glass ρ, W=QV, Eg values, n/p band diagrams, 'holes unchanged', fixed ions). **Decide:** Tugas 1 changes from 'ringkasan tipe-n/tipe-p' (C2) to 4 numerical problems (C3) as in the deck → if accepted, update `kurikulum_elektronika_te.md` §1.6–1.7 and the RPS (Tugas 1 rows).
 
 ---
 
