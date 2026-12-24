@@ -1,0 +1,18 @@
+# --- Answer keys: keep on this computer, do not push ---
+quiz/
+source/quiz/
+source/**/build.js
+source/sim/n67.py
+source/sim/chk7.py
+source/sim/t4.py
+source/sim/t5.py
+source/sim/w7num.py
+# decks have answer keys in the speaker notes
+slides/*.pptx
+*KEY*
+*kunci*
+*Kunci*
+
+# --- Generated / temporary ---
+~$*
+__pycache__/
